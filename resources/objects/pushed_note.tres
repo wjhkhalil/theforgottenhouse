@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cyv0wy8rkehlb" path="res://assets/objects/pushed_note_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"pushed_note"
+display_name = "Note Under the Door"
+description = "A scrap of paper pushed under the inner door."
+collection_message = "You found a note pushed under the door!"
+clue_text = "Written in pencil, in a child's hand: 'WARD 7. WE ARE STILL HERE.'"
+hint_text = "It lies just behind the heavy inner door on the far left. You need the ward door key."
+placeholder_style = 208
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

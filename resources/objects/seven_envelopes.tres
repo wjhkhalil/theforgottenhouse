@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cwm1u8ncoemjx" path="res://assets/objects/seven_envelopes_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"seven_envelopes"
+display_name = "Seven Envelopes"
+description = "Seven sealed envelopes tied with tape."
+collection_message = "You found the seven envelopes!"
+clue_text = "A real name on every one, and inside each a birth certificate. The matron brought them up from the drug safe to burn. She ran out of time."
+hint_text = "They are in the ward strongbox. You need the key that Albert has kept."
+placeholder_style = 331
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

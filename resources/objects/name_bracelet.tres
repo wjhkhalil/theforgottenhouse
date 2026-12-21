@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://ivrvd8qb1ph" path="res://assets/objects/name_bracelet_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"name_bracelet"
+display_name = "Name Bracelet"
+description = "A small silver bracelet engraved 'MARA'."
+collection_message = "You found Mara's name bracelet!"
+clue_text = "The bracelet you gave her on her 16th birthday. A voice calls your name up the cellar steps. Mara is alive, and she remembers you."
+hint_text = "It's behind the heavy cellar door on the left. You need the cellar key."
+placeholder_style = 192
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

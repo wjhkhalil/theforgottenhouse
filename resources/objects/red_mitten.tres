@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/red_mitten_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"red_mitten"
+display_name = "Red Mitten"
+description = "A small knitted mitten, still damp."
+collection_message = "You found the red Mitten!"
+clue_text = "There is snow inside it. She has been outside, but there are no footprints."
+hint_text = "Something red and woollen is lost among the red squares of the quilt."
+placeholder_style = 367
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

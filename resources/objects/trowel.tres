@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dojsqjkuauqpw" path="res://assets/objects/trowel_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"trowel"
+display_name = "Garden Trowel"
+description = "A small garden trowel with dry earth on the blade."
+collection_message = "You found a garden trowel!"
+clue_text = "Sister Margaret's trowel. She grew forget-me-nots by the chapel door. She did not know why she loved them."
+hint_text = "Look on the floor at the foot of the pulpit steps, just behind the front pew on the left."
+placeholder_style = 170
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bw2ycdbx4qqt5" path="res://scripts/openable_container.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_default"]
+size = Vector2(112, 66)
+
+[node name="OpenableContainer" type="Area2D" unique_id=1015807294]
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2079642957]
+shape = SubResource("RectangleShape2D_default")

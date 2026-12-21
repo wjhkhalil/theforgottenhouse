@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"elsies_bedroom"
+room_name = "Elsie's Bedroom"
+intro_message = "A child's room, and a trunk packed for a journey. Find the 8 hidden objects. Be careful: some things here only look like the ones you need."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 120.0
+hint_area_offset = 50.0
+chapter_title = "The Winter House - Part Four Complete"
+chapter_hook = "The second lock turns. Behind the far door something enormous is ticking, and it never gets any further."
+final_letter_title = "Elsie's Last Diary Page"
+final_letter_text = "31 December 1958
+
+They are sending me away to school the day after tomorrow. The trunk is packed. Mother says the time will fly. I don't want it to fly. I want it to stop.
+
+I know where the winding key is, and I know which hand to take.
+
+Later:
+
+It is still tonight. It has been tonight for ever so long. I thought I would be happy, but Mother is so tired, and nobody can tell me what comes next.
+
+I think I would like to go to school now, please."
+final_letter_signature = "- Elsie"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://6pmaej8t223k" path="res://assets/objects/doctors_letter_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"doctors_letter"
+display_name = "Doctor's Letter"
+description = "A letter on a doctor's headed paper."
+collection_message = "You found the doctor's letter!"
+clue_text = "From Dr R. Vane, dated last month: 'I will take Sister Margaret into my care for treatment.' He has found her."
+hint_text = "Open the little drawer in the front of the pulpit."
+placeholder_style = 171
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

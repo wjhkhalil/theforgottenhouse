@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://egp7tx5huo4" path="res://assets/objects/visitors_book_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"visitors_book"
+display_name = "Visitors' Book"
+description = "A heavy bound book of signatures."
+collection_message = "You found the visitors' book!"
+clue_text = "Whole pages have been cut out with a razor. On the stubs you can still read one name, again and again, month after month: R. Vane."
+hint_text = "It is locked in the lost property trunk on the floor, in front of the desk. You need the trunk key."
+placeholder_style = 206
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

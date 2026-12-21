@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b5j7quh41n4vv" path="res://assets/objects/fountain_pen_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"fountain_pen"
+display_name = "Fountain Pen"
+description = "A black fountain pen."
+collection_message = "You found a fountain pen."
+clue_text = "The nib is stained with the same blue-black ink as the forgeries."
+hint_text = "Something that writes has rolled off the desk."
+placeholder_style = 52
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

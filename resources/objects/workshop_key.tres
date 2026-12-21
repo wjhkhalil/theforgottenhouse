@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://kx7fc4ujx83m" path="res://assets/objects/workshop_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"workshop_key"
+display_name = "Workshop Key"
+description = "A heavy iron key tagged WORKSHOP."
+collection_message = "You found the workshop key!"
+clue_text = "A heavy key tagged WORKSHOP. Fresh wet boot prints lead from the hatch to the back stairs, and down to the workshop."
+hint_text = "The sea chest at the right has a number lock. Mara counted the days from the day she came."
+placeholder_style = 92
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

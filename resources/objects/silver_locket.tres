@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bsw4v1jgrj7i8" path="res://assets/objects/silver_locket_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"silver_locket"
+display_name = "Silver Locket"
+description = "A silver locket on a fine chain."
+collection_message = "You found a silver locket."
+clue_text = "Inside are two tiny portraits of the twins. Scratched behind them: 'Boathouse. Midnight. Bring M.'"
+hint_text = "It is locked away with Eleanor's jewellery. You will need the right key first."
+placeholder_style = 17
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

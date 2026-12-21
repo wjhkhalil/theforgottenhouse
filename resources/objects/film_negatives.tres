@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bjv1461tt1f4t" path="res://assets/objects/film_negatives_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"film_negatives"
+display_name = "Film Negatives"
+description = "A strip of photographic film negatives."
+collection_message = "You found a strip of film negatives."
+clue_text = "Held up to the light, the negatives show the two people from the photograph. Their faces are exactly the same."
+hint_text = "Photographs were developed down here. Look closely at what is drying on the line."
+placeholder_style = 7
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

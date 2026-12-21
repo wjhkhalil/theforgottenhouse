@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bj5xsi1ty5kom" path="res://assets/objects/pewter_cup_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"pewter_cup"
+display_name = "Pewter Cup"
+description = "A plain pewter communion cup."
+collection_message = "You found a pewter cup!"
+clue_text = "Polished until it shines. Mother Agatha says Sister Margaret looked after the chapel silver like treasure."
+hint_text = "There is a small cupboard set into the wall right of the altar, below the right-hand sconce."
+placeholder_style = 168
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

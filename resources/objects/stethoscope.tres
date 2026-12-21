@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://yeh0dgx45w6v" path="res://assets/objects/stethoscope_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"stethoscope"
+display_name = "Stethoscope"
+description = "Dr Vane's stethoscope, the rubber tubes cracked with age."
+collection_message = "You found a stethoscope!"
+clue_text = "'R. Vane' is engraved on the chest piece. He wore it at the chapel when he came for 'Sister Margaret'."
+hint_text = "It lies on the left end of Vane's desk, under the left window."
+placeholder_style = 177
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

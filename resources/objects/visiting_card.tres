@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://kvk61xk8bqnt" path="res://assets/objects/visiting_card_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"visiting_card"
+display_name = "Visiting Card"
+description = "Dr R. Vane, M.D. - Sundays by arrangement."
+collection_message = "You found a visiting card!"
+clue_text = "'Dr Robert Vane, M.D. Sundays by arrangement.' On the back, in pencil: 'Increase the dose.'"
+hint_text = "A small card has fallen near the open hatch on the left."
+placeholder_style = 84
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/wishbone_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"wishbone"
+display_name = "Wishbone"
+description = "A dried wishbone, not yet pulled."
+collection_message = "You found the wishbone!"
+clue_text = "A paper tag says: 'Saved for Elsie. One wish only, my darling.'"
+hint_text = "A small pale bone lies on the table among the breadcrumbs, near the candle on the right."
+placeholder_style = 362
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

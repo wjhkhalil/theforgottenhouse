@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://71dmpcs2d8is" path="res://assets/objects/insurance_policy_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"insurance_policy"
+display_name = "Insurance Policy"
+description = "A life insurance policy."
+collection_message = "You found an insurance policy."
+clue_text = "On the life of Mara Ashworth. Paid out in 1987 to the estate - and the estate is managed by T. Greaves."
+hint_text = "Someone keeps papers inside the piano bench."
+placeholder_style = 39
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://boqv1kvy5h4bx" path="res://assets/objects/signet_ring_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"signet_ring"
+display_name = "Signet Ring"
+description = "A gold ring stamped 'T.G.'"
+collection_message = "You found a signet ring."
+clue_text = "Pressed into red wax, it makes the seal on the false will. Greaves made his own seal."
+hint_text = "Something gold that seals letters lies beside the inkwell."
+placeholder_style = 54
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

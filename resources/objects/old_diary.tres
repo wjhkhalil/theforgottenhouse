@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cl02depfh5vq6" path="res://assets/objects/old_diary_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"old_diary"
+display_name = "Old Diary"
+description = "A worn diary belonging to the former owner."
+collection_message = "You found the owner's old diary."
+clue_text = "The final entry reads: 'Tonight, I heard someone opening the front door.'"
+hint_text = "The bookcase is almost empty... but one book was left behind on a shelf."
+placeholder_style = 4
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

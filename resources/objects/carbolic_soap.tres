@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cwfcsj4wv76go" path="res://assets/objects/carbolic_soap_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"carbolic_soap"
+display_name = "Carbolic Soap"
+description = "A red bar of carbolic soap, worn to a sliver."
+collection_message = "You found the carbolic soap!"
+clue_text = "Scratched into the soap with a fingernail: seven strokes in a row."
+hint_text = "It lies on the edge of the big stone sink."
+placeholder_style = 230
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

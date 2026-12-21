@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/unsigned_card_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"unsigned_card"
+display_name = "Unsigned Card"
+description = "A Christmas card with no name signed."
+collection_message = "You found an unsigned card!"
+clue_text = "'So glad you could come again this year.' You have never been here before."
+hint_text = "A card leans against the house wall, on the snowy ledge below the left end of the flower box."
+riddle_text = ""
+placeholder_style = 312
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

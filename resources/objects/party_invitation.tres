@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/party_invitation_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"party_invitation"
+display_name = "Party Invitation"
+description = "A gold-edged party invitation."
+collection_message = "You found a party invitation!"
+clue_text = "'The Hollis family invites you to see in the New Year. 31 December 1958. Please do not leave before midnight.'"
+hint_text = "A gold-edged card is stuck inside the left window, against the curtain on the right."
+riddle_text = ""
+placeholder_style = 316
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

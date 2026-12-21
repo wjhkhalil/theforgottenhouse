@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://df06nio3r0iap" path="res://assets/objects/ice_tongs_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"ice_tongs"
+display_name = "Ice Tongs"
+description = "Heavy iron tongs for lifting blocks of ice."
+collection_message = "You found a pair of ice tongs!"
+clue_text = "The ice cutters carried the lake ice in here with these. Nobody has cut ice on Blackwater Lake for years."
+hint_text = "Iron tongs hang from the wooden peg rail on the back wall, above the straw bales."
+placeholder_style = 120
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

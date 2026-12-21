@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dgklemlt8cmty" path="res://assets/objects/mallet_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"mallet"
+display_name = "Mallet"
+description = "A beech mallet with dented faces."
+collection_message = "You found a mallet!"
+clue_text = "Its outline on the tool wall is empty. Splinters of greased oak are stuck to it: this is what knocked the bungs in."
+hint_text = "A log basket stands on the floor beside the stove. Look inside it."
+placeholder_style = 104
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

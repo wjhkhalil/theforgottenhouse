@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cgml2j4pcwo32" path="res://assets/objects/brass_weight_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"brass_weight"
+display_name = "Brass Weight"
+description = "A small brass scale weight with a knob on top."
+collection_message = "You found the brass weight!"
+clue_text = "Stamped '7 grains'. The right weight for a dose that keeps a grown man asleep till morning."
+hint_text = "It is among the weights on the counter. Take the BRASS one, not the dull grey ones."
+placeholder_style = 268
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

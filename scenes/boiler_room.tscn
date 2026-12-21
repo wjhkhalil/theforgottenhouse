@@ -1,0 +1,377 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/boiler_room_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://0k7pbyrnrfg4" path="res://scripts/boiler_room_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://d1qu7rolrvfrt" path="res://assets/backgrounds/boiler_room_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/coal_shovel.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/stokers_cap.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/cracked_gauge.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/oil_rag.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/billy_can.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/spanner.tres" id="12"]
+[ext_resource type="Resource" path="res://resources/objects/clinker_rake.tres" id="13"]
+[ext_resource type="Resource" path="res://resources/objects/half_burnt_ledger.tres" id="14"]
+[ext_resource type="Resource" path="res://resources/objects/makers_plate.tres" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="16"]
+[ext_resource type="Texture2D" uid="uid://dq8phjopsbjih" path="res://assets/objects/boiler_room_coal_bunker_closed_v1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://j4wiyv5pyqcb" path="res://assets/objects/boiler_room_coal_bunker_open_v1.png" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/buried_satchel.tres" id="19"]
+[ext_resource type="Texture2D" uid="uid://di5dsx5evjdvb" path="res://assets/objects/boiler_room_ash_pan_closed_v1.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://d3lglatddcxka" path="res://assets/objects/boiler_room_ash_pan_open_v1.png" id="21"]
+[ext_resource type="Resource" path="res://resources/objects/scorched_buckle.tres" id="22"]
+[ext_resource type="Texture2D" uid="uid://4rwlolpj6d4f" path="res://assets/objects/boiler_room_stokers_locker_closed_v1.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://bhdo7l7c0qgmh" path="res://assets/objects/boiler_room_stokers_locker_open_v1.png" id="24"]
+[ext_resource type="Resource" path="res://resources/objects/burn_order.tres" id="25"]
+[ext_resource type="Texture2D" uid="uid://dkpm2k2yc23vr" path="res://assets/objects/boiler_room_tool_box_closed_v1.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://blbm57wa0yuvs" path="res://assets/objects/boiler_room_tool_box_open_v1.png" id="27"]
+[ext_resource type="Resource" path="res://resources/objects/lift_crank.tres" id="28"]
+[ext_resource type="Texture2D" uid="uid://b80xvvui85yoe" path="res://assets/objects/boiler_room_fire_door_closed_v1.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://ch0krfdtdorn" path="res://assets/objects/boiler_room_fire_door_open_v1.png" id="30"]
+[ext_resource type="Resource" path="res://resources/objects/unburnt_file.tres" id="31"]
+[ext_resource type="Texture2D" uid="uid://f2j1yl8y5r2o" path="res://assets/objects/boiler_room_bench_drawer_closed_v2.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://bimrpve03ftjk" path="res://assets/objects/boiler_room_bench_drawer_open_v3.png" id="33"]
+[ext_resource type="Resource" path="res://resources/objects/stokers_pay_slip.tres" id="34"]
+[ext_resource type="Texture2D" uid="uid://c374240pr3h50" path="res://assets/objects/boiler_room_gauge_case_closed_v1.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://0x0x1wc2d478" path="res://assets/objects/boiler_room_gauge_case_open_v1.png" id="36"]
+[ext_resource type="Resource" path="res://resources/objects/night_log.tres" id="37"]
+[ext_resource type="Texture2D" uid="uid://cspwfgual44iu" path="res://assets/objects/boiler_room_lunch_tin_closed_v1.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://s0g485voqsex" path="res://assets/objects/boiler_room_lunch_tin_open_v1.png" id="39"]
+[ext_resource type="Resource" path="res://resources/objects/pencilled_plan.tres" id="40"]
+[ext_resource type="Texture2D" uid="uid://cman4jail44bl" path="res://assets/objects/boiler_room_pipe_hatch_closed_v1.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://ct3xjuv21dfj6" path="res://assets/objects/boiler_room_pipe_hatch_open_v1.png" id="42"]
+[ext_resource type="Resource" path="res://resources/objects/tin_whistle.tres" id="43"]
+[ext_resource type="Texture2D" uid="uid://b6mamgk5paaau" path="res://assets/objects/boiler_room_meter_box_closed_v1.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://kgp2cuvll4ls" path="res://assets/objects/boiler_room_meter_box_open_v1.png" id="45"]
+[ext_resource type="Resource" path="res://resources/objects/lift_key.tres" id="46"]
+[ext_resource type="Texture2D" uid="uid://cr6c13ebcej8o" path="res://assets/objects/boiler_room_service_lift_closed_v1.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://dn2qg5dkdiqyc" path="res://assets/objects/boiler_room_service_lift_open_v1.png" id="48"]
+[ext_resource type="Resource" path="res://resources/objects/dose_cup.tres" id="49"]
+[ext_resource type="Script" uid="uid://bbp586rhmwqc7" path="res://scripts/steam_valves.gd" id="50"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="51"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="52"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="53"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="54"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="55"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="56"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="57"]
+
+[node name="BoilerRoom" type="Node2D" unique_id=384626210 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="." unique_id=123408315]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=1747030411]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=801766270]
+unique_name_in_owner = true
+
+[node name="CoalShovel" parent="HiddenObjects" unique_id=1605600535 instance=ExtResource("6")]
+position = Vector2(410, 640)
+rotation = 0.5
+data = ExtResource("7")
+texture_scale = Vector2(0.3788, 0.3788)
+
+[node name="StokersCap" parent="HiddenObjects" unique_id=532885846 instance=ExtResource("6")]
+position = Vector2(124, 163)
+data = ExtResource("8")
+texture_scale = Vector2(0.1818, 0.1818)
+
+[node name="CrackedGauge" parent="HiddenObjects" unique_id=239909369 instance=ExtResource("6")]
+position = Vector2(498, 238)
+data = ExtResource("9")
+texture_scale = Vector2(0.2348, 0.2348)
+
+[node name="OilRag" parent="HiddenObjects" unique_id=1687058138 instance=ExtResource("6")]
+position = Vector2(592, 585)
+data = ExtResource("10")
+texture_scale = Vector2(0.1742, 0.1742)
+
+[node name="BillyCan" parent="HiddenObjects" unique_id=1067735067 instance=ExtResource("6")]
+position = Vector2(668, 352)
+data = ExtResource("11")
+texture_scale = Vector2(0.1818, 0.1818)
+
+[node name="Spanner" parent="HiddenObjects" unique_id=1940573362 instance=ExtResource("6")]
+position = Vector2(175, 612)
+rotation = 0.3
+data = ExtResource("12")
+texture_scale = Vector2(0.2652, 0.2652)
+
+[node name="ClinkerRake" parent="HiddenObjects" unique_id=1641304558 instance=ExtResource("6")]
+position = Vector2(200, 446)
+data = ExtResource("13")
+texture_scale = Vector2(0.5421, 0.5421)
+
+[node name="HalfBurntLedger" parent="HiddenObjects" unique_id=15099112 instance=ExtResource("6")]
+position = Vector2(715, 625)
+rotation = -0.15
+data = ExtResource("14")
+texture_scale = Vector2(0.2348, 0.2348)
+
+[node name="MakersPlate" parent="HiddenObjects" unique_id=686805976 instance=ExtResource("6")]
+position = Vector2(500, 305)
+data = ExtResource("15")
+texture_scale = Vector2(0.25, 0.25)
+
+[node name="CoalBunker" parent="HiddenObjects" unique_id=1164050568 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(80.4, 463.6)
+scale = Vector2(0.3535, 0.3535)
+container_id = &"coal_bunker"
+contents = NodePath("../BuriedSatchel")
+open_title = "You dig into the coal bunker..."
+open_message = "Under the top layer, where the shovel never reached, is something made of leather."
+style = 7
+tint = Color(0.2, 0.2, 0.22, 1)
+size = Vector2(373.404, 313.999)
+closed_texture = ExtResource("17")
+open_texture = ExtResource("18")
+
+[node name="BuriedSatchel" parent="HiddenObjects" unique_id=269787392 instance=ExtResource("6")]
+position = Vector2(80, 455)
+data = ExtResource("19")
+texture_scale = Vector2(0.2273, 0.2273)
+
+[node name="AshPan" parent="HiddenObjects" unique_id=880538144 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(491.1, 495.1)
+scale = Vector2(0.2105, 0.2105)
+container_id = &"ash_pan"
+contents = NodePath("../ScorchedBuckle")
+open_title = "You drag out the ash pan..."
+open_message = "Grey ash, clinker, and one small thing that did not burn."
+style = 4
+tint = Color(0.2, 0.2, 0.22, 1)
+size = Vector2(375.272, 171.01)
+closed_texture = ExtResource("20")
+open_texture = ExtResource("21")
+
+[node name="ScorchedBuckle" parent="HiddenObjects" unique_id=1112285010 instance=ExtResource("6")]
+position = Vector2(491, 496)
+data = ExtResource("22")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="StokersLocker" parent="HiddenObjects" unique_id=492219792 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("16")]
+position = Vector2(338.3, 414.2)
+scale = Vector2(0.4192, 0.4192)
+container_id = &"stokers_locker"
+contents = NodePath("../BurnOrder")
+open_title = "The bolts give way..."
+open_message = "An overcoat, a bottle, and a sheet of the sanatorium's headed paper."
+required_object = NodePath("../Spanner")
+locked_title = "The locker is bolted shut."
+locked_message = "Two rusty bolts hold the stoker's locker shut. You need something to turn them."
+style = 3
+tint = Color(0.25, 0.3, 0.28, 1)
+size = Vector2(219.485, 372.17)
+closed_texture = ExtResource("23")
+open_texture = ExtResource("24")
+
+[node name="BurnOrder" parent="HiddenObjects" unique_id=126614364 instance=ExtResource("6")]
+position = Vector2(330, 430)
+data = ExtResource("25")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="ToolBox" parent="HiddenObjects" unique_id=1985939241 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(850.2, 601.2)
+scale = Vector2(0.2322, 0.2322)
+container_id = &"tool_box"
+contents = NodePath("../LiftCrank")
+open_title = "You open the tool box..."
+open_message = "Files, a hammer, and a cranked handle that belongs to some other machine."
+style = 7
+tint = Color(0.3, 0.14, 0.12, 1)
+size = Vector2(370.302, 331.549)
+closed_texture = ExtResource("26")
+open_texture = ExtResource("27")
+
+[node name="LiftCrank" parent="HiddenObjects" unique_id=1748491084 instance=ExtResource("6")]
+position = Vector2(850, 613)
+data = ExtResource("28")
+texture_scale = Vector2(0.1742, 0.1742)
+
+[node name="FireDoor" parent="HiddenObjects" unique_id=2083335604 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("16")]
+position = Vector2(497.3, 416.4)
+scale = Vector2(0.2749, 0.2749)
+container_id = &"fire_door"
+contents = NodePath("../UnburntFile")
+open_title = "You hook the fire door open with the rake..."
+open_message = "A wall of heat. Wedged behind the grate, out of the flames, is a buff file."
+required_object = NodePath("../ClinkerRake")
+locked_title = "The fire door is too hot to touch."
+locked_message = "The iron door of the furnace glows dull red round the edges. You need something long to hook it open."
+style = 3
+tint = Color(0.2, 0.2, 0.22, 1)
+size = Vector2(371.087, 367.449)
+closed_texture = ExtResource("29")
+open_texture = ExtResource("30")
+
+[node name="UnburntFile" parent="HiddenObjects" unique_id=260876828 instance=ExtResource("6")]
+position = Vector2(490, 412)
+data = ExtResource("31")
+texture_scale = Vector2(0.1894, 0.1894)
+
+[node name="BenchDrawer" parent="HiddenObjects" unique_id=1742593370 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+self_modulate = Color(1, 1.148, 1.412, 1)
+position = Vector2(750, 390.5)
+scale = Vector2(0.25, 0.25)
+container_id = &"bench_drawer"
+contents = NodePath("../StokersPaySlip")
+open_title = "You pull open the bench drawer..."
+open_message = "Washers, string, and a pay slip folded small."
+style = 4
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(240, 100)
+closed_texture = ExtResource("32")
+open_texture = ExtResource("33")
+
+[node name="StokersPaySlip" parent="HiddenObjects" unique_id=652979263 instance=ExtResource("6")]
+position = Vector2(750, 386.5)
+data = ExtResource("34")
+texture_scale = Vector2(0.07, 0.07)
+
+[node name="GaugeCase" parent="HiddenObjects" unique_id=803079007 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(334.3, 191.3)
+scale = Vector2(0.1585, 0.1585)
+container_id = &"gauge_case"
+contents = NodePath("../NightLog")
+open_title = "The lock clicks round to 1911..."
+open_message = "Spare gauge glasses in cotton wool, and the boiler's night log."
+required_code = "1911"
+code_title = "The Gauge Case"
+code_prompt = "A wooden case with a four-number lock. Hobbs sets it to the one number in this room he sees every day."
+code_hint_first = "Wrong. Look at the boiler itself. There is a brass plate riveted to it."
+code_hint_second = "The maker's plate says 'Boiler No. 1911'. The code is 1911."
+code_hint_first_after = 11
+code_hint_second_after = 14
+style = 7
+tint = Color(0.42, 0.3, 0.16, 1)
+size = Vector2(365.894, 334.351)
+closed_texture = ExtResource("35")
+open_texture = ExtResource("36")
+
+[node name="NightLog" parent="HiddenObjects" unique_id=587766038 instance=ExtResource("6")]
+position = Vector2(330, 190)
+data = ExtResource("37")
+texture_scale = Vector2(0.1364, 0.1364)
+
+[node name="LunchTin" parent="HiddenObjects" unique_id=472999179 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(812.4, 342)
+scale = Vector2(0.1577, 0.1577)
+container_id = &"lunch_tin"
+contents = NodePath("../PencilledPlan")
+open_title = "You open the lunch tin..."
+open_message = "A crust, an apple core, and a greasy folded drawing."
+style = 7
+tint = Color(0.2, 0.3, 0.42, 1)
+size = Vector2(374.104, 393.126)
+closed_texture = ExtResource("38")
+open_texture = ExtResource("39")
+
+[node name="PencilledPlan" parent="HiddenObjects" unique_id=1127474021 instance=ExtResource("6")]
+position = Vector2(812, 356)
+data = ExtResource("40")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="PipeHatch" parent="HiddenObjects" unique_id=117620192 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(260.9, 340.3)
+scale = Vector2(0.1063, 0.1063)
+container_id = &"pipe_hatch"
+contents = NodePath("../TinWhistle")
+open_title = "You unscrew the pipe hatch..."
+open_message = "A dark duct full of warm air. Something bright is lodged just inside."
+style = 3
+tint = Color(0.3, 0.33, 0.36, 1)
+size = Vector2(366.889, 404.519)
+closed_texture = ExtResource("41")
+open_texture = ExtResource("42")
+
+[node name="TinWhistle" parent="HiddenObjects" unique_id=576633713 instance=ExtResource("6")]
+position = Vector2(263, 338)
+data = ExtResource("43")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="MeterBox" parent="HiddenObjects" unique_id=706866198 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(871.3, 282.1)
+scale = Vector2(0.1735, 0.1735)
+container_id = &"meter_box"
+contents = NodePath("../LiftKey")
+open_title = "The dial clicks round to 2311..."
+open_message = "Behind the meters hangs a single flat key."
+required_code = "2311"
+code_title = "The Meter Box"
+code_prompt = "An iron meter box with a four-number dial. Hobbs chalks up what he must not forget, and he never forgets the coal."
+code_hint_first = "Wrong. Look for chalk on the coal bunker: a delivery date."
+code_hint_second = "The bunker is chalked 'NEXT COAL 23-11'. Day 23, month 11: the code is 2311."
+code_hint_first_after = 11
+code_hint_second_after = 14
+style = 5
+tint = Color(0.22, 0.24, 0.3, 1)
+size = Vector2(305.529, 368.941)
+closed_texture = ExtResource("44")
+open_texture = ExtResource("45")
+
+[node name="LiftKey" parent="HiddenObjects" unique_id=2111295051 instance=ExtResource("6")]
+position = Vector2(868, 282)
+data = ExtResource("46")
+texture_scale = Vector2(0.1288, 0.1288)
+
+[node name="ServiceLift" parent="HiddenObjects" unique_id=284986725 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("16")]
+position = Vector2(986, 354.3)
+scale = Vector2(0.5139, 0.5139)
+container_id = &"service_lift"
+contents = NodePath("../DoseCup")
+open_title = "The flat key turns and the gate slides back..."
+open_message = "A little lift, just big enough for a tray. Something from upstairs was left on its floor."
+required_object = NodePath("../LiftKey")
+locked_title = "The service lift is locked."
+locked_message = "A lattice gate with a brass lock, and a card: 'DISPENSARY - WARDS'. You need the lift key."
+style = 3
+tint = Color(0.34, 0.3, 0.24, 1)
+size = Vector2(309.429, 527.391)
+closed_texture = ExtResource("47")
+open_texture = ExtResource("48")
+
+[node name="DoseCup" parent="HiddenObjects" unique_id=1321325458 instance=ExtResource("6")]
+position = Vector2(965, 472)
+data = ExtResource("49")
+texture_scale = Vector2(0.0909, 0.0909)
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=1488954753]
+visible = false
+script = ExtResource("4")
+layer = 1
+
+[node name="SteamValves" type="Node2D" parent="." unique_id=58692118]
+script = ExtResource("50")
+jet_zones = [Rect2(0, 100, 285, 460), Rect2(390, 100, 220, 460), Rect2(640, 100, 262, 460)]
+valve_positions = PackedVector2Array(272, 254, 627, 254, 873, 165)
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=555312037]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("51")
+
+[node name="HUD" parent="." unique_id=1546033446 instance=ExtResource("52")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=168602219 instance=ExtResource("53")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=926703453 instance=ExtResource("54")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=1229419036 instance=ExtResource("55")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=292278880 instance=ExtResource("56")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." unique_id=1150789429 instance=ExtResource("57")]

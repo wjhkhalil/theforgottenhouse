@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"snowy_porch"
+room_name = "The Snowy Porch"
+intro_message = "Music is playing in a house that has been empty since 1958. Find the 8 hidden objects. If frost covers something, click it once to rub it clean."
+hint_cooldown_seconds = 20.0
+hint_area_radius = 120.0
+hint_area_offset = 50.0
+chapter_title = "The Winter House - Part One Complete"
+chapter_hook = "The key turns by itself. Inside, the music stops, and a room full of people breathes in."
+final_letter_title = "A Note Under the Door"
+final_letter_text = "To our guest,
+
+You will see footprints leading up to this door. You will not see any going back.
+
+It is always the same evening here. The tree is lit, the candles are lit, and the clock in the last room says one minute to midnight. It has said so for a very long time.
+
+Please come in. Please find out what we did wrong. We would so like it to be tomorrow."
+final_letter_signature = "- Elsie Hollis, age 9"

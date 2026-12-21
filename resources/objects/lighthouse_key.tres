@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://g7elc4kbvdkh" path="res://assets/objects/lighthouse_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"lighthouse_key"
+display_name = "Lighthouse Key"
+description = "A big iron key with a brass tag stamped with a lighthouse."
+collection_message = "You found the lighthouse key!"
+clue_text = "The tag reads 'Blackwater Point Light - Door'. Agnes dropped it when she lifted the girl, and it froze in the meltwater."
+hint_text = "It is frozen in the slab of ice over the drain in the floor. You'll need a saw to cut it out."
+placeholder_style = 132
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

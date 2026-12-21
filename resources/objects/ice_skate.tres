@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/ice_skate_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"ice_skate"
+display_name = "Ice Skate"
+description = "A single white ice skate."
+collection_message = "You found an ice skate!"
+clue_text = "A name is inked inside: 'Elsie Hollis, age 9'. Only one skate came home."
+hint_text = "A skate lies half buried in the snow at the foot of the wall, just right of the steps."
+riddle_text = ""
+placeholder_style = 314
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

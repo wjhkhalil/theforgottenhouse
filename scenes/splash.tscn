@@ -1,0 +1,87 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c55v62ytewvs3" path="res://scripts/splash.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bpx3qko2a0rju" path="res://assets/backgrounds/main_menu_background_v1.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bgbi36lxas56t" path="res://assets/ui/splash_title_v1.png" id="3"]
+[ext_resource type="Script" path="res://scripts/holiday_backdrop.gd" id="hb"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/snowy_porch_background_v1.png" id="hp"]
+
+[node name="Splash" type="Control" unique_id=1076759650]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=1747623659]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.051, 0.078, 0.106, 1)
+
+[node name="Background" type="TextureRect" parent="." unique_id=1886452908]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="HolidayBackdrop" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("hb")
+picture = ExtResource("hp")
+
+[node name="Title" type="TextureRect" parent="." unique_id=2097566306]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.14
+anchor_top = 0.1
+anchor_right = 0.86
+anchor_bottom = 0.32
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HolidayTitle" type="Label" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.84
+anchor_right = 1.0
+anchor_bottom = 0.93
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9, 0.95, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 32
+text = "Holiday Special: The Winter House"
+horizontal_alignment = 1
+vertical_alignment = 1

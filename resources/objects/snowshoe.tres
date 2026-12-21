@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://6twnw54f5g3v" path="res://assets/objects/snowshoe_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"snowshoe"
+display_name = "Snowshoe"
+description = "A wooden snowshoe strung with rawhide."
+collection_message = "You found a snowshoe!"
+clue_text = "Burnt into the frame: 'Blackwater Point Light'. The lighthouse keeper kept winter gear here, so she must have come by often."
+hint_text = "A snowshoe leans against the front of the ice shelves, standing on the floor."
+placeholder_style = 131
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

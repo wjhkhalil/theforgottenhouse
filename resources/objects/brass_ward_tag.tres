@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dmcuc1al65xev" path="res://assets/objects/brass_ward_tag_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"brass_ward_tag"
+display_name = "Brass Ward Tag"
+description = "A round brass tag stamped with a 7."
+collection_message = "You found a brass ward tag!"
+clue_text = "Ward 7. The board says Ward 7 has been closed for years, yet its tag is polished bright from handling."
+hint_text = "It is behind the middle shutter of the bell board: wait for the middle bell."
+placeholder_style = 198
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

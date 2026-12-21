@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dli2obwtbhhas" path="res://assets/objects/pencil_stub_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"pencil_stub"
+display_name = "Pencil Stub"
+description = "A chewed stub of pencil, hidden in plaster."
+collection_message = "You found a pencil stub!"
+clue_text = "Patients on Ward 7 are allowed no pencils and no paper. Someone had this set into their own plaster cast to keep it."
+hint_text = "It is sealed inside the plaster cast on the X-ray table. Roll the X-ray screen over the cast to see it."
+placeholder_style = 210
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

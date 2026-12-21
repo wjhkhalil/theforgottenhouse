@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dww27u5lhk21x" path="res://assets/objects/postcard_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"postcard"
+display_name = "Postcard"
+description = "A picture postcard of a white chapel on a green island."
+collection_message = "You found a postcard!"
+clue_text = "A postcard of the island chapel. On the back: 'Send her to us. The Sisters will keep her safe.' The chapel is across the water."
+hint_text = "One of the loose papers the wind blows about: a postcard with a picture of a white chapel on a green island."
+placeholder_style = 150
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

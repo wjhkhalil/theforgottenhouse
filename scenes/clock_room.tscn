@@ -1,0 +1,169 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/clock_room_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/clock_room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/midnight_clock.gd" id="clock"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="keypad"]
+[ext_resource type="Resource" path="res://resources/objects/party_horn.tres" id="party_horn"]
+[ext_resource type="Resource" path="res://resources/objects/champagne_glass.tres" id="champagne_glass"]
+[ext_resource type="Resource" path="res://resources/objects/calendar_leaf.tres" id="calendar_leaf"]
+[ext_resource type="Resource" path="res://resources/objects/guest_book.tres" id="guest_book"]
+[ext_resource type="Resource" path="res://resources/objects/party_mask.tres" id="party_mask"]
+[ext_resource type="Resource" path="res://resources/objects/second_skate.tres" id="second_skate"]
+[ext_resource type="Resource" path="res://resources/objects/winding_key.tres" id="winding_key"]
+[ext_resource type="Resource" path="res://resources/objects/minute_hand.tres" id="minute_hand"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/clock_room_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/clock_room_music_stool_closed_v1.png" id="MusicStool_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/clock_room_music_stool_open_v1.png" id="MusicStool_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/clock_room_clock_case_closed_v1.png" id="ClockCase_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/clock_room_clock_case_open_v1.png" id="ClockCase_o"]
+
+[node name="ClockRoom" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("room")
+level_data = ExtResource("level")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="MidnightClock" type="Node2D" parent="."]
+script = ExtResource("clock")
+position = Vector2(569, 171)
+radius = 86.0
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="PartyHorn" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("party_horn")
+position = Vector2(322, 664)
+rotation = 0.25
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.33999999999999997)
+modulate = Color(0.58, 0.55, 0.55, 1)
+
+[node name="ChampagneGlass" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("champagne_glass")
+position = Vector2(316, 402)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.62, 0.54, 0.48, 1)
+
+[node name="CalendarLeaf" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("calendar_leaf")
+position = Vector2(1221, 498)
+rotation = 0.1
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.31, 0.24, 0.21, 1)
+
+[node name="GuestBook" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("guest_book")
+position = Vector2(800, 505)
+rotation = 0.04
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.3, 0.28, 0.3, 1)
+
+[node name="PartyMask" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("party_mask")
+position = Vector2(643, 262)
+rotation = 0.15
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.85, 0.72, 0.6, 1)
+
+[node name="SecondSkate" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("second_skate")
+position = Vector2(1050, 511)
+rotation = 0.05
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.25, 0.24, 0.29, 1)
+
+[node name="MusicStool" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"music_stool"
+contents = NodePath("../WindingKey")
+open_title = "You lift the lid of the stool..."
+open_message = "Under the old sheet music lies a brass key with wings."
+style = 7
+tint = Color(0.46, 0.14, 0.17, 1)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("MusicStool_c")
+open_texture = ExtResource("MusicStool_o")
+position = Vector2(972, 494.4)
+size = Vector2(180, 193)
+floor_shadow = 0.8
+
+[node name="WindingKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("winding_key")
+position = Vector2(972, 507)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="ClockCase" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"clock_case"
+contents = NodePath("../MinuteHand")
+open_title = "The four dials click into place..."
+open_message = "The case swings open. Inside, wrapped in a child's scarf, is the clock's missing hand."
+required_code = "1958"
+code_title = "The Clock Case"
+code_prompt = "Four small dials hold the case shut. Scratched beside them in a child's writing: 'The last year.'"
+code_hint_first = "Wrong. Something in this room must show the last year this family ever saw."
+code_hint_second = "The last calendar page, on the right-hand wall, says 31 December 1958. The code is 1958."
+code_hint_first_after = 2
+code_hint_second_after = 4
+style = 3
+tint = Color(0.42, 0.27, 0.18, 1)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("ClockCase_c")
+open_texture = ExtResource("ClockCase_o")
+position = Vector2(569, 425.2)
+size = Vector2(145, 344)
+floor_shadow = 0.0
+
+[node name="MinuteHand" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("minute_hand")
+position = Vector2(569, 426)
+rotation = -1.5
+texture_scale = Vector2(0.4, 0.4)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." instance=ExtResource("keypad")]

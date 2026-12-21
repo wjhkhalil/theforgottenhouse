@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/champagne_glass_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"champagne_glass"
+display_name = "Champagne Glass"
+description = "A wide old champagne glass."
+collection_message = "You found a champagne glass!"
+clue_text = "There is lipstick on the rim and a dry stain at the bottom. It was filled for a midnight that never came."
+hint_text = "It stands at the far end of the party table, among the plates."
+placeholder_style = 327
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

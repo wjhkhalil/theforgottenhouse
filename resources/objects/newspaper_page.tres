@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://wyb2dav35jyc" path="res://assets/objects/newspaper_page_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"newspaper_page"
+display_name = "Newspaper Page"
+description = "A yellowed page from the Blackwater Gazette."
+collection_message = "You found a newspaper page!"
+clue_text = "'Ashworth girl declared dead, 1987.' Agnes circled the photograph. She knew who 'Margaret' really was, and kept the secret."
+hint_text = "A grey newspaper page, one of the loose papers the wind blows around the lamp room."
+placeholder_style = 152
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

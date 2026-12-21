@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bw6o2tptnnkgj" path="res://assets/objects/toy_soldier_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"toy_soldier"
+display_name = "Toy Soldier"
+description = "A painted lead soldier in a parcel that was never delivered."
+collection_message = "You found a toy soldier!"
+clue_text = "The parcel is addressed to 'Toby Hale, Hollowmere' in a mother's careful hand, and postmarked last Christmas. She does not know he is 'dead'."
+hint_text = "It is at the bottom of the mail sack on the floor, in front of the right end of the desk."
+placeholder_style = 204
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

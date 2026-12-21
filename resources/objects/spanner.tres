@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cwtdwxj1577dw" path="res://assets/objects/spanner_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"spanner"
+display_name = "Spanner"
+description = "A long adjustable spanner."
+collection_message = "You found the spanner!"
+clue_text = "Heavy enough to shift the bolts on the stoker's locker."
+hint_text = "It lies on the floor near the coal bunker."
+placeholder_style = 252
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

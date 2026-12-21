@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bdvmph823taf0" path="res://assets/objects/boiler_room_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"boiler_room_key"
+display_name = "Boiler Room Key"
+description = "A warm iron key on a wire hook."
+collection_message = "You found the boiler room key!"
+clue_text = "Left where the warm air dries it, just as Nell wrote. It opens the door to the boiler room."
+hint_text = "It hangs inside the drying cabinet. The cabinet has a four-number lock."
+placeholder_style = 245
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

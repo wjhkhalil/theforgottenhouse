@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bl6noei7yjlgm" path="res://assets/objects/buried_satchel_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"buried_satchel"
+display_name = "Buried Satchel"
+description = "A child's school satchel, black with coal."
+collection_message = "You found the buried satchel!"
+clue_text = "Inside the flap, in careful ink: 'Tobias Hale, Class 3'. It was meant to burn, and somebody buried it instead."
+hint_text = "It is buried in the coal bunker on the left, inside the first jet."
+placeholder_style = 256
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

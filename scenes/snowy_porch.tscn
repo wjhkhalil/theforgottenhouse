@@ -1,0 +1,159 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/snowy_porch_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/snowy_porch_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/frost_cover.gd" id="frost"]
+[ext_resource type="Script" path="res://scripts/snowfall.gd" id="snow"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/objects/cracked_bauble.tres" id="cracked_bauble"]
+[ext_resource type="Resource" path="res://resources/objects/unsigned_card.tres" id="unsigned_card"]
+[ext_resource type="Resource" path="res://resources/objects/candy_cane.tres" id="candy_cane"]
+[ext_resource type="Resource" path="res://resources/objects/ice_skate.tres" id="ice_skate"]
+[ext_resource type="Resource" path="res://resources/objects/tin_soldier.tres" id="tin_soldier"]
+[ext_resource type="Resource" path="res://resources/objects/party_invitation.tres" id="party_invitation"]
+[ext_resource type="Resource" path="res://resources/objects/sleigh_bells.tres" id="sleigh_bells"]
+[ext_resource type="Resource" path="res://resources/objects/front_door_key.tres" id="front_door_key"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/snowy_porch_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/snowy_porch_basket_closed_v1.png" id="PorchBasket_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/snowy_porch_basket_open_v1.png" id="PorchBasket_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/snowy_porch_ice_closed_v1.png" id="KeyIce_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/snowy_porch_ice_open_v1.png" id="KeyIce_o"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/snowy_porch_foreground_v1.png" id="fg"]
+
+[node name="SnowyPorch" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="CrackedBauble" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("cracked_bauble")
+position = Vector2(790, 232)
+rotation = 0
+texture_scale = Vector2(0.4, 0.4)
+
+[node name="UnsignedCard" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("unsigned_card")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(318, 438)
+rotation = -0.12
+modulate = Color(0.6, 0.56, 0.56, 1)
+
+[node name="CandyCane" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("candy_cane")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(549, 304)
+rotation = 0.3
+modulate = Color(0.74, 0.6, 0.6, 1)
+
+[node name="IceSkate" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("ice_skate")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(852, 486)
+rotation = 0.16
+modulate = Color(0.58, 0.6, 0.74, 1)
+
+[node name="TinSoldier" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("tin_soldier")
+position = Vector2(962, 316)
+rotation = 0
+texture_scale = Vector2(0.4, 0.4)
+
+[node name="PartyInvitation" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("party_invitation")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(462, 238)
+rotation = 0.12
+modulate = Color(0.95, 0.7, 0.4, 1)
+
+[node name="PorchBasket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"porch_basket"
+contents = NodePath("../SleighBells")
+open_title = "You lift the lid of the basket..."
+open_message = "Under a red cloth lies a strap of old brass bells."
+style = 6
+tint = Color(0.6, 0.44, 0.28, 1)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("PorchBasket_c")
+open_texture = ExtResource("PorchBasket_o")
+position = Vector2(1108, 445.4)
+size = Vector2(145, 153)
+
+[node name="SleighBells" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("sleigh_bells")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(1108, 456)
+rotation = 0
+modulate = Color(0.85, 0.8, 0.8, 1)
+
+[node name="KeyIce" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"key_ice"
+contents = NodePath("../FrontDoorKey")
+open_title = "The ice splits apart..."
+open_message = "An iron key, tied with a red ribbon."
+hits_to_open = 3
+chip_title = "The ice cracks..."
+style = 9
+tint = Color(0.72, 0.86, 0.95, 1)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("KeyIce_c")
+open_texture = ExtResource("KeyIce_o")
+position = Vector2(440, 480.0)
+size = Vector2(140, 150)
+
+[node name="FrontDoorKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("front_door_key")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(440, 484)
+rotation = 0
+modulate = Color(0.85, 0.88, 1, 1)
+
+[node name="FrostCover" type="Node2D" parent="."]
+script = ExtResource("frost")
+max_frosted = 2
+
+[node name="RoomForeground" type="Node2D" parent="."]
+script = ExtResource("art")
+layer = 1
+replacement_texture = ExtResource("fg")
+
+[node name="Snowfall" type="Node2D" parent="."]
+script = ExtResource("snow")
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

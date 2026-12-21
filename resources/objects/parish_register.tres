@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://croj25wpu2q4s" path="res://assets/objects/parish_register_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"parish_register"
+display_name = "Parish Register"
+description = "A heavy leather-bound register of everyone who came to the chapel."
+collection_message = "You found the parish register!"
+clue_text = "One entry is underlined: 'Sister Margaret, received 1989, no family known.'"
+hint_text = "The register is kept in the parish chest, on the floor to the right of the altar step."
+placeholder_style = 166
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

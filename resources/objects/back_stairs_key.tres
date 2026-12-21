@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/back_stairs_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"back_stairs_key"
+display_name = "Back Stairs Key"
+description = "A long key with a paper label."
+collection_message = "You found the back Stairs Key!"
+clue_text = "The label says 'Elsie's room. Please knock.'"
+hint_text = "It is locked in the tall pantry cupboard. The key to the pantry is in the biscuit jar."
+placeholder_style = 364
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dcygrp7obmd32" path="res://assets/objects/snuff_box_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"snuff_box"
+display_name = "Snuff Box"
+description = "A dented pewter snuff box with a hinged lid."
+collection_message = "You found a snuff box!"
+clue_text = "Inside the lid someone has scratched a tally: seven strokes, and beside the last one, 'still ringing'."
+hint_text = "It is behind the fourth shutter of the bell board. Be quick when its bell rings."
+placeholder_style = 199
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

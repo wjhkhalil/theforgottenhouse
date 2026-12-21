@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cx56vfsaswj18" path="res://assets/objects/pressed_violet_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"pressed_violet"
+display_name = "Pressed Violet"
+description = "A dried violet folded in a scrap of paper."
+collection_message = "You found a pressed violet!"
+clue_text = "Written on the paper: 'From the lake shore, the only time he let me out. May 1988.'"
+hint_text = "The old biscuit tin on the shelf rattles when you touch the shelf."
+placeholder_style = 91
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

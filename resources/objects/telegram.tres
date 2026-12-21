@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://btay327n5a6pk" path="res://assets/objects/telegram_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"telegram"
+display_name = "Telegram"
+description = "A yellow telegram."
+collection_message = "You found a telegram."
+clue_text = "'HE KNOWS M IS ALIVE STOP DO NOT COME TO THE BOATHOUSE STOP E' It was sent three days ago. Eleanor is alive."
+hint_text = "Not every hat box holds a hat. Look at the one on the floor."
+placeholder_style = 18
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

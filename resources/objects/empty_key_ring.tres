@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://detgqag8rwq5p" path="res://assets/objects/empty_key_ring_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"empty_key_ring"
+display_name = "Empty Key Ring"
+description = "A heavy iron ring with paper labels."
+collection_message = "You found an empty key ring."
+clue_text = "Labels for every door in the house, but every key has been taken off. Greaves took them all."
+hint_text = "Something that should jingle hangs silent near the coats."
+placeholder_style = 22
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

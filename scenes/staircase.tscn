@@ -1,0 +1,180 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/staircase_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://ca72juashwlf2" path="res://scripts/staircase_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://ckovyenungwti" path="res://assets/backgrounds/staircase_background_v2.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cuiha5n54qyme" path="res://assets/objects/staircase_mara_portrait_v1.png" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/portrait_nameplate.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/leather_glove.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/hair_ribbon.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/telephone_cord.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/empty_key_ring.tres" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://bf2ptjyml0cnf" path="res://assets/objects/staircase_grandfather_clock_closed_v1.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://co83tn35yfk4b" path="res://assets/objects/staircase_grandfather_clock_open_v1.png" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/iron_key.tres" id="16"]
+[ext_resource type="Texture2D" uid="uid://cs8pjhbedodj1" path="res://assets/objects/staircase_hall_table_drawer_closed_v1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://duugoqnw1vcld" path="res://assets/objects/staircase_hall_table_drawer_open_v2_fit.png" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/boathouse_map.tres" id="19"]
+[ext_resource type="Script" uid="uid://btan3hfq7i4n8" path="res://scripts/room_camera.gd" id="20"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="21"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="22"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="23"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="24"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="25"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="26"]
+
+[sub_resource type="Gradient" id="Gradient_dust"]
+offsets = PackedFloat32Array(0, 0.2, 0.8, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="Staircase" type="Node2D" unique_id=389363882 node_paths=PackedStringArray("room_camera")]
+script = ExtResource("1")
+level_data = ExtResource("2")
+room_camera = NodePath("RoomCamera")
+
+[node name="GameManager" type="Node" parent="." unique_id=240723527]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=1967397500]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+room_size = Vector2(1280, 1440)
+
+[node name="MaraPortrait" type="Sprite2D" parent="." unique_id=2105157213]
+modulate = Color(0.6, 0.62, 0.72, 1)
+position = Vector2(432.5, 260)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6")
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=1343460229]
+unique_name_in_owner = true
+
+[node name="PortraitNameplate" parent="HiddenObjects" unique_id=431514940 instance=ExtResource("7")]
+modulate = Color(0.8, 0.8, 0.85, 1)
+position = Vector2(562, 497)
+rotation = -0.05
+data = ExtResource("8")
+texture_scale = Vector2(0.1818, 0.1818)
+
+[node name="LeatherGlove" parent="HiddenObjects" unique_id=76056846 instance=ExtResource("7")]
+modulate = Color(0.72, 0.72, 0.82, 1)
+position = Vector2(418, 1240)
+rotation = 1.35
+data = ExtResource("9")
+texture_scale = Vector2(0.1742, 0.1045)
+click_size = Vector2(40, 40)
+
+[node name="HairRibbon" parent="HiddenObjects" unique_id=65077349 instance=ExtResource("7")]
+modulate = Color(0.8, 0.82, 0.95, 1)
+position = Vector2(203, 1078)
+rotation = 0.05
+data = ExtResource("10")
+texture_scale = Vector2(0.19, 0.19)
+
+[node name="TelephoneCord" parent="HiddenObjects" unique_id=2118258565 instance=ExtResource("7")]
+modulate = Color(1.35, 1.35, 1.4, 1)
+position = Vector2(441, 1126)
+data = ExtResource("11")
+texture_scale = Vector2(0.2348, 0.2348)
+
+[node name="EmptyKeyRing" parent="HiddenObjects" unique_id=435314932 instance=ExtResource("7")]
+modulate = Color(0.78, 0.78, 0.84, 1)
+position = Vector2(347, 975)
+data = ExtResource("12")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="GrandfatherClock" parent="HiddenObjects" unique_id=2121014231 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+position = Vector2(932, 387)
+scale = Vector2(0.6706, 0.6706)
+container_id = &"grandfather_clock"
+contents = NodePath("../IronKey")
+open_title = "The clock case swings open..."
+open_message = "Behind the still pendulum hangs a small iron key."
+style = 3
+tint = Color(0.3, 0.18, 0.11, 1)
+size = Vector2(119.303, 350.453)
+closed_texture = ExtResource("14")
+open_texture = ExtResource("15")
+
+[node name="IronKey" parent="HiddenObjects" unique_id=594868242 instance=ExtResource("7")]
+modulate = Color(0.85, 0.85, 0.88, 1)
+position = Vector2(919, 412)
+data = ExtResource("16")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="HallTableDrawer" parent="HiddenObjects" unique_id=333240129 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("13")]
+modulate = Color(0.65, 0.68, 0.95, 1)
+self_modulate = Color(0.667, 0.744, 0.909, 1)
+position = Vector2(647, 1119.5)
+scale = Vector2(0.19, 0.125)
+container_id = &"hall_table_drawer"
+contents = NodePath("../BoathouseMap")
+open_title = "The iron key fits the drawer..."
+open_message = "Inside lies a folded map."
+required_object = NodePath("../IronKey")
+locked_title = "The drawer is locked."
+locked_message = "A small keyhole. The key must be somewhere in the house - maybe nearby."
+style = 4
+size = Vector2(428, 288)
+closed_texture = ExtResource("17")
+open_texture = ExtResource("18")
+
+[node name="BoathouseMap" parent="HiddenObjects" unique_id=789491936 instance=ExtResource("7")]
+modulate = Color(0.8, 0.8, 0.86, 1)
+position = Vector2(647, 1107.6)
+rotation = 0.04
+data = ExtResource("19")
+texture_scale = Vector2(0.1, 0.05)
+click_size = Vector2(44, 26)
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=1917237710]
+visible = false
+script = ExtResource("4")
+layer = 1
+room_size = Vector2(1280, 1440)
+
+[node name="DustMotes" type="CPUParticles2D" parent="." unique_id=24355669]
+position = Vector2(590, 680)
+amount = 32
+lifetime = 10.0
+preprocess = 10.0
+emission_shape = 3
+emission_rect_extents = Vector2(110, 240)
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, -3)
+initial_velocity_min = 2.0
+initial_velocity_max = 6.0
+scale_amount_min = 1.5
+scale_amount_max = 2.5
+color = Color(0.85, 0.9, 1, 0.4)
+color_ramp = SubResource("Gradient_dust")
+
+[node name="RoomCamera" type="Camera2D" parent="." unique_id=2323333]
+script = ExtResource("20")
+room_size = Vector2(1280, 1440)
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=1119482219]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("21")
+
+[node name="HUD" parent="." unique_id=1613872512 instance=ExtResource("22")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=1246064727 instance=ExtResource("23")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=2068320749 instance=ExtResource("24")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=1106689067 instance=ExtResource("25")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=2129711651 instance=ExtResource("26")]
+unique_name_in_owner = true

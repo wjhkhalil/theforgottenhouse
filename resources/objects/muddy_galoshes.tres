@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://0nf2jopgnqew" path="res://assets/objects/muddy_galoshes_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"muddy_galoshes"
+display_name = "Muddy Galoshes"
+description = "A pair of rubber overshoes, wet with mud."
+collection_message = "You found the muddy galoshes!"
+clue_text = "Fresh mud from the moor road. She has already been down to the station tonight."
+hint_text = "They are on the floor behind you. Tilt the mirror DOWN to see them."
+placeholder_style = 293
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

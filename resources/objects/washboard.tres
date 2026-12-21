@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bqn2yko6h60uu" path="res://assets/objects/washboard_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"washboard"
+display_name = "Washboard"
+description = "A ribbed zinc washboard in a wooden frame."
+collection_message = "You found the washboard!"
+clue_text = "On the back, in pencil: 'Ward 7 - by hand - do NOT send out.' Nothing from that ward ever leaves the building."
+hint_text = "It leans against the wash copper."
+placeholder_style = 231
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

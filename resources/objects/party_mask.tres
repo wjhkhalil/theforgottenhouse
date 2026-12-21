@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/party_mask_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"party_mask"
+display_name = "Party Mask"
+description = "A black and gold party mask."
+collection_message = "You found a party mask!"
+clue_text = "'Mr Hollis' is sewn inside. He told everyone he could not remember what his own face looked like."
+hint_text = "Something black and gold is caught in the gears below the clock face, on the right."
+placeholder_style = 330
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

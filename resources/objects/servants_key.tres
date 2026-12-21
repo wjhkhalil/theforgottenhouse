@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://d3ffyhn6y0b8a" path="res://assets/objects/servants_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"servants_key"
+display_name = "Servants' Door Key"
+description = "A long old iron key."
+collection_message = "You found the servants' door key."
+clue_text = "Labelled 'Servants' Door'. Mother hid it where the bread sleeps, just as her card said."
+hint_text = "Where does the bread sleep? Look for a box on the counter."
+riddle_text = "I sleep where the bread does"
+placeholder_style = 48
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

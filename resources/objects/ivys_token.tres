@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b2vgcp0onsjks" path="res://assets/objects/ivys_token_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"ivys_token"
+display_name = "Locker Token"
+description = "A numbered brass token on a bootlace."
+collection_message = "You found the locker token!"
+clue_text = "Ivy found it under the nurses' desk. It opens the nurses' locker."
+hint_text = "Ivy has it. She wants her hair slide back first."
+placeholder_style = 313
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

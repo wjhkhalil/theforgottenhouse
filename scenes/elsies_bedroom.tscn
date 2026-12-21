@@ -1,0 +1,167 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/elsies_bedroom_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/elsies_bedroom_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Script" path="res://scripts/look_alikes.gd" id="alike"]
+[ext_resource type="Resource" path="res://resources/objects/paper_star.tres" id="paper_star"]
+[ext_resource type="Resource" path="res://resources/objects/snow_globe.tres" id="snow_globe"]
+[ext_resource type="Resource" path="res://resources/objects/red_mitten.tres" id="red_mitten"]
+[ext_resource type="Resource" path="res://resources/objects/school_letter.tres" id="school_letter"]
+[ext_resource type="Resource" path="res://resources/objects/elsies_diary.tres" id="elsies_diary"]
+[ext_resource type="Resource" path="res://resources/objects/school_cap.tres" id="school_cap"]
+[ext_resource type="Resource" path="res://resources/objects/dolls_house_key.tres" id="dolls_house_key"]
+[ext_resource type="Resource" path="res://resources/objects/second_clock_key.tres" id="second_clock_key"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/elsies_bedroom_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/elsies_bedroom_music_box_closed_v1.png" id="MusicBox_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/elsies_bedroom_music_box_open_v1.png" id="MusicBox_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/elsies_bedroom_dolls_house_closed_v1.png" id="DollsHouse_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/elsies_bedroom_dolls_house_open_v1.png" id="DollsHouse_o"]
+
+[node name="ElsiesBedroom" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="PaperStar" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("paper_star")
+position = Vector2(493, 151)
+rotation = 0.1
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.62, 0.55, 0.48, 1)
+
+[node name="SnowGlobe" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("snow_globe")
+position = Vector2(688, 219)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.5, 0.52, 0.6, 1)
+
+[node name="RedMitten" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("red_mitten")
+position = Vector2(212, 505)
+rotation = 0.5
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.55, 0.42, 0.5, 1)
+
+[node name="SchoolLetter" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("school_letter")
+position = Vector2(334, 383)
+rotation = 0.04
+skew = 0.5
+click_padding = 8.0
+texture_scale = Vector2(0.42, 0.14)
+modulate = Color(0.85, 0.68, 0.48, 1)
+
+[node name="ElsiesDiary" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("elsies_diary")
+position = Vector2(482, 204)
+rotation = 0.04
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.6, 0.55, 0.55, 1)
+
+[node name="SchoolHat" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("school_cap")
+position = Vector2(1158, 486)
+rotation = -0.05
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.46, 0.45, 0.46, 1)
+
+[node name="MusicBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"music_box"
+contents = NodePath("../DollsHouseKey")
+open_title = "The music box begins to play..."
+open_message = "A tiny skater turns on a mirror. Beside her lies an even tinier key."
+style = 1
+tint = Color(0.42, 0.22, 0.26, 1)
+position = Vector2(815, 216.0)
+scale = Vector2(0.4, 0.4)
+size = Vector2(130, 110)
+closed_texture = ExtResource("MusicBox_c")
+open_texture = ExtResource("MusicBox_o")
+floor_shadow = 0.0
+
+[node name="DollsHouseKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("dolls_house_key")
+position = Vector2(815, 222)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.9, 0.9, 0.9, 1)
+
+[node name="DollsHouse" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("container")]
+container_id = &"dolls_house"
+contents = NodePath("../SecondClockKey")
+open_title = "The front of the doll's house swings open..."
+open_message = "Every room is this house, in miniature. Where the clock should be, there is a key."
+required_object = NodePath("../DollsHouseKey")
+locked_title = "The doll's house is locked."
+locked_message = "The keyhole is no bigger than a pea. The key must be somewhere just as delicate."
+style = 3
+tint = Color(0.5, 0.4, 0.42, 1)
+position = Vector2(640, 418.2)
+scale = Vector2(0.4, 0.4)
+size = Vector2(335, 349)
+closed_texture = ExtResource("DollsHouse_c")
+open_texture = ExtResource("DollsHouse_o")
+floor_shadow = 0.8
+
+[node name="SecondClockKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("second_clock_key")
+position = Vector2(640, 425)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.85, 0.8, 0.75, 1)
+
+[node name="LookAlikes" type="Node2D" parent="."]
+script = ExtResource("alike")
+decoy_of = [NodePath("../HiddenObjects/PaperStar"), NodePath("../HiddenObjects/PaperStar"), NodePath("../HiddenObjects/PaperStar")]
+decoy_positions = PackedVector2Array(395, 145, 456, 154, 848, 152)
+decoy_hues = PackedFloat32Array(0.5, 0, -0.1)
+decoy_saturations = PackedFloat32Array(0.5, 0, 1.1)
+decoy_tints = PackedColorArray(0.6, 0.6, 0.62, 1, 0.55, 0.55, 0.58, 1, 0.55, 0.48, 0.46, 1)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

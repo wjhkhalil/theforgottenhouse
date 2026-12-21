@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dwjry08kr2nkk" path="res://assets/objects/fire_bell_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"fire_bell_key"
+display_name = "Fire Bell Key"
+description = "A red-painted key on a loop of string."
+collection_message = "You found the fire bell key!"
+clue_text = "Winnie saw where the night nurse dropped it and has had it under her pillow ever since. It opens the fire bell box."
+hint_text = "Winnie has it. She wants her cloth rabbit back first."
+placeholder_style = 316
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

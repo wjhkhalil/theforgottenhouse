@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c474yxc1qf5u0" path="res://assets/objects/dropped_torch_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"dropped_torch"
+display_name = "Dropped Torch"
+description = "An electric torch, still switched on."
+collection_message = "You found a dropped torch!"
+clue_text = "Still switched on, lying at the bottom of the slip. Whoever dropped it ran off through the water rather than stop to pick it up."
+hint_text = "A faint light glows under the water in the slip. Wait for it to drain."
+placeholder_style = 75
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

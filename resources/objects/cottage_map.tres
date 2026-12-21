@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://crg345b6nf8f3" path="res://assets/objects/cottage_map_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"cottage_map"
+display_name = "Cottage Map"
+description = "A hand-drawn map of the lake."
+collection_message = "You found a map to Vane's cottage!"
+clue_text = "Drawn in Vane's neat hand: a path across the lake from the island to a cottage on the far shore, marked with a cross."
+hint_text = "The map is in the vestry. Open the arched vestry door with the vestry key."
+placeholder_style = 176
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

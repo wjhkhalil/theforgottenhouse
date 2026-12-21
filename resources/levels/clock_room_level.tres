@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"clock_room"
+room_name = "The New Year Clock Room"
+intro_message = "The great clock has said one minute to midnight since 1958. Its long hand is missing. Find the 8 hidden objects and let the New Year in."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 120.0
+hint_area_offset = 50.0
+victory_delay_seconds = 6.0
+chapter_title = "Happy New Year"
+chapter_hook = "The clock strikes twelve. Four voices cheer, very far away, and the house is quiet at last. Outside, for the first time in years, the sun is coming up."
+final_letter_title = "The Last Page of the Guest Book"
+final_letter_text = "To our guest,
+
+It is tomorrow! It is really tomorrow!
+
+Mother cried and Father laughed, and then he remembered all our names. We are going out to see the snow before it melts. I have both my skates now.
+
+I was afraid that if the party ended there would never be another one. But you can't have a new year until you let go of the old one.
+
+Thank you for staying until midnight.
+
+You can go home now."
+final_letter_signature = "- Elsie Hollis, age 10"

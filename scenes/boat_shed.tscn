@@ -1,0 +1,239 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/boat_shed_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://c1s3tfv81rtny" path="res://scripts/boat_shed_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://c56gofqvtvlrd" path="res://assets/backgrounds/boat_shed_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/handkerchief.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/train_ticket.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/coat_button.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/ship_bell.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/dropped_torch.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/maras_purse.tres" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://cd45f2mdautt1" path="res://assets/objects/boat_shed_first_aid_box_closed_v1.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://ddnmnb5jpd37j" path="res://assets/objects/boat_shed_first_aid_box_open_v1.png" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/ether_bottle.tres" id="16"]
+[ext_resource type="Texture2D" uid="uid://bmwqq2h526cgw" path="res://assets/objects/boat_shed_strongbox_closed_v1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://bpx7mxtqckh3w" path="res://assets/objects/boat_shed_strongbox_open_v1.png" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/bench_key.tres" id="19"]
+[ext_resource type="Texture2D" uid="uid://bcrxsliflmulo" path="res://assets/objects/boat_shed_workbench_drawer_closed_v2.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://c6kcl3c6pbmwi" path="res://assets/objects/boat_shed_workbench_drawer_open_v2.png" id="21"]
+[ext_resource type="Resource" path="res://resources/objects/bank_receipt.tres" id="22"]
+[ext_resource type="Texture2D" uid="uid://nx4hqkmpkgf" path="res://assets/objects/boat_shed_net_basket_closed_v1.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://cl08xaqhkxwif" path="res://assets/objects/boat_shed_net_basket_open_v1.png" id="24"]
+[ext_resource type="Resource" path="res://resources/objects/diving_goggles.tres" id="25"]
+[ext_resource type="Texture2D" uid="uid://dljy1qp7rs475" path="res://assets/objects/boat_shed_tool_chest_closed_v1.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://cd7yci3kxp3no" path="res://assets/objects/boat_shed_tool_chest_open_v1.png" id="27"]
+[ext_resource type="Resource" path="res://resources/objects/loft_key.tres" id="28"]
+[ext_resource type="Script" uid="uid://dji4taa0t5sv8" path="res://scripts/tide_water.gd" id="29"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="30"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="31"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="32"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="33"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="34"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="35"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="36"]
+
+[node name="BoatShed" type="Node2D" unique_id=1873473045 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="." unique_id=889453505]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=1759709838]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=184785822]
+unique_name_in_owner = true
+
+[node name="Handkerchief" parent="HiddenObjects" unique_id=1489511873 instance=ExtResource("6")]
+modulate = Color(0.86, 0.72, 0.56, 1)
+position = Vector2(176, 295)
+data = ExtResource("7")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="TrainTicket" parent="HiddenObjects" unique_id=1935303641 instance=ExtResource("6")]
+modulate = Color(0.86, 0.72, 0.56, 1)
+position = Vector2(969, 167)
+rotation = -0.06
+data = ExtResource("8")
+texture_scale = Vector2(0.1288, 0.1288)
+
+[node name="CoatButton" parent="HiddenObjects" unique_id=1863233934 instance=ExtResource("6")]
+modulate = Color(0.9, 0.8, 0.65, 1)
+position = Vector2(306, 309)
+data = ExtResource("9")
+texture_scale = Vector2(0.0682, 0.05)
+
+[node name="ShipBell" parent="HiddenObjects" unique_id=1539282215 instance=ExtResource("6")]
+modulate = Color(0.9, 0.78, 0.64, 1)
+position = Vector2(570, 598)
+rotation = 1.25
+data = ExtResource("10")
+texture_scale = Vector2(0.2121, 0.2121)
+
+[node name="DroppedTorch" parent="HiddenObjects" unique_id=2103429524 instance=ExtResource("6")]
+modulate = Color(0.9, 0.78, 0.64, 1)
+position = Vector2(612, 674)
+rotation = -0.1
+data = ExtResource("11")
+texture_scale = Vector2(0.2273, 0.2273)
+
+[node name="MarasPurse" parent="HiddenObjects" unique_id=2032831124 instance=ExtResource("6")]
+modulate = Color(1, 0.92, 0.82, 1)
+position = Vector2(452, 618)
+rotation = 0.1
+data = ExtResource("12")
+texture_scale = Vector2(0.1742, 0.1742)
+
+[node name="FirstAidBox" parent="HiddenObjects" unique_id=1127945524 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.82, 0.68, 0.5, 1)
+position = Vector2(205, 148)
+scale = Vector2(0.1429, 0.1429)
+container_id = &"first_aid_box"
+contents = NodePath("../EtherBottle")
+open_title = "You open the first-aid box..."
+open_message = "No bandages at all. Just one brown bottle, half empty."
+style = 3
+tint = Color(0.82, 0.8, 0.74, 1)
+size = Vector2(378, 392)
+closed_texture = ExtResource("14")
+open_texture = ExtResource("15")
+
+[node name="EtherBottle" parent="HiddenObjects" unique_id=396290030 instance=ExtResource("6")]
+modulate = Color(0.86, 0.72, 0.56, 1)
+position = Vector2(208, 160)
+data = ExtResource("16")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="Strongbox" parent="HiddenObjects" unique_id=498057835 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.9, 0.78, 0.64, 1)
+position = Vector2(745, 626)
+scale = Vector2(0.2523, 0.2523)
+container_id = &"strongbox"
+contents = NodePath("../BenchKey")
+open_title = "You prise open the rusty strongbox..."
+open_message = "Lake water pours out. Inside is a small key with a tag."
+tint = Color(0.36, 0.3, 0.26, 1)
+size = Vector2(340.815, 277.407)
+closed_texture = ExtResource("17")
+open_texture = ExtResource("18")
+
+[node name="BenchKey" parent="HiddenObjects" unique_id=75858266 instance=ExtResource("6")]
+modulate = Color(0.9, 0.78, 0.64, 1)
+position = Vector2(745, 610)
+rotation = 0.9
+data = ExtResource("19")
+texture_scale = Vector2(0.1061, 0.1061)
+
+[node name="WorkbenchDrawer" parent="HiddenObjects" unique_id=203593685 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("13")]
+self_modulate = Color(1.2, 1.244, 1.286, 1)
+position = Vector2(240, 328)
+scale = Vector2(0.2033, 0.2033)
+container_id = &"workbench_drawer"
+contents = NodePath("../BankReceipt")
+open_title = "The little key turns..."
+open_message = "The drawer slides out. On top of the screws and nails is a folded bank slip."
+required_object = NodePath("../BenchKey")
+locked_title = "The workbench drawer is locked."
+locked_message = "A small steel lock. The key isn't anywhere dry."
+style = 4
+tint = Color(0.34, 0.24, 0.16, 1)
+size = Vector2(344.368, 137.747)
+closed_texture = ExtResource("20")
+open_texture = ExtResource("21")
+
+[node name="BankReceipt" parent="HiddenObjects" unique_id=793699939 instance=ExtResource("6")]
+modulate = Color(0.86, 0.72, 0.56, 1)
+position = Vector2(242, 320)
+rotation = 0.03
+data = ExtResource("22")
+texture_scale = Vector2(0.11, 0.05)
+
+[node name="NetBasket" parent="HiddenObjects" unique_id=785455737 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.88, 0.78, 0.66, 1)
+position = Vector2(949, 225)
+scale = Vector2(0.173, 0.173)
+container_id = &"net_basket"
+contents = NodePath("../DivingGoggles")
+open_title = "You pull the old nets out of the basket..."
+open_message = "Tangled in the bottom, still dripping, is a pair of goggles."
+style = 6
+tint = Color(0.5, 0.42, 0.28, 1)
+size = Vector2(335.19, 288.957)
+closed_texture = ExtResource("23")
+open_texture = ExtResource("24")
+
+[node name="DivingGoggles" parent="HiddenObjects" unique_id=382704155 instance=ExtResource("6")]
+modulate = Color(0.86, 0.72, 0.56, 1)
+position = Vector2(955, 220)
+data = ExtResource("25")
+texture_scale = Vector2(0.1212, 0.1212)
+
+[node name="ToolChest" parent="HiddenObjects" unique_id=1149269845 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.88, 0.78, 0.66, 1)
+position = Vector2(946, 390)
+scale = Vector2(0.2404, 0.2404)
+container_id = &"tool_chest"
+contents = NodePath("../LoftKey")
+open_title = "The lock clicks open..."
+open_message = "Under the trays of tools lies a long iron key."
+required_code = "2350"
+code_title = "The Tool Chest"
+code_prompt = "A heavy tool chest with a four-number lock. Someone has scratched on the lid: 'When the last train leaves.'"
+code_hint_first = "Wrong. Someone in this shed has a train to catch tonight. Look for their ticket."
+code_hint_second = "The train ticket on the notice board says 23:50. The code is 2350."
+code_hint_first_after = 5
+code_hint_second_after = 8
+tint = Color(0.22, 0.3, 0.4, 1)
+size = Vector2(341.028, 216.262)
+closed_texture = ExtResource("26")
+open_texture = ExtResource("27")
+
+[node name="LoftKey" parent="HiddenObjects" unique_id=68353407 instance=ExtResource("6")]
+modulate = Color(0.86, 0.72, 0.56, 1)
+position = Vector2(946, 384)
+rotation = 0.1
+data = ExtResource("28")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="TideWater" type="Node2D" parent="." unique_id=1243858145]
+script = ExtResource("29")
+slip_rect = Rect2(270, 470, 730, 250)
+slip_outline = PackedVector2Array(320, 400, 925, 400, 925, 652, 1000, 720, 270, 720, 320, 690)
+back_wall = Rect2(505, 410, 295, 140)
+lantern_x = 620.0
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=559188870]
+visible = false
+script = ExtResource("4")
+layer = 1
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=1099325008]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("30")
+
+[node name="HUD" parent="." unique_id=1683239092 instance=ExtResource("31")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=1495429409 instance=ExtResource("32")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=315227735 instance=ExtResource("33")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=1758104592 instance=ExtResource("34")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=1270098223 instance=ExtResource("35")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." unique_id=1876826415 instance=ExtResource("36")]

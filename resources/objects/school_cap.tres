@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/school_cap_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"school_cap"
+display_name = "New School Hat"
+description = "A grey felt school hat with a dark ribbon."
+collection_message = "You found the new School Hat!"
+clue_text = "It has never been worn. The price is still on it."
+hint_text = "Something grey sits on the grey coat, on top of the packed trunk."
+placeholder_style = 370
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

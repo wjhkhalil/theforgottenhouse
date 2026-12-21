@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://mfj6yxtks0bx" path="res://assets/objects/sugar_pills_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"sugar_pills"
+display_name = "Sugar Pills"
+description = "A tray of plain white pills, freshly rolled."
+collection_message = "You found the sugar pills!"
+clue_text = "Sugar and nothing else. The dispenser has been swapping them for the real ones. For how long?"
+hint_text = "They are in the case of the pill machine at the right end of the counter."
+placeholder_style = 283
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c5jsxvlu4gpdv" path="res://assets/objects/forged_signatures_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"forged_signatures"
+display_name = "Forged Signatures"
+description = "A page of practice signatures."
+collection_message = "You found a page of forged signatures."
+clue_text = "'Eleanor Ashworth', written again and again, each one a little better. He has been learning to forge her name."
+hint_text = "Something written over and over lies on the blotter."
+placeholder_style = 51
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

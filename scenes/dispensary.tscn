@@ -1,0 +1,389 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/dispensary_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://bltvgyjq6u3gr" path="res://scripts/dispensary_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://d1qdvrbff0ano" path="res://assets/backgrounds/dispensary_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/blue_bottle.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/brass_weight.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/pill_box.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/measuring_glass.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/ointment_jar.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/medicine_spoon.tres" id="12"]
+[ext_resource type="Resource" path="res://resources/objects/apothecary_scales.tres" id="13"]
+[ext_resource type="Resource" path="res://resources/objects/prescription_spike.tres" id="14"]
+[ext_resource type="Resource" path="res://resources/objects/label_roll.tres" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/pestle.tres" id="16"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="17"]
+[ext_resource type="Texture2D" uid="uid://cg365hjxgr6dc" path="res://assets/objects/dispensary_poison_cupboard_closed_v1.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://dwgahljul58qh" path="res://assets/objects/dispensary_poison_cupboard_open_v1.png" id="19"]
+[ext_resource type="Resource" path="res://resources/objects/chloral_bottle.tres" id="20"]
+[ext_resource type="Texture2D" uid="uid://bhqkcrudjabao" path="res://assets/objects/dispensary_powder_drawer_closed_v2.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://m83vlry36qpk" path="res://assets/objects/dispensary_powder_drawer_open_v3.png" id="22"]
+[ext_resource type="Resource" path="res://resources/objects/dose_book.tres" id="23"]
+[ext_resource type="Texture2D" uid="uid://de1n0umav2ekx" path="res://assets/objects/dispensary_label_drawer_closed_v2.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://y4m70lrw0sns" path="res://assets/objects/dispensary_label_drawer_open_v3.png" id="25"]
+[ext_resource type="Resource" path="res://resources/objects/blank_death_forms.tres" id="26"]
+[ext_resource type="Texture2D" uid="uid://b55jcswemmjpr" path="res://assets/objects/dispensary_ice_chest_closed_v1.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://bbi7u6tdl1cfn" path="res://assets/objects/dispensary_ice_chest_open_v1.png" id="28"]
+[ext_resource type="Resource" path="res://resources/objects/sealed_ampoules.tres" id="29"]
+[ext_resource type="Texture2D" uid="uid://dssl04dyib3ec" path="res://assets/objects/dispensary_bureau_closed_v2.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://hcydv0h6xsd2" path="res://assets/objects/dispensary_bureau_open_v2.png" id="31"]
+[ext_resource type="Resource" path="res://resources/objects/standing_orders.tres" id="32"]
+[ext_resource type="Texture2D" uid="uid://begbjnp74ylvf" path="res://assets/objects/dispensary_leech_jar_closed_v1.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://kageronvf848" path="res://assets/objects/dispensary_leech_jar_open_v1.png" id="34"]
+[ext_resource type="Resource" path="res://resources/objects/bureau_key.tres" id="35"]
+[ext_resource type="Texture2D" uid="uid://chkkufljun6hp" path="res://assets/objects/dispensary_pill_machine_closed_v1.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://b30r87qy17ixj" path="res://assets/objects/dispensary_pill_machine_open_v1.png" id="37"]
+[ext_resource type="Resource" path="res://resources/objects/sugar_pills.tres" id="38"]
+[ext_resource type="Texture2D" uid="uid://cnf0o2vx8q2ks" path="res://assets/objects/dispensary_white_coat_closed_v2.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://dmex7nflxjgln" path="res://assets/objects/dispensary_white_coat_open_v2.png" id="40"]
+[ext_resource type="Resource" path="res://resources/objects/resignation_draft.tres" id="41"]
+[ext_resource type="Texture2D" uid="uid://chkm8vd6y113c" path="res://assets/objects/dispensary_scales_case_closed_v1.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://cyt2gbj26kfvk" path="res://assets/objects/dispensary_scales_case_open_v1.png" id="43"]
+[ext_resource type="Resource" path="res://resources/objects/ward_chart.tres" id="44"]
+[ext_resource type="Texture2D" uid="uid://xvikqifgohxv" path="res://assets/objects/dispensary_controlled_safe_closed_v1.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://bpr54ck185unj" path="res://assets/objects/dispensary_controlled_safe_open_v1.png" id="46"]
+[ext_resource type="Resource" path="res://resources/objects/matrons_office_key.tres" id="47"]
+[ext_resource type="Texture2D" uid="uid://lbcncsbk7ju0" path="res://assets/objects/dispensary_office_door_closed_v2.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://bqik6x0v3tcs4" path="res://assets/objects/dispensary_office_door_open_v2.png" id="49"]
+[ext_resource type="Resource" path="res://resources/objects/crane_telegram.tres" id="50"]
+[ext_resource type="Script" uid="uid://cgv0tmja44hhf" path="res://scripts/look_alikes.gd" id="51"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="52"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="53"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="54"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="55"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="56"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="57"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="58"]
+
+[node name="Dispensary" type="Node2D" unique_id=602782837 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="." unique_id=340172326]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=827779591]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=1888531363]
+unique_name_in_owner = true
+
+[node name="BlueBottle" parent="HiddenObjects" unique_id=185830640 instance=ExtResource("6")]
+position = Vector2(662, 237)
+data = ExtResource("7")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="BrassWeight" parent="HiddenObjects" unique_id=1507648784 instance=ExtResource("6")]
+position = Vector2(394, 380)
+data = ExtResource("8")
+texture_scale = Vector2(0.0909, 0.0909)
+
+[node name="PillBox" parent="HiddenObjects" unique_id=658490016 instance=ExtResource("6")]
+position = Vector2(774, 381)
+data = ExtResource("9")
+texture_scale = Vector2(0.1061, 0.1061)
+
+[node name="MeasuringGlass" parent="HiddenObjects" unique_id=2113886079 instance=ExtResource("6")]
+position = Vector2(375, 196)
+data = ExtResource("10")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="OintmentJar" parent="HiddenObjects" unique_id=1613821465 instance=ExtResource("6")]
+position = Vector2(865, 318)
+data = ExtResource("11")
+texture_scale = Vector2(0.0909, 0.0909)
+
+[node name="MedicineSpoon" parent="HiddenObjects" unique_id=307628295 instance=ExtResource("6")]
+position = Vector2(501, 361)
+rotation = 1.05
+data = ExtResource("12")
+texture_scale = Vector2(0.1364, 0.1364)
+
+[node name="ApothecaryScales" parent="HiddenObjects" unique_id=841274451 instance=ExtResource("6")]
+position = Vector2(694, 362)
+data = ExtResource("13")
+texture_scale = Vector2(0.2424, 0.2424)
+
+[node name="PrescriptionSpike" parent="HiddenObjects" unique_id=1005956399 instance=ExtResource("6")]
+position = Vector2(302, 373)
+data = ExtResource("14")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="LabelRoll" parent="HiddenObjects" unique_id=633122949 instance=ExtResource("6")]
+position = Vector2(928, 320)
+data = ExtResource("15")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="Pestle" parent="HiddenObjects" unique_id=1247288324 instance=ExtResource("6")]
+position = Vector2(643, 384)
+data = ExtResource("16")
+texture_scale = Vector2(0.1364, 0.1364)
+
+[node name="PoisonCupboard" parent="HiddenObjects" unique_id=809666030 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(255, 138)
+scale = Vector2(0.2021, 0.2021)
+container_id = &"poison_cupboard"
+contents = NodePath("../ChloralBottle")
+open_title = "The lock clicks round to 2130..."
+open_message = "Rows of ribbed bottles, and at the front a brown one marked with a skull."
+required_code = "2130"
+code_title = "The Poison Cupboard"
+code_prompt = "The poison cupboard has a four-number lock. A card says: 'Set to the hour of the night round.'"
+code_hint_first = "Wrong. The hour of the night round is written in the dose book, in the powder drawer."
+code_hint_second = "The dose book has a tick for every night at 21.30. The code is 2130."
+code_hint_first_after = 12
+code_hint_second_after = 15
+style = 3
+tint = Color(0.3, 0.12, 0.1, 1)
+size = Vector2(366.105, 405.684)
+closed_texture = ExtResource("18")
+open_texture = ExtResource("19")
+
+[node name="ChloralBottle" parent="HiddenObjects" unique_id=228867136 instance=ExtResource("6")]
+position = Vector2(255, 140)
+data = ExtResource("20")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="PowderDrawer" parent="HiddenObjects" unique_id=1003409088 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+self_modulate = Color(0.939, 1, 1.071, 1)
+position = Vector2(387.5, 429.5)
+scale = Vector2(0.25, 0.25)
+container_id = &"powder_drawer"
+contents = NodePath("../DoseBook")
+open_title = "You pull open the powder drawer..."
+open_message = "Folded papers of powder, and a narrow ruled book."
+style = 4
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(340, 120)
+closed_texture = ExtResource("21")
+open_texture = ExtResource("22")
+
+[node name="DoseBook" parent="HiddenObjects" unique_id=1510528754 instance=ExtResource("6")]
+position = Vector2(387.5, 425.5)
+data = ExtResource("23")
+texture_scale = Vector2(0.0487, 0.0487)
+
+[node name="LabelDrawer" parent="HiddenObjects" unique_id=1614810178 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+self_modulate = Color(1.085, 1.182, 1.308, 1)
+position = Vector2(496.5, 429.5)
+scale = Vector2(0.25, 0.25)
+container_id = &"label_drawer"
+contents = NodePath("../BlankDeathForms")
+open_title = "You pull open the label drawer..."
+open_message = "Gum, a rubber stamp, and a pad of printed forms."
+style = 4
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(332, 120)
+closed_texture = ExtResource("24")
+open_texture = ExtResource("25")
+
+[node name="BlankDeathForms" parent="HiddenObjects" unique_id=474876026 instance=ExtResource("6")]
+position = Vector2(496.5, 425.5)
+data = ExtResource("26")
+texture_scale = Vector2(0.0493, 0.0493)
+
+[node name="IceChest" parent="HiddenObjects" unique_id=1312668002 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(905, 590)
+scale = Vector2(0.257, 0.257)
+container_id = &"ice_chest"
+contents = NodePath("../SealedAmpoules")
+open_title = "You lift the lid of the ice chest..."
+open_message = "Sawdust and half-melted ice, and a card of glass ampoules."
+style = 7
+tint = Color(0.62, 0.66, 0.66, 1)
+size = Vector2(396.873, 404.654)
+closed_texture = ExtResource("27")
+open_texture = ExtResource("28")
+
+[node name="SealedAmpoules" parent="HiddenObjects" unique_id=2061037535 instance=ExtResource("6")]
+position = Vector2(905, 600)
+data = ExtResource("29")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="Bureau" parent="HiddenObjects" unique_id=397946150 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(613, 474)
+scale = Vector2(0.25, 0.25)
+container_id = &"bureau"
+contents = NodePath("../StandingOrders")
+open_title = "The slimy little key turns..."
+open_message = "The bureau flap drops. Bills, receipts, and two pages in a hand you know."
+required_object = NodePath("../BureauKey")
+locked_title = "The bureau is locked."
+locked_message = "The dispenser's writing bureau, with a small brass lock. You need its key."
+style = 4
+tint = Color(0.3, 0.18, 0.1, 1)
+size = Vector2(296, 176)
+closed_texture = ExtResource("30")
+open_texture = ExtResource("31")
+
+[node name="StandingOrders" parent="HiddenObjects" unique_id=1679794655 instance=ExtResource("6")]
+position = Vector2(612, 496)
+data = ExtResource("32")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="LeechJar" parent="HiddenObjects" unique_id=1032095404 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(850, 367)
+scale = Vector2(0.1168, 0.1168)
+container_id = &"leech_jar"
+contents = NodePath("../BureauKey")
+open_title = "You cut the wax and lift the lid..."
+open_message = "No leeches now, only cloudy water, and a small brass key at the bottom."
+required_object = NodePath("../PrescriptionSpike")
+locked_title = "The lid is waxed shut."
+locked_message = "A tall china jar lettered 'LEECHES'. Its lid is sealed with a ring of hard wax. You need something sharp."
+style = 6
+tint = Color(0.8, 0.82, 0.78, 1)
+size = Vector2(308.16, 393.76)
+closed_texture = ExtResource("33")
+open_texture = ExtResource("34")
+
+[node name="BureauKey" parent="HiddenObjects" unique_id=726211043 instance=ExtResource("6")]
+position = Vector2(846, 372)
+data = ExtResource("35")
+texture_scale = Vector2(0.0682, 0.0682)
+
+[node name="PillMachine" parent="HiddenObjects" unique_id=99162119 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(960, 369)
+scale = Vector2(0.1355, 0.1355)
+container_id = &"pill_machine"
+contents = NodePath("../SugarPills")
+open_title = "You open the pill machine's case..."
+open_message = "A grooved brass roller, and a tray of plain white pills."
+style = 7
+tint = Color(0.3, 0.2, 0.12, 1)
+size = Vector2(398.483, 324.69)
+closed_texture = ExtResource("36")
+open_texture = ExtResource("37")
+
+[node name="SugarPills" parent="HiddenObjects" unique_id=1560441951 instance=ExtResource("6")]
+position = Vector2(960, 378)
+data = ExtResource("38")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="WhiteCoat" parent="HiddenObjects" unique_id=390587888 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+self_modulate = Color(0.72, 0.7, 0.62, 1)
+position = Vector2(241.5, 284.8)
+scale = Vector2(0.46, 0.46)
+container_id = &"white_coat"
+contents = NodePath("../ResignationDraft")
+open_title = "You go through the pockets of the white coat..."
+open_message = "A pencil, a peppermint, and a much-folded sheet of paper."
+style = 3
+tint = Color(0.82, 0.82, 0.78, 1)
+size = Vector2(162, 395)
+closed_texture = ExtResource("39")
+open_texture = ExtResource("40")
+
+[node name="ResignationDraft" parent="HiddenObjects" unique_id=1112835962 instance=ExtResource("6")]
+position = Vector2(261.9, 321.6)
+data = ExtResource("41")
+texture_scale = Vector2(0.0758, 0.0758)
+
+[node name="ScalesCase" parent="HiddenObjects" unique_id=1738752187 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(901, 360)
+scale = Vector2(0.1449, 0.1449)
+container_id = &"scales_case"
+contents = NodePath("../WardChart")
+open_title = "You set the brass weight on the catch..."
+open_message = "The lid springs up. Under the velvet tray is a folded chart."
+required_object = NodePath("../BrassWeight")
+locked_title = "The scales case will not open."
+locked_message = "A flat mahogany case with a spring catch shaped like a tiny scale pan. It needs the right weight set on it."
+style = 7
+tint = Color(0.2, 0.1, 0.08, 1)
+size = Vector2(400.387, 386.581)
+closed_texture = ExtResource("42")
+open_texture = ExtResource("43")
+
+[node name="WardChart" parent="HiddenObjects" unique_id=1383273244 instance=ExtResource("6")]
+position = Vector2(901, 374)
+data = ExtResource("44")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="DrugSafe" parent="HiddenObjects" unique_id=1649954667 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(752, 503)
+scale = Vector2(0.2141, 0.2141)
+container_id = &"controlled_safe"
+contents = NodePath("../MatronsOfficeKey")
+open_title = "The dial clicks round to 1962..."
+open_message = "The safe opens. Morphia, a cash box, and a long key on a black ribbon."
+required_code = "1962"
+code_title = "The Controlled Drugs Safe"
+code_prompt = "A steel safe with a four-number dial. The dispenser set it to the proudest year of his life, and hung the proof on the wall."
+code_hint_first = "Wrong. Look at the framed certificate on the wall. Read the year on it."
+code_hint_second = "The certificate says 'LICENSED 1962'. The code is 1962."
+code_hint_first_after = 12
+code_hint_second_after = 15
+style = 5
+tint = Color(0.2, 0.26, 0.3, 1)
+size = Vector2(345.566, 392.264)
+closed_texture = ExtResource("45")
+open_texture = ExtResource("46")
+
+[node name="MatronsOfficeKey" parent="HiddenObjects" unique_id=382995233 instance=ExtResource("6")]
+position = Vector2(747, 499)
+data = ExtResource("47")
+texture_scale = Vector2(0.0909, 0.0909)
+
+[node name="OfficeDoor" parent="HiddenObjects" unique_id=1484998854 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(85, 320)
+scale = Vector2(0.25, 0.25)
+container_id = &"office_door"
+contents = NodePath("../CraneTelegram")
+open_title = "The long key turns..."
+open_message = "The door opens on a flight of carpeted stairs. A telegram form lies on the third step."
+required_object = NodePath("../MatronsOfficeKey")
+locked_title = "The door to the stairs is locked."
+locked_message = "A panelled door with a brass plate: 'MATRON - PRIVATE'. Somewhere above, a telephone is ringing. You need the matron's office key."
+style = 3
+tint = Color(0.26, 0.16, 0.1, 1)
+size = Vector2(392, 1532)
+closed_texture = ExtResource("48")
+open_texture = ExtResource("49")
+
+[node name="CraneTelegram" parent="HiddenObjects" unique_id=763917564 instance=ExtResource("6")]
+position = Vector2(78, 445)
+data = ExtResource("50")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=1384051836]
+visible = false
+script = ExtResource("4")
+layer = 1
+
+[node name="LookAlikes" type="Node2D" parent="." unique_id=277336410]
+script = ExtResource("51")
+decoy_of = [NodePath("../HiddenObjects/BlueBottle"), NodePath("../HiddenObjects/BlueBottle"), NodePath("../HiddenObjects/BrassWeight"), NodePath("../HiddenObjects/BrassWeight"), NodePath("../HiddenObjects/PillBox"), NodePath("../HiddenObjects/PillBox"), NodePath("../HiddenObjects/MeasuringGlass"), NodePath("../HiddenObjects/MeasuringGlass"), NodePath("../HiddenObjects/OintmentJar"), NodePath("../HiddenObjects/OintmentJar"), NodePath("../HiddenObjects/MedicineSpoon"), NodePath("../HiddenObjects/MedicineSpoon")]
+decoy_positions = PackedVector2Array(622, 237, 702, 237, 338, 380, 366, 380, 742, 381, 806, 381, 345, 196, 405, 196, 835, 318, 895, 318, 479, 361, 523, 361)
+decoy_hues = PackedFloat32Array(0.33, 0.6, 0, 0, 0.33, 0.64, 0, 0, 0, 0, 0, 0)
+decoy_saturations = PackedFloat32Array(1, 0.9, 0, 0, 1, 1, 1, 1, 1, 1, 0.2, 0.2)
+decoy_tints = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 0.78, 0.78, 0.82, 1, 0.5, 0.5, 0.55, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0.5, 1, 0.58, 1, 1, 0.7, 0.28, 1, 0.58, 0.76, 1, 1, 0.96, 0.68, 0.48, 1, 0.3, 0.3, 0.34, 1, 0.46, 0.38, 0.28, 1)
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=170070006]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("52")
+
+[node name="HUD" parent="." unique_id=1801017535 instance=ExtResource("53")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=1255921184 instance=ExtResource("54")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=747513794 instance=ExtResource("55")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=1663517650 instance=ExtResource("56")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=2078485043 instance=ExtResource("57")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." unique_id=771606546 instance=ExtResource("58")]

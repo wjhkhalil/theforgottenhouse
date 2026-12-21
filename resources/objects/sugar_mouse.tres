@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b5nisik3s8ti3" path="res://assets/objects/sugar_mouse_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"sugar_mouse"
+display_name = "Sugar Mouse"
+description = "A white sugar mouse in wax paper."
+collection_message = "You found a sugar mouse."
+clue_text = "A white sugar mouse - the twins' birthday sweet. Under it is a tiny note in Eleanor's writing: 'His safe: the day we lost you. Day first, then month.'"
+hint_text = "The biscuit tin is stuck shut. Something in this kitchen can open tins."
+riddle_text = "Sweet and white, with a string tail"
+placeholder_style = 49
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

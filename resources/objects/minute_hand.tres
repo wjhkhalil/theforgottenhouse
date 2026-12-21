@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/minute_hand_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"minute_hand"
+display_name = "Minute Hand"
+description = "The missing hand of the great clock."
+collection_message = "You found the minute hand!"
+clue_text = "It is as long as your arm and very cold. This is what Elsie took to stop the New Year."
+hint_text = "It is locked in the case at the foot of the clock. The code is the year on the last calendar page."
+placeholder_style = 331
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

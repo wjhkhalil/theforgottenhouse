@@ -1,0 +1,366 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/laundry_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://ckyhklnbxtm10" path="res://scripts/laundry_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://rrx1avrh1mtu" path="res://assets/backgrounds/laundry_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/flat_iron.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/dolly_peg.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/carbolic_soap.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/washboard.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/smock_seven.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/laundry_ticket.tres" id="12"]
+[ext_resource type="Resource" path="res://resources/objects/darning_egg.tres" id="13"]
+[ext_resource type="Resource" path="res://resources/objects/blue_bag.tres" id="14"]
+[ext_resource type="Resource" path="res://resources/objects/laundry_scissors.tres" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="16"]
+[ext_resource type="Texture2D" uid="uid://b3vlryv4unh1s" path="res://assets/objects/laundry_linen_press_closed_v1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://crg45ro6vawit" path="res://assets/objects/laundry_linen_press_open_v1.png" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/linen_tally.tres" id="19"]
+[ext_resource type="Texture2D" uid="uid://ctogop1ci0pdt" path="res://assets/objects/laundry_wash_copper_closed_v1.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://fr0habhmq8ue" path="res://assets/objects/laundry_wash_copper_open_v2.png" id="21"]
+[ext_resource type="Resource" path="res://resources/objects/locker_key.tres" id="22"]
+[ext_resource type="Texture2D" uid="uid://ctdaxwdys68rl" path="res://assets/objects/laundry_sorting_basket_closed_v1.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://c1xfe61lgn6s0" path="res://assets/objects/laundry_sorting_basket_open_v1.png" id="24"]
+[ext_resource type="Resource" path="res://resources/objects/initialled_pillowcase.tres" id="25"]
+[ext_resource type="Texture2D" uid="uid://dpl51fkh2j25b" path="res://assets/objects/laundry_mangle_drawer_closed_v1.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://dikmau7kkktoe" path="res://assets/objects/laundry_mangle_drawer_open_v2_fit.png" id="27"]
+[ext_resource type="Resource" path="res://resources/objects/mangle_note.tres" id="28"]
+[ext_resource type="Texture2D" uid="uid://c1gxhgl5i1lpi" path="res://assets/objects/laundry_ironing_drawer_closed_v1.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://dqrxn8xqaiqfa" path="res://assets/objects/laundry_ironing_drawer_open_v2_fit.png" id="30"]
+[ext_resource type="Resource" path="res://resources/objects/pressed_letter.tres" id="31"]
+[ext_resource type="Texture2D" uid="uid://okooe342ipfs" path="res://assets/objects/laundry_soap_crate_closed_v1.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://kay4f8phe33t" path="res://assets/objects/laundry_soap_crate_open_v1.png" id="33"]
+[ext_resource type="Resource" path="res://resources/objects/childs_spectacles.tres" id="34"]
+[ext_resource type="Texture2D" uid="uid://csle864ne2c38" path="res://assets/objects/laundry_nells_locker_closed_v1.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://cjeqenkndy1wc" path="res://assets/objects/laundry_nells_locker_open_v1.png" id="36"]
+[ext_resource type="Resource" path="res://resources/objects/nells_diary.tres" id="37"]
+[ext_resource type="Texture2D" uid="uid://c3sjqx53wd8x7" path="res://assets/objects/laundry_cash_tin_closed_v1.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://ccm8mgba31ttv" path="res://assets/objects/laundry_cash_tin_open_v1.png" id="39"]
+[ext_resource type="Resource" path="res://resources/objects/ward_seven_chit.tres" id="40"]
+[ext_resource type="Texture2D" uid="uid://dxsq1nalg5gjr" path="res://assets/objects/laundry_drying_cabinet_closed_v1.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://b5hy15ni5u4kw" path="res://assets/objects/laundry_drying_cabinet_open_v1.png" id="42"]
+[ext_resource type="Resource" path="res://resources/objects/boiler_room_key.tres" id="43"]
+[ext_resource type="Texture2D" uid="uid://bikipiyp8rn41" path="res://assets/objects/laundry_boiler_room_door_closed_v1.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://cslvm6stqy2kp" path="res://assets/objects/laundry_boiler_room_door_open_v1.png" id="45"]
+[ext_resource type="Resource" path="res://resources/objects/scorched_page.tres" id="46"]
+[ext_resource type="Script" uid="uid://kgfojp23apr0" path="res://scripts/drying_rail.gd" id="47"]
+[ext_resource type="Texture2D" uid="uid://bj4eg5k66jspy" path="res://assets/objects/laundry_sheet_v1.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://c2rtxvrdi4mde" path="res://assets/objects/laundry_peg_v1.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://dk0n7cscdyvle" path="res://assets/objects/laundry_rail_v1.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://c2r78wiryvh5a" path="res://assets/objects/laundry_rail_hanger_v1.png" id="51"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="52"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="53"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="54"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="55"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="56"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="57"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="58"]
+
+[node name="Laundry" type="Node2D" unique_id=1571025297 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="." unique_id=1758405844]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=357022252]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=61706451]
+unique_name_in_owner = true
+
+[node name="FlatIron" parent="HiddenObjects" unique_id=884052790 instance=ExtResource("6")]
+position = Vector2(800, 468)
+data = ExtResource("7")
+texture_scale = Vector2(0.1742, 0.1742)
+
+[node name="DollyPeg" parent="HiddenObjects" unique_id=1893765715 instance=ExtResource("6")]
+position = Vector2(290, 186)
+rotation = 0.25
+data = ExtResource("8")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="CarbolicSoap" parent="HiddenObjects" unique_id=163502167 instance=ExtResource("6")]
+position = Vector2(300, 326)
+rotation = 0.1
+data = ExtResource("9")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="Washboard" parent="HiddenObjects" unique_id=1400654977 instance=ExtResource("6")]
+position = Vector2(222, 452)
+rotation = 0.1
+data = ExtResource("10")
+texture_scale = Vector2(0.2803, 0.2803)
+
+[node name="SmockSeven" parent="HiddenObjects" unique_id=1323522797 instance=ExtResource("6")]
+position = Vector2(494, 238)
+data = ExtResource("11")
+texture_scale = Vector2(0.2273, 0.2273)
+
+[node name="LaundryTicket" parent="HiddenObjects" unique_id=869824443 instance=ExtResource("6")]
+position = Vector2(751, 208)
+rotation = -0.05
+data = ExtResource("12")
+texture_scale = Vector2(0.1742, 0.1742)
+
+[node name="DarningEgg" parent="HiddenObjects" unique_id=1108368915 instance=ExtResource("6")]
+position = Vector2(862, 474)
+rotation = 1.35
+data = ExtResource("13")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="BlueBag" parent="HiddenObjects" unique_id=328116460 instance=ExtResource("6")]
+position = Vector2(335, 190)
+data = ExtResource("14")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="LaundryScissors" parent="HiddenObjects" unique_id=1037057189 instance=ExtResource("6")]
+position = Vector2(712, 600)
+rotation = 1.2
+data = ExtResource("15")
+texture_scale = Vector2(0.197, 0.197)
+
+[node name="LinenPress" parent="HiddenObjects" unique_id=992352948 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("16")]
+position = Vector2(607, 357)
+scale = Vector2(0.5093, 0.5093)
+container_id = &"linen_press"
+contents = NodePath("../LinenTally")
+open_title = "You cut the tape and open the linen press..."
+open_message = "Stacks of folded sheets, and wedged down the side a narrow tally book."
+required_object = NodePath("../LaundryScissors")
+locked_title = "The linen press is tied shut."
+locked_message = "Its doors are bound together with knotted linen tape, pulled tight. You need something to cut it."
+style = 3
+tint = Color(0.7, 0.68, 0.6, 1)
+size = Vector2(274.862, 294.495)
+closed_texture = ExtResource("17")
+open_texture = ExtResource("18")
+
+[node name="LinenTally" parent="HiddenObjects" unique_id=465132510 instance=ExtResource("6")]
+position = Vector2(573, 295)
+data = ExtResource("19")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="WashCopper" parent="HiddenObjects" unique_id=1773757503 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(149, 296)
+scale = Vector2(0.285, 0.285)
+container_id = &"wash_copper"
+contents = NodePath("../LockerKey")
+open_title = "You lift the wooden lid of the copper..."
+open_message = "The water is cold and grey. Something small glints at the bottom."
+style = 7
+tint = Color(0.5, 0.36, 0.22, 1)
+size = Vector2(364.853, 280.656)
+closed_texture = ExtResource("20")
+open_texture = ExtResource("21")
+
+[node name="LockerKey" parent="HiddenObjects" unique_id=1317369709 instance=ExtResource("6")]
+position = Vector2(120, 279)
+data = ExtResource("22")
+texture_scale = Vector2(0.1061, 0.1061)
+
+[node name="SortingBasket" parent="HiddenObjects" unique_id=1255425595 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(231.9, 565.7)
+scale = Vector2(0.2474, 0.2474)
+container_id = &"sorting_basket"
+contents = NodePath("../InitialledPillowcase")
+open_title = "You turn out the sorting basket..."
+open_message = "Grey smocks, all numbered, and one pillowcase with red stitching."
+style = 6
+tint = Color(0.55, 0.5, 0.4, 1)
+size = Vector2(395, 258)
+closed_texture = ExtResource("23")
+open_texture = ExtResource("24")
+
+[node name="InitialledPillowcase" parent="HiddenObjects" unique_id=1501932367 instance=ExtResource("6")]
+position = Vector2(232, 545)
+data = ExtResource("25")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="MangleDrawer" parent="HiddenObjects" unique_id=1979643716 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+self_modulate = Color(0.35, 0.407, 0.426, 1)
+position = Vector2(528, 562)
+scale = Vector2(0.215, 0.215)
+container_id = &"mangle_drawer"
+contents = NodePath("../MangleNote")
+open_title = "You pull out the drawer under the mangle..."
+open_message = "Spare wooden rollers pins, and a slip of paper pressed perfectly flat."
+style = 4
+tint = Color(0.2, 0.2, 0.22, 1)
+size = Vector2(400.087, 260.522)
+closed_texture = ExtResource("26")
+open_texture = ExtResource("27")
+
+[node name="MangleNote" parent="HiddenObjects" unique_id=875954428 instance=ExtResource("6")]
+position = Vector2(528, 540.2)
+data = ExtResource("28")
+texture_scale = Vector2(0.1183, 0.1183)
+
+[node name="IroningDrawer" parent="HiddenObjects" unique_id=789079010 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+self_modulate = Color(0.477, 0.562, 0.644, 1)
+position = Vector2(890, 522.6)
+scale = Vector2(0.1869, 0.1869)
+container_id = &"ironing_drawer"
+contents = NodePath("../PressedLetter")
+open_title = "You open the drawer of the ironing table..."
+open_message = "Beeswax, a scorched cloth, and a letter that has been ironed."
+style = 4
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(406.6, 267.5)
+closed_texture = ExtResource("29")
+open_texture = ExtResource("30")
+
+[node name="PressedLetter" parent="HiddenObjects" unique_id=55653646 instance=ExtResource("6")]
+position = Vector2(890, 503.1)
+data = ExtResource("31")
+texture_scale = Vector2(0.0743, 0.0743)
+
+[node name="SoapCrate" parent="HiddenObjects" unique_id=1374678581 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(352, 596)
+scale = Vector2(0.2243, 0.2243)
+container_id = &"soap_crate"
+contents = NodePath("../ChildsSpectacles")
+open_title = "You lift the lid of the soap crate..."
+open_message = "Bars of carbolic packed in straw, and something that is not soap."
+style = 7
+tint = Color(0.5, 0.4, 0.26, 1)
+size = Vector2(383.417, 294.25)
+closed_texture = ExtResource("32")
+open_texture = ExtResource("33")
+
+[node name="ChildsSpectacles" parent="HiddenObjects" unique_id=1533250261 instance=ExtResource("6")]
+position = Vector2(352, 588)
+data = ExtResource("34")
+texture_scale = Vector2(0.1742, 0.1742)
+
+[node name="NellsLocker" parent="HiddenObjects" unique_id=1850128542 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("16")]
+position = Vector2(814, 357.7)
+scale = Vector2(0.5327, 0.5327)
+container_id = &"nells_locker"
+contents = NodePath("../NellsDiary")
+open_title = "The little key turns..."
+open_message = "A clean apron, a pair of clogs, and a pocket diary on the top shelf."
+required_object = NodePath("../LockerKey")
+locked_title = "The staff locker is locked."
+locked_message = "A narrow green locker with 'N. FRY' on a card. You need its key."
+style = 3
+tint = Color(0.25, 0.3, 0.28, 1)
+size = Vector2(108.877, 300.351)
+closed_texture = ExtResource("35")
+open_texture = ExtResource("36")
+
+[node name="NellsDiary" parent="HiddenObjects" unique_id=1412565323 instance=ExtResource("6")]
+position = Vector2(812, 424)
+data = ExtResource("37")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="CashTin" parent="HiddenObjects" unique_id=1156072974 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(478, 288)
+scale = Vector2(0.1168, 0.1168)
+container_id = &"cash_tin"
+contents = NodePath("../WardSevenChit")
+open_title = "The lock clicks round to 2616..."
+open_message = "A few coins, a bus timetable, and a chit on stiff blue paper."
+required_code = "2616"
+code_title = "Nell's Cash Tin"
+code_prompt = "A red cash tin with a four-number lock. Nell uses the same number for everything she has to remember."
+code_hint_first = "Wrong. Nell's own number is printed on something pinned to the notice board, behind the sheets."
+code_hint_second = "Her laundry ticket is No. 2616. The code is 2616."
+code_hint_first_after = 11
+code_hint_second_after = 14
+style = 7
+tint = Color(0.5, 0.14, 0.12, 1)
+size = Vector2(393.76, 308.16)
+closed_texture = ExtResource("38")
+open_texture = ExtResource("39")
+
+[node name="WardSevenChit" parent="HiddenObjects" unique_id=1017590674 instance=ExtResource("6")]
+position = Vector2(478, 292)
+data = ExtResource("40")
+texture_scale = Vector2(0.0909, 0.0909)
+
+[node name="DryingCabinet" parent="HiddenObjects" unique_id=125458542 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(732, 355)
+scale = Vector2(-0.514, 0.514)
+container_id = &"drying_cabinet"
+contents = NodePath("../BoilerRoomKey")
+open_title = "The lock clicks round to 0540..."
+open_message = "Warm air rolls out. Among the hanging towels, a key on a wire hook."
+required_code = "0540"
+code_title = "The Drying Cabinet"
+code_prompt = "The drying cabinet has a four-number lock. Chalked beside it: 'Same as lighting-up.'"
+code_hint_first = "Wrong. When is the copper lit? Nell chalked the time on the wall above it."
+code_hint_second = "The wall above the copper says 'COPPER LIT 05.40'. The code is 0540."
+code_hint_first_after = 11
+code_hint_second_after = 14
+style = 3
+tint = Color(0.3, 0.33, 0.36, 1)
+size = Vector2(163.418, 311.273)
+closed_texture = ExtResource("41")
+open_texture = ExtResource("42")
+
+[node name="BoilerRoomKey" parent="HiddenObjects" unique_id=633655176 instance=ExtResource("6")]
+position = Vector2(734, 311)
+data = ExtResource("43")
+texture_scale = Vector2(0.1364, 0.1364)
+
+[node name="BoilerRoomDoor" parent="HiddenObjects" unique_id=1465706244 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("16")]
+position = Vector2(924, 330.4)
+scale = Vector2(0.6659, 0.6659)
+container_id = &"boiler_room_door"
+contents = NodePath("../ScorchedPage")
+open_title = "The warm key turns..."
+open_message = "The door swings open on heat and a red glow. A scorched page skitters across the threshold."
+required_object = NodePath("../BoilerRoomKey")
+locked_title = "The boiler room door is locked."
+locked_message = "An iron door, hot to the touch. Behind it a furnace is roaring. You need the boiler room key."
+style = 3
+tint = Color(0.2, 0.2, 0.22, 1)
+size = Vector2(165.193, 300.351)
+closed_texture = ExtResource("44")
+open_texture = ExtResource("45")
+
+[node name="ScorchedPage" parent="HiddenObjects" unique_id=677939770 instance=ExtResource("6")]
+position = Vector2(915, 430)
+data = ExtResource("46")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=166874536]
+visible = false
+script = ExtResource("4")
+layer = 1
+
+[node name="DryingRail" type="Node2D" parent="." unique_id=1750825255]
+script = ExtResource("47")
+sheet_texture = ExtResource("48")
+peg_texture = ExtResource("49")
+rail_texture = ExtResource("50")
+hanger_texture = ExtResource("51")
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=151591117]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("52")
+
+[node name="HUD" parent="." unique_id=1196773166 instance=ExtResource("53")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=144496348 instance=ExtResource("54")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=1591603308 instance=ExtResource("55")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=818858423 instance=ExtResource("56")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=255669170 instance=ExtResource("57")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." unique_id=1179623882 instance=ExtResource("58")]

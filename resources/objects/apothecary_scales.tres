@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://sxqd4mjubs3b" path="res://assets/objects/apothecary_scales_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"apothecary_scales"
+display_name = "Apothecary Scales"
+description = "A brass hand balance with two small pans."
+collection_message = "You found the apothecary scales!"
+clue_text = "One pan is worn brighter than the other from the same dose weighed out every night."
+hint_text = "It hangs on its stand in the middle of the counter."
+placeholder_style = 273
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

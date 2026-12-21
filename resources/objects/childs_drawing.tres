@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c7djx8lg1cjau" path="res://assets/objects/childs_drawing_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"childs_drawing"
+display_name = "Child's Drawing"
+description = "A crayon drawing pinned to the wood."
+collection_message = "You found a child's drawing."
+clue_text = "Two little girls at a lake, signed 'E + M, age 7'. A tall man beside them has been scribbled over in black."
+hint_text = "Someone pinned a picture to the wood that holds up the roof."
+placeholder_style = 15
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

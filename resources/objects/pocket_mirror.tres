@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://de5r3lk25nfl6" path="res://assets/objects/pocket_mirror_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"pocket_mirror"
+display_name = "Cracked Mirror"
+description = "A little hand mirror with a crack across the glass."
+collection_message = "You found a hand mirror!"
+clue_text = "Mara must have flashed the moonlight from this mirror at passing boats. Nobody ever came."
+hint_text = "Look at the round window. Something there catches the moonlight."
+placeholder_style = 85
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

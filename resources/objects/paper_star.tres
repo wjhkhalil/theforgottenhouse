@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/paper_star_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"paper_star"
+display_name = "Gold Paper Star"
+description = "A folded star made from gold paper."
+collection_message = "You found the gold Paper Star!"
+clue_text = "On the back: 'One star for every day I want to keep.' There are hundreds of days."
+hint_text = "Several stars hang from the ceiling, but only one of them is gold."
+placeholder_style = 365
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

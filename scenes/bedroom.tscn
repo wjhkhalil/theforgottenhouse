@@ -1,0 +1,117 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/bedroom_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://ck6rdytjxga4k" path="res://scripts/bedroom_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://fk7ltengjrfo" path="res://assets/backgrounds/bedroom_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/rusty_key.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/old_photograph.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/missing_letter.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/old_diary.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/teddy_bear.tres" id="11"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="13"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="16"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="17"]
+
+[sub_resource type="Gradient" id="Gradient_dust"]
+offsets = PackedFloat32Array(0, 0.2, 0.8, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="Bedroom" type="Node2D" unique_id=1799490696]
+script = ExtResource("1")
+level_data = ExtResource("2")
+
+[node name="GameManager" type="Node" parent="." unique_id=36134452]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=578753691]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=1189983765]
+unique_name_in_owner = true
+
+[node name="RustyKey" parent="HiddenObjects" unique_id=895669847 instance=ExtResource("6")]
+modulate = Color(0.78, 0.82, 0.95, 1)
+position = Vector2(790, 364)
+rotation = 0.06
+scale = Vector2(0.85, 0.6)
+data = ExtResource("7")
+texture_scale = Vector2(0.032, 0.032)
+
+[node name="OldPhotograph" parent="HiddenObjects" unique_id=378949601 instance=ExtResource("6")]
+position = Vector2(986, 334)
+rotation = -0.08
+scale = Vector2(0.85, 0.85)
+data = ExtResource("8")
+texture_scale = Vector2(0.04, 0.04)
+
+[node name="MissingLetter" parent="HiddenObjects" unique_id=638181858 instance=ExtResource("6")]
+modulate = Color(0.92, 0.84, 0.74, 1)
+position = Vector2(516, 346)
+rotation = -0.25
+scale = Vector2(0.72, 0.38)
+data = ExtResource("9")
+texture_scale = Vector2(0.04, 0.04)
+click_size = Vector2(66, 70)
+
+[node name="OldDiary" parent="HiddenObjects" unique_id=1540193875 instance=ExtResource("6")]
+position = Vector2(72, 357)
+rotation = -0.1
+scale = Vector2(0.85, 0.85)
+data = ExtResource("10")
+texture_scale = Vector2(0.04, 0.04)
+
+[node name="TeddyBear" parent="HiddenObjects" unique_id=1653691461 instance=ExtResource("6")]
+position = Vector2(398, 353)
+scale = Vector2(0.9, 0.9)
+data = ExtResource("11")
+texture_scale = Vector2(0.045, 0.045)
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=683507003]
+visible = false
+script = ExtResource("4")
+layer = 1
+
+[node name="DustMotes" type="CPUParticles2D" parent="." unique_id=28481881]
+position = Vector2(740, 450)
+amount = 36
+lifetime = 10.0
+preprocess = 10.0
+emission_shape = 3
+emission_rect_extents = Vector2(230, 200)
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, -3)
+initial_velocity_min = 2.0
+initial_velocity_max = 8.0
+scale_amount_min = 1.5
+scale_amount_max = 3.0
+color = Color(1, 0.93, 0.78, 0.45)
+color_ramp = SubResource("Gradient_dust")
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=495639888]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("12")
+
+[node name="HUD" parent="." unique_id=1906772673 instance=ExtResource("13")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=386438047 instance=ExtResource("14")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=2034047589 instance=ExtResource("15")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=226347335 instance=ExtResource("16")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=342411581 instance=ExtResource("17")]
+unique_name_in_owner = true

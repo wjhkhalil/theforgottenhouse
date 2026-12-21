@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bujnalqr87asy" path="res://assets/objects/diving_lamp_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"diving_lamp"
+display_name = "Diving Lamp"
+description = "A heavy brass diving lamp with a caged glass globe."
+collection_message = "You found the diving lamp!"
+clue_text = "It still works. With this you can go down and see the Lady Margaret where she lies on the lake bed."
+hint_text = "The tool cupboard hangs on the wall beside the work lamp. It opens with the cupboard key."
+placeholder_style = 105
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

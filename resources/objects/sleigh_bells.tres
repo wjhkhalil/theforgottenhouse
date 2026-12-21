@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/sleigh_bells_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"sleigh_bells"
+display_name = "Sleigh Bells"
+description = "Three brass bells on a leather strap."
+collection_message = "You found the sleigh bells!"
+clue_text = "The bells make no sound when you shake them. A moment later, you hear them ring inside the house."
+hint_text = "Someone left a basket on the seat of the sleigh. Look inside it."
+riddle_text = ""
+placeholder_style = 311
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

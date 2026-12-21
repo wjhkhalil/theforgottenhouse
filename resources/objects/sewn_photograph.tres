@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://nygtkr7rsphb" path="res://assets/objects/sewn_photograph_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"sewn_photograph"
+display_name = "Sewn-in Photograph"
+description = "A photograph stitched into a suitcase lining."
+collection_message = "You found a photograph sewn into the lining!"
+clue_text = "Seven patients in a row on a bench, in grey smocks. On the back: 'All of us, 1990'. Every one of them has a death certificate signed by Vane."
+hint_text = "It is sewn into the lining of the old suitcase on the floor. Look at the suitcase through the X-ray screen."
+placeholder_style = 212
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

@@ -1,0 +1,173 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/washroom_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://f5janea88vau" path="res://scripts/washroom_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://d4hed4stvy7se" path="res://assets/backgrounds/washroom_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/tiny_cabinet_key.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/hairbrush.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/rubber_duck.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/perfume_bottle.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/straight_razor.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/soap_imprint.tres" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://5c81mc3cnwn" path="res://assets/objects/washroom_medicine_cabinet_closed_v1.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://c7esbgfjwgapb" path="res://assets/objects/washroom_medicine_cabinet_open_v1.png" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/sleeping_pills.tres" id="16"]
+[ext_resource type="Texture2D" uid="uid://bli4ij1nw3s2h" path="res://assets/objects/washroom_laundry_basket_closed_v1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://dbif1xj4ondxi" path="res://assets/objects/washroom_laundry_basket_open_v1.png" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/wet_photograph.tres" id="19"]
+[ext_resource type="Script" uid="uid://yunxbqwbdxpf" path="res://scripts/steam_fog.gd" id="20"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="21"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="22"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="23"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="24"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="25"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="26"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="27"]
+
+[sub_resource type="Gradient" id="Gradient_dust"]
+offsets = PackedFloat32Array(0, 0.2, 0.8, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="Washroom" type="Node2D" unique_id=1069571597 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="." unique_id=325723446]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=489028238]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=146238347]
+unique_name_in_owner = true
+
+[node name="TinyCabinetKey" parent="HiddenObjects" unique_id=1165895679 instance=ExtResource("6")]
+position = Vector2(606, 306)
+rotation = -0.12
+data = ExtResource("7")
+texture_scale = Vector2(0.1212, 0.1212)
+
+[node name="Hairbrush" parent="HiddenObjects" unique_id=1734288015 instance=ExtResource("6")]
+position = Vector2(739, 305)
+rotation = 0.06
+data = ExtResource("8")
+texture_scale = Vector2(0.1894, 0.1894)
+
+[node name="RubberDuck" parent="HiddenObjects" unique_id=634565680 instance=ExtResource("6")]
+position = Vector2(340, 358)
+data = ExtResource("9")
+texture_scale = Vector2(0.14, 0.14)
+
+[node name="PerfumeBottle" parent="HiddenObjects" unique_id=1076730899 instance=ExtResource("6")]
+position = Vector2(958, 135)
+data = ExtResource("10")
+texture_scale = Vector2(0.1742, 0.1742)
+
+[node name="StraightRazor" parent="HiddenObjects" unique_id=1906066292 instance=ExtResource("6")]
+position = Vector2(690, 243)
+rotation = 0.04
+data = ExtResource("11")
+texture_scale = Vector2(0.1742, 0.1742)
+
+[node name="SoapImprint" parent="HiddenObjects" unique_id=1932258126 instance=ExtResource("6")]
+position = Vector2(572, 534)
+rotation = -0.15
+data = ExtResource("12")
+texture_scale = Vector2(0.1439, 0.1439)
+
+[node name="MedicineCabinet" parent="HiddenObjects" unique_id=1381294307 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("13")]
+self_modulate = Color(0.95, 0.86, 0.72, 1)
+position = Vector2(876, 152)
+scale = Vector2(0.2991, 0.2991)
+container_id = &"medicine_cabinet"
+contents = NodePath("../SleepingPills")
+open_title = "The tiny key turns..."
+open_message = "Among old bottles stands one with a new label."
+required_object = NodePath("../TinyCabinetKey")
+locked_title = "The medicine cabinet is locked."
+locked_message = "It has a tiny brass keyhole."
+style = 3
+tint = Color(0.93, 0.94, 0.9, 1)
+size = Vector2(307.625, 387.875)
+closed_texture = ExtResource("14")
+open_texture = ExtResource("15")
+
+[node name="SleepingPills" parent="HiddenObjects" unique_id=2021003698 instance=ExtResource("6")]
+position = Vector2(876, 137)
+data = ExtResource("16")
+texture_scale = Vector2(0.0947, 0.0947)
+
+[node name="LaundryBasket" parent="HiddenObjects" unique_id=1470534855 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+position = Vector2(905, 478)
+scale = Vector2(0.3271, 0.3271)
+container_id = &"laundry_basket"
+contents = NodePath("../WetPhotograph")
+open_title = "You lift the basket lid..."
+open_message = "Under the damp towels is a soaked photograph."
+style = 6
+tint = Color(0.74, 0.6, 0.4, 1)
+size = Vector2(324.057, 379.086)
+closed_texture = ExtResource("17")
+open_texture = ExtResource("18")
+
+[node name="WetPhotograph" parent="HiddenObjects" unique_id=329209378 instance=ExtResource("6")]
+position = Vector2(903, 428)
+rotation = 0.08
+data = ExtResource("19")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=1349451577]
+visible = false
+script = ExtResource("4")
+layer = 1
+
+[node name="DustMotes" type="CPUParticles2D" parent="." unique_id=1974507030]
+position = Vector2(300, 330)
+amount = 24
+lifetime = 10.0
+preprocess = 10.0
+emission_shape = 3
+emission_rect_extents = Vector2(180, 120)
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, -6)
+initial_velocity_min = 4.0
+initial_velocity_max = 10.0
+scale_amount_min = 1.5
+scale_amount_max = 3.0
+color = Color(1, 1, 1, 0.45)
+color_ramp = SubResource("Gradient_dust")
+
+[node name="SteamFog" type="Node2D" parent="." unique_id=382824437]
+script = ExtResource("20")
+thickness = 0.88
+return_seconds = 15.0
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=1575007051]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("21")
+
+[node name="HUD" parent="." unique_id=465085854 instance=ExtResource("22")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=1068587050 instance=ExtResource("23")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=1987320870 instance=ExtResource("24")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=1923969509 instance=ExtResource("25")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=1858784974 instance=ExtResource("26")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." unique_id=1951860380 instance=ExtResource("27")]

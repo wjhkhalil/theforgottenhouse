@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bi53kfn2p8lqf" path="res://assets/objects/crane_telegram_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"crane_telegram"
+display_name = "Telegram"
+description = "A telegram form, opened and read."
+collection_message = "You found the telegram!"
+clue_text = "'POLICE HAVE VANE STOP MOVE THE SEVEN TONIGHT STOP LEAVE NOTHING STOP'. It was delivered this afternoon."
+hint_text = "It lies on the stairs behind the office door. You need the matron's office key."
+placeholder_style = 287
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c555m31wiix3q" path="res://assets/objects/sealed_ampoules_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"sealed_ampoules"
+display_name = "Sealed Ampoules"
+description = "A card of glass ampoules, one missing."
+collection_message = "You found the sealed ampoules!"
+clue_text = "'For restraint. Dr V. only.' The gap in the card is fresh."
+hint_text = "They are in the ice chest on the floor."
+placeholder_style = 280
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

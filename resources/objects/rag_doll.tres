@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://hv456klvxhhd" path="res://assets/objects/rag_doll_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"rag_doll"
+display_name = "Rag Doll"
+description = "A doll sewn from sacking, with odd button eyes."
+collection_message = "You found a rag doll!"
+clue_text = "Stitched on its dress: 'For Ellie.' Mara made it for her sister, hoping to give it to her one day."
+hint_text = "The green hatbox beside the sea chest has something soft inside."
+placeholder_style = 87
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

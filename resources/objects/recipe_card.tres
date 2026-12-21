@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://l1iffv0bxv4i" path="res://assets/objects/recipe_card_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"recipe_card"
+display_name = "Recipe Card"
+description = "Mother's handwritten recipe card."
+collection_message = "You found a recipe card."
+clue_text = "'Birthday Cake' in Mother's writing. On the back: 'For my girls - look where the bread sleeps.'"
+hint_text = "Mother's handwriting is pinned up near the window."
+riddle_text = "Mother's words for a cake"
+placeholder_style = 44
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

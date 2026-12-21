@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cedd16g8v5f5a" path="res://assets/objects/paraffin_can_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"paraffin_can"
+display_name = "Paraffin Can"
+description = "A small red can of lamp oil with a bent spout."
+collection_message = "You found a paraffin can!"
+clue_text = "Lamp oil for the great light. A few drops of it would free anything the sea air has rusted shut."
+hint_text = "Agnes kept the lamp oil locked in the iron locker under the lowest flight of stairs, at the bottom of the tower."
+placeholder_style = 137
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

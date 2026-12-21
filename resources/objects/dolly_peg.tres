@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dc5hd8lkxny0q" path="res://assets/objects/dolly_peg_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"dolly_peg"
+display_name = "Peg Doll"
+description = "A clothes peg with a face inked on and a scrap of smock for a dress."
+collection_message = "You found the peg doll!"
+clue_text = "A doll made from a laundry peg. Whoever made it had nothing else to make a doll from."
+hint_text = "It sits on the shelf on the back wall. Wait for a gap between the sheets."
+placeholder_style = 229
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

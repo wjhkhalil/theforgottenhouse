@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://da1bsclh5c6vt" path="res://assets/objects/embroidery_hoop_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"embroidery_hoop"
+display_name = "Embroidery Hoop"
+description = "A wooden hoop with half-finished blue flowers."
+collection_message = "You found an embroidery hoop!"
+clue_text = "Forget-me-nots, and under them, in tiny red stitches: 'M.A.' Not 'Sister Margaret'. A memory was coming back to her."
+hint_text = "Sister Margaret's sewing basket is on the floor at the far left, below the bell rope."
+placeholder_style = 169
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

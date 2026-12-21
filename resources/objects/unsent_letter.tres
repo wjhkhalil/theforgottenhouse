@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://ds8qy3agx8ewt" path="res://assets/objects/unsent_letter_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"unsent_letter"
+display_name = "Unsent Letter"
+description = "An envelope addressed to Eleanor Ashworth, never posted."
+collection_message = "You found an unsent letter!"
+clue_text = "Addressed to 'Eleanor Ashworth, Ashworth Manor'. No stamp. There was never anyone to post it."
+hint_text = "One of the floorboards in front of the mattress is loose."
+placeholder_style = 90
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

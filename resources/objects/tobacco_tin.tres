@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cgamj2svkaywt" path="res://assets/objects/tobacco_tin_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"tobacco_tin"
+display_name = "Tobacco Tin"
+description = "A flat red and gold tin of Navy Cut tobacco."
+collection_message = "You found a tobacco tin!"
+clue_text = "No tobacco inside. Just a lock of fair hair tied with thread, and a label: 'M., the day she came, October 1988.'"
+hint_text = "Agnes's desk has a drawer in the front. Open it."
+placeholder_style = 157
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

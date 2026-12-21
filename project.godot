@@ -1,0 +1,61 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[admob]
+
+general/android/app_id="ca-app-pub-9402738271959820~2027010416"
+
+[application]
+
+config/name="The Forgotten House"
+config/description="A small 2D hidden-object mystery across several houses."
+config/version="0.1.4"
+run/main_scene="res://scenes/splash.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0.051, 0.078, 0.106, 1)
+boot_splash/image="res://assets/ui/boot_splash_v3.png"
+config/icon="res://assets/icons/app_icon.png"
+
+[autoload]
+
+ScreenSettings="*res://scripts/screen_settings.gd"
+SaveManager="*res://scripts/save_manager.gd"
+AudioManager="*res://scripts/audio_manager.gd"
+Haptics="*res://scripts/haptics.gd"
+Ads="*res://scripts/ad_manager.gd"
+LevelLoader="*res://scripts/level_loader.gd"
+LevelFlow="*res://scripts/level_flow.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=4
+
+[editor_overrides]
+
+text_editor/behavior/indent/type=0
+text_editor/behavior/indent/size=4
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/admob/plugin.cfg")
+
+[gui]
+
+theme/custom="res://resources/ui/game_theme.tres"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.03, 0.035, 0.06, 1)

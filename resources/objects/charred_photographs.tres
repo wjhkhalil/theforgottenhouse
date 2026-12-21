@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c6slm56oeg1jp" path="res://assets/objects/charred_photographs_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"charred_photographs"
+display_name = "Charred Photographs"
+description = "A handful of small photographs, burnt at the edges."
+collection_message = "You found the charred photographs!"
+clue_text = "Seven faces for seven passports that were never made. She burnt them an hour ago."
+hint_text = "They are in the grate of the fireplace."
+placeholder_style = 307
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

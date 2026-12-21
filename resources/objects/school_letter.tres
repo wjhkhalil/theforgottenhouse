@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/school_letter_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"school_letter"
+display_name = "Letter from the School"
+description = "A typed letter with a heavy black crest."
+collection_message = "You found the letter from the School!"
+clue_text = "'We expect Elsie on 2 January 1959. Pupils may not go home before the summer.'"
+hint_text = "She read it by lamplight, then left it on the little table beside her bed."
+placeholder_style = 368
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

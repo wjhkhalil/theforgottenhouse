@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dukaqexpbpixd" path="res://assets/objects/rusty_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"rusty_key"
+display_name = "Rusty Key"
+description = "An old rusty key that may unlock something in the house."
+collection_message = "You found the rusty key!"
+clue_text = "This key is covered in rust, but its teeth look recently cleaned."
+hint_text = "Something small and metal glints on the window sill, in the moonlight."
+placeholder_style = 1
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

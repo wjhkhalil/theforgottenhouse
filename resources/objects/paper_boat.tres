@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dnwfhwj546ynv" path="res://assets/objects/paper_boat_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"paper_boat"
+display_name = "Paper Boat"
+description = "A little boat folded from an X-ray sleeve."
+collection_message = "You found a paper boat!"
+clue_text = "It was pushed through the gap under the steel door. Written along the side in pencil: 'Is that you, Mara? Toby.'"
+hint_text = "It lies just behind the steel door on the far left. You need the Ward Seven key."
+placeholder_style = 225
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false
