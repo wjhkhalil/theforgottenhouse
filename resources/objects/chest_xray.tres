@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://t84hkxxedwui" path="res://assets/objects/chest_xray_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"chest_xray"
+display_name = "Chest X-ray"
+description = "An X-ray plate of a child's ribs in a paper sleeve."
+collection_message = "You found a chest X-ray!"
+clue_text = "The sleeve reads 'Patient 7' but the plate itself is scratched: 'T. HALE, plate no. 0791'. July 1991. Six years after Vane wrote that he was dead."
+hint_text = "It is filed in the film cabinet under the X-ray table. Open the cabinet."
+placeholder_style = 216
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

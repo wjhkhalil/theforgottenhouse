@@ -1,21 +1,21 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object.gd" id="1_object"]
-[ext_resource type="Script" path="res://scripts/placeholder_visual.gd" id="2_visual"]
+[ext_resource type="Script" uid="uid://da7i4eibb4o6i" path="res://scripts/hidden_object.gd" id="1"]
+[ext_resource type="Script" uid="uid://dykh1yrcx5c7v" path="res://scripts/placeholder_visual.gd" id="2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_default"]
 size = Vector2(48, 48)
 
-[node name="HiddenObject" type="Area2D"]
-script = ExtResource("1_object")
+[node name="HiddenObject" type="Area2D" unique_id=930187156]
+script = ExtResource("1")
 
-[node name="VisualRoot" type="Node2D" parent="."]
+[node name="VisualRoot" type="Node2D" parent="." unique_id=2096932709]
 
-[node name="PlaceholderVisual" type="Node2D" parent="VisualRoot"]
-script = ExtResource("2_visual")
+[node name="PlaceholderVisual" type="Node2D" parent="VisualRoot" unique_id=452996956]
+script = ExtResource("2")
 
-[node name="TextureSprite" type="Sprite2D" parent="VisualRoot"]
+[node name="TextureSprite" type="Sprite2D" parent="VisualRoot" unique_id=854084490]
 visible = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1418335160]
 shape = SubResource("RectangleShape2D_default")

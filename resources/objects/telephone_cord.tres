@@ -1,16 +1,16 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://cu1e5ce5vjxey" path="res://assets/objects/telephone_cord_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"telephone_cord"
 display_name = "Cut Telephone Cord"
 description = "The telephone's cord, sliced through."
 collection_message = "You found a cut telephone cord."
 clue_text = "The wire has been sliced clean with a knife. Someone made sure nobody could call for help tonight."
 hint_text = "Something that once carried voices hangs limp in the front hall."
-riddle_text = ""
 placeholder_style = 19
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

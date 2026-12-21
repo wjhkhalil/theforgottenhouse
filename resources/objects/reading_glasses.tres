@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://em00vkiqk1ab" path="res://assets/objects/reading_glasses_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"reading_glasses"
+display_name = "Reading Glasses"
+description = "Wire-framed reading glasses in a worn case."
+collection_message = "You found the reading glasses!"
+clue_text = "Old Mr Finch has not been able to read a word for three years. Take them back to Albert."
+hint_text = "They are in the bedside locker by Toby's bed."
+placeholder_style = 319
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

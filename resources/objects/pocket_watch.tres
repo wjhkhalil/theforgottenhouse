@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://b0ycm8jh7myux" path="res://assets/objects/pocket_watch_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"pocket_watch"
 display_name = "Pocket Watch"
 description = "A tarnished gold pocket watch."
@@ -11,5 +12,5 @@ collection_message = "You found a pocket watch."
 clue_text = "Engraved on the back: 'E. & M. - never apart.' It is still ticking. Someone has been winding it."
 hint_text = "Something round and golden glints beside the coal, near the furnace."
 placeholder_style = 10
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

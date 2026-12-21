@@ -1,16 +1,17 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://d2rfdilej3hs7" path="res://assets/objects/keepers_photo_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"keepers_photo"
 display_name = "Keeper's Photo"
 description = "A small framed photograph of two women by the lighthouse."
 collection_message = "You found the keeper's photo!"
 clue_text = "Agnes, smiling, with her arm round a young woman with long dark hair. On the back: 'Me and Margaret, summer 1989.' It's Mara. Older, thinner, but it's her."
 hint_text = "Look in the brown paper parcel tied with twine on the floor of the keeper's landing, at the left."
-riddle_text = ""
 placeholder_style = 145
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

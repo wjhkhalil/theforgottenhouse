@@ -1,16 +1,17 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://c4ointrn61kk5" path="res://assets/objects/job_book_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"job_book"
 display_name = "Job Book"
 description = "Greaves's job book, open at October 1988."
 collection_message = "You found the job book!"
 clue_text = "The page for 1st October 1988 is not in Greaves's hand. It is Vane's: 'Lady Margaret - repairs. Five holes below the waterline.'"
 hint_text = "The workbench has a drawer under its top, in the middle. Pull it open."
-riddle_text = ""
 placeholder_style = 100
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

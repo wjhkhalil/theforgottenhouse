@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c74neaqrdaa8f" path="res://assets/objects/ward_slippers_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"ward_slippers"
+display_name = "Ward Slippers"
+description = "A pair of felt slippers, worn through."
+collection_message = "You found the ward slippers!"
+clue_text = "Seven pairs for seven patients, and not one pair of outdoor shoes in the whole ward."
+hint_text = "They are on the floor under one of the middle beds."
+placeholder_style = 326
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://wfj8t26ppw8q" path="res://assets/objects/unposted_letters_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"unposted_letters"
+display_name = "Unposted Letters"
+description = "A bundle of patients' letters tied with string, never sent."
+collection_message = "You found a bundle of unposted letters!"
+clue_text = "Dozens of them, stamped and addressed, going back years. No letter ever left Hollowmere. The families were told there was no one to write."
+hint_text = "It lies behind the first shutter of the bell board. Wait for that bell to ring, then take it while the shutter is up."
+placeholder_style = 196
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

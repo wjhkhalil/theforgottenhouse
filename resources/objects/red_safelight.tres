@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://drvkhk26jbjqw" path="res://assets/objects/red_safelight_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"red_safelight"
+display_name = "Red Safelight"
+description = "A darkroom lamp with a ruby glass."
+collection_message = "You found the red safelight!"
+clue_text = "The bulb is hot. Whoever was working in here left by the steel door, and locked it behind them."
+hint_text = "It stands on the iron wall bracket, to the left of the exposure chart."
+placeholder_style = 226
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"basement"
 room_name = "The Basement"
 intro_message = "It is cold and dark down here, yet the air smells of fresh candle wax. Someone has been here recently. Find the 6 hidden objects. Move the mouse to shine your lantern."

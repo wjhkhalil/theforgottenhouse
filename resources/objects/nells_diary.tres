@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dg5e0u8fpc8gc" path="res://assets/objects/nells_diary_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"nells_diary"
+display_name = "Nell's Diary"
+description = "A cheap pocket diary with a pencil in the spine."
+collection_message = "You found Nell's diary!"
+clue_text = "The same entry every Monday for six years: '7 smocks. Asked nothing.' And last week: 'Asked.'"
+hint_text = "It is in Nell's staff locker on the back wall. You need the locker key."
+placeholder_style = 243
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

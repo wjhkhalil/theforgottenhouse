@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/notification.gd" id="1_note"]
+[ext_resource type="Script" uid="uid://bp3b7nshwxpof" path="res://scripts/notification.gd" id="1"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBox_note"]
 content_margin_left = 22.0
@@ -21,11 +21,11 @@ shadow_color = Color(0, 0, 0, 0.5)
 shadow_size = 10
 shadow_offset = Vector2(0, 4)
 
-[node name="Notification" type="CanvasLayer"]
+[node name="Notification" type="CanvasLayer" unique_id=1429124795]
 layer = 5
-script = ExtResource("1_note")
+script = ExtResource("1")
 
-[node name="Root" type="Control" parent="."]
+[node name="Root" type="Control" parent="." unique_id=1500271075]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -34,7 +34,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Panel" type="PanelContainer" parent="Root"]
+[node name="Panel" type="PanelContainer" parent="Root" unique_id=1059124868]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 5
@@ -48,12 +48,12 @@ grow_horizontal = 2
 mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBox_note")
 
-[node name="VBox" type="VBoxContainer" parent="Root/Panel"]
+[node name="VBox" type="VBoxContainer" parent="Root/Panel" unique_id=758126460]
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/separation = 4
 
-[node name="TitleLabel" type="Label" parent="Root/Panel/VBox"]
+[node name="TitleLabel" type="Label" parent="Root/Panel/VBox" unique_id=1720983674]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.95, 0.76, 0.48, 1)
@@ -61,7 +61,7 @@ theme_override_font_sizes/font_size = 21
 text = "Title"
 horizontal_alignment = 1
 
-[node name="BodyLabel" type="Label" parent="Root/Panel/VBox"]
+[node name="BodyLabel" type="Label" parent="Root/Panel/VBox" unique_id=844315379]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(470, 0)
 layout_mode = 2

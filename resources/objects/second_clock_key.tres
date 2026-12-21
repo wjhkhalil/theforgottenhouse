@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/second_clock_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"second_clock_key"
+display_name = "Second Clock Room Key"
+description = "A brass key with a crescent moon for a handle."
+collection_message = "You found the second Clock Room Key!"
+clue_text = "In the doll's house, four little dolls sit at a table. A fifth chair has been pulled out for you."
+hint_text = "It is locked inside the doll's house. The key to it is in the music box."
+placeholder_style = 372
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

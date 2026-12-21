@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://d31d6yfo73vcg" path="res://assets/objects/enamel_mug_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"enamel_mug"
+display_name = "Enamel Mug"
+description = "A chipped white mug of cold, stewed tea."
+collection_message = "You found the enamel mug!"
+clue_text = "Two mugs were used tonight, not one. Someone sat here with Pike and waited."
+hint_text = "It sits on top of the iron stove, left of the desk."
+placeholder_style = 195
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

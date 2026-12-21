@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://2a5ev6m2sghu" path="res://assets/objects/smock_seven_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"smock_seven"
+display_name = "Numbered Smock"
+description = "A small grey smock with a 7 stitched on the collar."
+collection_message = "You found the numbered smock!"
+clue_text = "It would fit a child of nine. The hem has been let down four times."
+hint_text = "It hangs on a hook on the back wall, behind the travelling sheets. Take it when a gap passes."
+placeholder_style = 232
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

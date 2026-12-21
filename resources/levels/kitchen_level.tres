@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"kitchen"
 room_name = "The Kitchen"
 intro_message = "The kitchen fire is still burning. Mother's rhymes are all you have: the list shows riddles, not names. Solve each riddle to find the 9 hidden objects."

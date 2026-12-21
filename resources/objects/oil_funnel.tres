@@ -1,16 +1,17 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://ci2f04vxj8px5" path="res://assets/objects/oil_funnel_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"oil_funnel"
 display_name = "Oil Funnel"
 description = "A small brass funnel for filling the lamp with paraffin."
 collection_message = "You found an oil funnel!"
 clue_text = "The funnel for the lamp's paraffin. Scratched on the brass: 'A.H. and M. - we kept the light together.'"
-hint_text = "The tall oil locker stands against the wall by the fog bell. Its latch is rusted: knock it free with something heavy."
-riddle_text = ""
+hint_text = "The red oil locker stands against the wall just right of the great lens. Its latch is rusted: knock it free with something heavy."
 placeholder_style = 153
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

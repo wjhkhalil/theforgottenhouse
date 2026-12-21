@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://cv4onekrq8um7" path="res://assets/objects/egg_timer_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"egg_timer"
 display_name = "Egg Timer"
 description = "A small sand timer."
@@ -12,5 +13,5 @@ clue_text = "The sand has run out, as if someone was counting the minutes until 
 hint_text = "Something that counts with sand sits on a shelf."
 riddle_text = "Sand that counts the minutes"
 placeholder_style = 43
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

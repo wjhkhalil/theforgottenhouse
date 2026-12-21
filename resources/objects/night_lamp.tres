@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cv2jvv7k56f83" path="res://assets/objects/night_lamp_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"night_lamp"
+display_name = "Night Lamp"
+description = "A shaded oil lamp, turned very low."
+collection_message = "You found the night lamp!"
+clue_text = "The only light on Ward 7 at night. The matron left it burning when she ran."
+hint_text = "It stands on the nurses' desk."
+placeholder_style = 324
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

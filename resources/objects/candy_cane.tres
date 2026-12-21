@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/candy_cane_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"candy_cane"
+display_name = "Candy Cane"
+description = "A striped candy cane."
+collection_message = "You found a candy cane!"
+clue_text = "It has a child's bite mark in it. It is fresh, but there are no small footprints in the snow."
+hint_text = "Something striped is caught in the red ribbon on the post just left of the door."
+riddle_text = ""
+placeholder_style = 313
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

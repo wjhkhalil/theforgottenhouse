@@ -1,21 +1,29 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cgjcjjki3h5l"]
 
-[ext_resource type="Script" path="res://scripts/main_menu.gd" id="1_menu"]
-[ext_resource type="Script" path="res://scripts/bedroom_art.gd" id="2_art"]
+[ext_resource type="Script" uid="uid://b3ql0s3a40xbv" path="res://scripts/main_menu.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bpx3qko2a0rju" path="res://assets/backgrounds/main_menu_background_v1.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/settings_panel.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/ui/journal.tscn" id="4"]
+[ext_resource type="Script" path="res://scripts/holiday_backdrop.gd" id="hb"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/snowy_porch_background_v1.png" id="hp"]
 
-[node name="MainMenu" type="Control"]
+[sub_resource type="Gradient" id="Gradient_shade"]
+offsets = PackedFloat32Array(0, 0.36, 0.55, 0.76, 1)
+colors = PackedColorArray(0.02, 0.025, 0.055, 0.82, 0.02, 0.025, 0.055, 0.2, 0.02, 0.025, 0.055, 0.05, 0.02, 0.025, 0.055, 0.25, 0.02, 0.025, 0.055, 0.78)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture_shade"]
+gradient = SubResource("Gradient_shade")
+
+[node name="MainMenu" type="Control" unique_id=2087287914]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_menu")
+script = ExtResource("1")
 
-[node name="RoomArt" type="Node2D" parent="."]
-script = ExtResource("2_art")
-
-[node name="Overlay" type="ColorRect" parent="."]
+[node name="Background" type="TextureRect" parent="." unique_id=117759001]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,9 +31,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-color = Color(0.02, 0.025, 0.055, 0.8)
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
 
-[node name="Center" type="CenterContainer" parent="."]
+[node name="Overlay" type="TextureRect" parent="." unique_id=1958214162]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -33,78 +43,214 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+texture = SubResource("GradientTexture_shade")
+expand_mode = 1
 
-[node name="MenuBox" type="VBoxContainer" parent="Center"]
-layout_mode = 2
-theme_override_constants/separation = 12
+[node name="HolidayBackdrop" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("hb")
+picture = ExtResource("hp")
 
-[node name="Title" type="Label" parent="Center/MenuBox"]
+[node name="Center" type="MarginContainer" parent="." unique_id=473791264]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 44
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 44
+theme_override_constants/margin_bottom = 16
+
+[node name="MenuRow" type="HBoxContainer" parent="Center" unique_id=292991003]
+unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/font_color = Color(0.95, 0.76, 0.48, 1)
+theme_override_constants/separation = 24
+
+[node name="TextBox" type="VBoxContainer" parent="Center/MenuRow" unique_id=1767257936]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Center/MenuRow/TextBox" unique_id=2006060729]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.67, 0.29, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/line_spacing = -8
 theme_override_constants/shadow_offset_x = 0
 theme_override_constants/shadow_offset_y = 4
-theme_override_font_sizes/font_size = 64
-text = "THE FORGOTTEN HOUSE"
-horizontal_alignment = 1
+theme_override_font_sizes/font_size = 48
+text = "THE FORGOTTEN
+HOUSE"
 
-[node name="Subtitle" type="Label" parent="Center/MenuBox"]
+[node name="Subtitle" type="Label" parent="Center/MenuRow/TextBox" unique_id=1548362882]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.82, 0.86, 0.94, 1)
 theme_override_font_sizes/font_size = 22
 text = "A Hidden-Object Mystery"
-horizontal_alignment = 1
 
-[node name="Description" type="Label" parent="Center/MenuBox"]
-custom_minimum_size = Vector2(640, 0)
-layout_mode = 2
-theme_override_colors/font_color = Color(0.85, 0.8, 0.7, 1)
-text = "Years ago, the owner of this house disappeared without a trace. Tonight you step inside their old bedroom. Search carefully: they left five things behind, and together they tell a story no one was meant to read."
-horizontal_alignment = 1
-autowrap_mode = 3
-
-[node name="Space" type="Control" parent="Center/MenuBox"]
-custom_minimum_size = Vector2(0, 16)
+[node name="Space" type="Control" parent="Center/MenuRow/TextBox" unique_id=1903195055]
+custom_minimum_size = Vector2(0, 8)
 layout_mode = 2
 mouse_filter = 2
 
-[node name="ContinueButton" type="Button" parent="Center/MenuBox"]
+[node name="Description" type="Label" parent="Center/MenuRow/TextBox" unique_id=1318714951]
+custom_minimum_size = Vector2(370, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 0.8, 0.7, 1)
+text = "Three houses, each abandoned and each hiding a secret. Search every room for what was left behind, and piece together the stories no one was meant to read."
+autowrap_mode = 3
+
+[node name="HouseGap" type="Control" parent="Center/MenuRow" unique_id=2029075872]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="ButtonBox" type="VBoxContainer" parent="Center/MenuRow" unique_id=836754058]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 12
+
+[node name="ContinueButton" type="Button" parent="Center/MenuRow/ButtonBox" unique_id=2023010116]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(280, 52)
+custom_minimum_size = Vector2(236, 52)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 22
 text = "Continue"
 
-[node name="PlayButton" type="Button" parent="Center/MenuBox"]
+[node name="PlayButton" type="Button" parent="Center/MenuRow/ButtonBox" unique_id=1748478219]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(280, 48)
+custom_minimum_size = Vector2(236, 48)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "New Game"
 
-[node name="ChaptersButton" type="Button" parent="Center/MenuBox"]
+[node name="ChaptersButton" type="Button" parent="Center/MenuRow/ButtonBox" unique_id=221293399]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(280, 48)
+custom_minimum_size = Vector2(236, 48)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Chapters"
 
-[node name="AboutButton" type="Button" parent="Center/MenuBox"]
+[node name="JournalButton" type="Button" parent="Center/MenuRow/ButtonBox" unique_id=1230994465]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(280, 48)
+custom_minimum_size = Vector2(236, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Letters found and the clues of every chapter"
+text = "Journal"
+
+[node name="SettingsButton" type="Button" parent="Center/MenuRow/ButtonBox" unique_id=1060786588]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(236, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Settings"
+
+[node name="AboutButton" type="Button" parent="Center/MenuRow/ButtonBox" unique_id=2142345599]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(236, 48)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "About"
 
-[node name="QuitButton" type="Button" parent="Center/MenuBox"]
+[node name="QuitButton" type="Button" parent="Center/MenuRow/ButtonBox" unique_id=1587540370]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(280, 48)
+custom_minimum_size = Vector2(236, 48)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Quit"
 
-[node name="VersionLabel" type="Label" parent="."]
+[node name="HolidayLayout" type="VBoxContainer" parent="Center"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 16
+
+[node name="TopRow" type="HBoxContainer" parent="Center/HolidayLayout"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="TextBox" type="VBoxContainer" parent="Center/HolidayLayout/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+theme_override_constants/separation = 2
+
+[node name="GameName" type="Label" parent="Center/HolidayLayout/TopRow/TextBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9,0.67,0.29, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 20
+text = "THE FORGOTTEN HOUSE"
+
+[node name="Title" type="Label" parent="Center/HolidayLayout/TopRow/TextBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95,0.98,1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 50
+text = "THE WINTER HOUSE"
+
+[node name="Description" type="Label" parent="Center/HolidayLayout/TopRow/TextBox"]
+custom_minimum_size = Vector2(540, 0)
+autowrap_mode = 3
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82,0.88,0.96, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 17
+text = "It is always the same evening here, at one minute to midnight."
+
+[node name="HolidayBox" type="VBoxContainer" parent="Center/HolidayLayout/TopRow"]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 6
+
+[node name="HolidayButton" type="Button" parent="Center/HolidayLayout/TopRow/HolidayBox"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(290, 76)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.95, 0.86, 1)
+theme_override_font_sizes/font_size = 22
+text = "Enter the Winter House"
+
+[node name="HolidayDates" type="Label" parent="Center/HolidayLayout/TopRow/HolidayBox"]
+unique_name_in_owner = true
+horizontal_alignment = 1
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82,0.88,0.96, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 15
+text = "Holiday Special"
+
+[node name="HolidayButtons" type="HBoxContainer" parent="Center/HolidayLayout"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VersionLabel" type="Label" parent="." unique_id=575682865]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -119,10 +265,10 @@ grow_horizontal = 0
 grow_vertical = 0
 theme_override_colors/font_color = Color(0.6, 0.57, 0.52, 1)
 theme_override_font_sizes/font_size = 14
-text = "v0.9 - placeholder art edition"
+text = "v0.1.1"
 horizontal_alignment = 2
 
-[node name="AboutLayer" type="Control" parent="."]
+[node name="AboutLayer" type="Control" parent="." unique_id=157547575]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -132,7 +278,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Dim" type="ColorRect" parent="AboutLayer"]
+[node name="Dim" type="ColorRect" parent="AboutLayer" unique_id=1734123450]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -141,7 +287,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.01, 0.015, 0.03, 0.75)
 
-[node name="Center" type="CenterContainer" parent="AboutLayer"]
+[node name="Center" type="CenterContainer" parent="AboutLayer" unique_id=956158439]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -150,43 +296,42 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Panel" type="PanelContainer" parent="AboutLayer/Center"]
+[node name="Panel" type="PanelContainer" parent="AboutLayer/Center" unique_id=2074397130]
 layout_mode = 2
 
-[node name="VBox" type="VBoxContainer" parent="AboutLayer/Center/Panel"]
+[node name="VBox" type="VBoxContainer" parent="AboutLayer/Center/Panel" unique_id=728158180]
 layout_mode = 2
 theme_override_constants/separation = 14
 
-[node name="Title" type="Label" parent="AboutLayer/Center/Panel/VBox"]
+[node name="Title" type="Label" parent="AboutLayer/Center/Panel/VBox" unique_id=76406647]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.95, 0.76, 0.48, 1)
+theme_override_colors/font_color = Color(0.9, 0.67, 0.29, 1)
 theme_override_font_sizes/font_size = 30
 text = "About"
 horizontal_alignment = 1
 
-[node name="Text" type="Label" parent="AboutLayer/Center/Panel/VBox"]
+[node name="Text" type="Label" parent="AboutLayer/Center/Panel/VBox" unique_id=1511778696]
 custom_minimum_size = Vector2(560, 0)
 layout_mode = 2
-text = "The Forgotten House is a small hidden-object mystery made with Godot 4.
+text = "The Forgotten House is a hidden-object mystery set in three abandoned houses: Ashworth Manor, the Blackwater Boathouse and Hollowmere Sanatorium.
 
 HOW TO PLAY
-- Look around the bedroom and click the hidden objects.
-- The list on the right shows what you still need to find.
-- Stuck? Press Hint (or H) to see roughly where to look.
-- Press Pause (Esc or P) to pause, restart or leave.
-- Your progress is saved automatically. Use Continue to carry on.
-
-All artwork in this version is drawn with code as a placeholder."
+- Search each room and tap or click the hidden objects.
+- The Objects to Find list shows what is still missing.
+- Open drawers, boxes and cupboards. Some need a code.
+- Drag to look around the room, and zoom in for a closer look.
+- Stuck? Press Hint to see roughly where to look.
+- Your progress is saved automatically."
 autowrap_mode = 3
 
-[node name="AboutBackButton" type="Button" parent="AboutLayer/Center/Panel/VBox"]
+[node name="AboutBackButton" type="Button" parent="AboutLayer/Center/Panel/VBox" unique_id=828718863]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 46)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Back"
 
-[node name="ChaptersLayer" type="Control" parent="."]
+[node name="ChaptersLayer" type="Control" parent="." unique_id=1700009924]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -196,7 +341,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Dim" type="ColorRect" parent="ChaptersLayer"]
+[node name="Dim" type="ColorRect" parent="ChaptersLayer" unique_id=449423538]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -205,7 +350,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.01, 0.015, 0.03, 0.75)
 
-[node name="Center" type="CenterContainer" parent="ChaptersLayer"]
+[node name="Center" type="CenterContainer" parent="ChaptersLayer" unique_id=1647657238]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -214,46 +359,62 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Panel" type="PanelContainer" parent="ChaptersLayer/Center"]
+[node name="Panel" type="PanelContainer" parent="ChaptersLayer/Center" unique_id=643595341]
 custom_minimum_size = Vector2(520, 0)
 layout_mode = 2
 
-[node name="VBox" type="VBoxContainer" parent="ChaptersLayer/Center/Panel"]
+[node name="VBox" type="VBoxContainer" parent="ChaptersLayer/Center/Panel" unique_id=1033605286]
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="Title" type="Label" parent="ChaptersLayer/Center/Panel/VBox"]
+[node name="Title" type="Label" parent="ChaptersLayer/Center/Panel/VBox" unique_id=716665967]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.95, 0.76, 0.48, 1)
+theme_override_colors/font_color = Color(0.9, 0.67, 0.29, 1)
 theme_override_font_sizes/font_size = 30
 text = "Chapters"
 horizontal_alignment = 1
 
-[node name="ChapterScroll" type="ScrollContainer" parent="ChaptersLayer/Center/Panel/VBox"]
+[node name="StarsLabel" type="Label" parent="ChaptersLayer/Center/Panel/VBox" unique_id=465409620]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.86, 0.94, 1)
+theme_override_font_sizes/font_size = 15
+text = "Stars collected: 0 / 75"
+horizontal_alignment = 1
+
+[node name="ChapterScroll" type="ScrollContainer" parent="ChaptersLayer/Center/Panel/VBox" unique_id=524633605]
 unique_name_in_owner = true
 layout_mode = 2
 horizontal_scroll_mode = 0
 
-[node name="ChapterList" type="GridContainer" parent="ChaptersLayer/Center/Panel/VBox/ChapterScroll"]
+[node name="ChapterList" type="GridContainer" parent="ChaptersLayer/Center/Panel/VBox/ChapterScroll" unique_id=1551344241]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/h_separation = 8
 theme_override_constants/v_separation = 6
 
-[node name="Separator" type="HSeparator" parent="ChaptersLayer/Center/Panel/VBox"]
+[node name="Separator" type="HSeparator" parent="ChaptersLayer/Center/Panel/VBox" unique_id=337299242]
 layout_mode = 2
 
-[node name="ResetButton" type="Button" parent="ChaptersLayer/Center/Panel/VBox"]
+[node name="ResetButton" type="Button" parent="ChaptersLayer/Center/Panel/VBox" unique_id=1699925258]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_font_sizes/font_size = 15
 text = "Reset All Progress"
 
-[node name="ChaptersBackButton" type="Button" parent="ChaptersLayer/Center/Panel/VBox"]
+[node name="ChaptersBackButton" type="Button" parent="ChaptersLayer/Center/Panel/VBox" unique_id=1237653703]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 46)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Back"
+
+[node name="SettingsPanel" parent="." unique_id=1875497169 instance=ExtResource("3")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="Journal" parent="." unique_id=2009443285 instance=ExtResource("4")]
+unique_name_in_owner = true

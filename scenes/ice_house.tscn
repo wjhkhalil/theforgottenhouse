@@ -1,129 +1,160 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/room_level.gd" id="1_room"]
-[ext_resource type="Resource" path="res://resources/levels/ice_house_level.tres" id="2_level"]
-[ext_resource type="Script" path="res://scripts/game_manager.gd" id="3_manager"]
-[ext_resource type="Script" path="res://scripts/ice_house_art.gd" id="4_art"]
-[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="5_object"]
-[ext_resource type="Resource" path="res://resources/objects/ice_pick.tres" id="6_ice_pick"]
-[ext_resource type="Resource" path="res://resources/objects/ice_tongs.tres" id="7_ice_tongs"]
-[ext_resource type="Resource" path="res://resources/objects/horse_blanket.tres" id="8_horse_blanket"]
-[ext_resource type="Resource" path="res://resources/objects/torn_sleeve.tres" id="9_torn_sleeve"]
-[ext_resource type="Resource" path="res://resources/objects/frozen_pike.tres" id="10_frozen_pike"]
-[ext_resource type="Resource" path="res://resources/objects/soup_tin.tres" id="11_soup_tin"]
-[ext_resource type="Resource" path="res://resources/objects/lost_mitten.tres" id="12_lost_mitten"]
-[ext_resource type="Resource" path="res://resources/objects/keepers_note.tres" id="13_keepers_note"]
-[ext_resource type="Resource" path="res://resources/objects/signal_whistle.tres" id="14_signal_whistle"]
-[ext_resource type="Resource" path="res://resources/objects/scratched_slate.tres" id="15_scratched_slate"]
-[ext_resource type="Resource" path="res://resources/objects/ice_saw.tres" id="16_ice_saw"]
-[ext_resource type="Resource" path="res://resources/objects/frozen_brooch.tres" id="17_frozen_brooch"]
-[ext_resource type="Resource" path="res://resources/objects/snowshoe.tres" id="18_snowshoe"]
-[ext_resource type="Resource" path="res://resources/objects/lighthouse_key.tres" id="19_lighthouse_key"]
-[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="20_container"]
-[ext_resource type="Script" path="res://scripts/frost_cover.gd" id="21_frost"]
-[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="22_hint"]
-[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="23_hud"]
-[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="24_note"]
-[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="25_victory"]
-[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="26_pause"]
-[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="27_letter"]
-[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="28_keypad"]
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/ice_house_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://kuoc4aow3dat" path="res://scripts/ice_house_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://tj6oenvxn2va" path="res://assets/backgrounds/ice_house_background_v2.png" id="5"]
+[ext_resource type="Script" uid="uid://cgig6x6dnu8uh" path="res://scripts/clue_mark.gd" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/ice_pick.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/ice_tongs.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/horse_blanket.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/torn_sleeve.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/lost_mitten.tres" id="12"]
+[ext_resource type="Resource" path="res://resources/objects/keepers_note.tres" id="13"]
+[ext_resource type="Resource" path="res://resources/objects/scratched_slate.tres" id="14"]
+[ext_resource type="Resource" path="res://resources/objects/snowshoe.tres" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="16"]
+[ext_resource type="Texture2D" uid="uid://c3duisbmhoq2v" path="res://assets/objects/ice_house_agnes_basket_closed_v1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://bcbwutxf5ci6s" path="res://assets/objects/ice_house_agnes_basket_open_v1.png" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/soup_tin.tres" id="19"]
+[ext_resource type="Texture2D" uid="uid://hrue3um0865w" path="res://assets/objects/ice_house_sawdust_bin_closed_v1.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://c2xgyv3vf1yei" path="res://assets/objects/ice_house_sawdust_bin_open_v1.png" id="21"]
+[ext_resource type="Resource" path="res://resources/objects/signal_whistle.tres" id="22"]
+[ext_resource type="Texture2D" uid="uid://c3memsxthaxj5" path="res://assets/objects/ice_house_tool_locker_closed_v1.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://dcbuhpfutxji6" path="res://assets/objects/ice_house_tool_locker_open_v1.png" id="24"]
+[ext_resource type="Resource" path="res://resources/objects/ice_saw.tres" id="25"]
+[ext_resource type="Texture2D" uid="uid://che2jnnmvrbns" path="res://assets/objects/ice_house_pike_ice_closed_v1.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://dmls21kguih3p" path="res://assets/objects/ice_house_pike_ice_open_v1.png" id="27"]
+[ext_resource type="Resource" path="res://resources/objects/frozen_pike.tres" id="28"]
+[ext_resource type="Texture2D" uid="uid://dqpkhk3iksfpe" path="res://assets/objects/ice_house_brooch_ice_closed_v1.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://crcidmfeadbgx" path="res://assets/objects/ice_house_brooch_ice_open_v1.png" id="30"]
+[ext_resource type="Resource" path="res://resources/objects/frozen_brooch.tres" id="31"]
+[ext_resource type="Texture2D" uid="uid://cg4afpsxriwul" path="res://assets/objects/ice_house_drain_ice_closed_v1.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://bj8gapryt4nbt" path="res://assets/objects/ice_house_drain_ice_open_v1.png" id="33"]
+[ext_resource type="Resource" path="res://resources/objects/lighthouse_key.tres" id="34"]
+[ext_resource type="Script" uid="uid://d28p5oyvkliv5" path="res://scripts/frost_cover.gd" id="35"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="36"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="37"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="38"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="39"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="40"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="41"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="42"]
 
-[node name="IceHouse" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
-script = ExtResource("1_room")
-level_data = ExtResource("2_level")
+[node name="IceHouse" type="Node2D" unique_id=841152522 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
 keypad_lock = NodePath("KeypadLock")
 
-[node name="GameManager" type="Node" parent="."]
+[node name="GameManager" type="Node" parent="." unique_id=312564255]
 unique_name_in_owner = true
-script = ExtResource("3_manager")
+script = ExtResource("3")
 
-[node name="RoomBackground" type="Node2D" parent="."]
-script = ExtResource("4_art")
+[node name="RoomBackground" type="Node2D" parent="." unique_id=877992554]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
 
-[node name="HiddenObjects" type="Node2D" parent="."]
+[node name="SignWriting" type="Node2D" parent="." unique_id=788055605]
+position = Vector2(100, 181)
+rotation = 0.17
+script = ExtResource("6")
+lines = PackedStringArray("BLACKWATER ICE Co.", "EST. 1896")
+sizes = PackedInt32Array(12, 13)
+ink = Color(0.86, 0.8, 0.64, 0.82)
+carved = true
+line_spacing = 1.05
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=964182642]
 unique_name_in_owner = true
 
-[node name="IcePick" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(792, 502)
-rotation = 0.2
-scale = Vector2(0.6, 0.6)
-data = ExtResource("6_ice_pick")
+[node name="IcePick" parent="HiddenObjects" unique_id=732247783 instance=ExtResource("7")]
+position = Vector2(759, 500)
+rotation = -0.3
+data = ExtResource("8")
+texture_scale = Vector2(0.2576, 0.2576)
 
-[node name="IceTongs" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(380, 336)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("7_ice_tongs")
+[node name="IceTongs" parent="HiddenObjects" unique_id=234128472 instance=ExtResource("7")]
+position = Vector2(432, 327)
+data = ExtResource("9")
+texture_scale = Vector2(0.3258, 0.3258)
 
-[node name="HorseBlanket" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(418, 470)
-rotation = -0.06
-scale = Vector2(0.65, 0.65)
-data = ExtResource("8_horse_blanket")
+[node name="HorseBlanket" parent="HiddenObjects" unique_id=767083605 instance=ExtResource("7")]
+position = Vector2(428, 452)
+data = ExtResource("10")
+texture_scale = Vector2(0.4735, 0.4735)
 
-[node name="TornSleeve" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(254, 472)
-rotation = 0.5
-scale = Vector2(0.55, 0.55)
-data = ExtResource("9_torn_sleeve")
+[node name="TornSleeve" parent="HiddenObjects" unique_id=1818984462 instance=ExtResource("7")]
+position = Vector2(176, 420)
+rotation = -1.2
+data = ExtResource("11")
+texture_scale = Vector2(0.1894, 0.1894)
 
-[node name="LostMitten" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(356, 652)
+[node name="LostMitten" parent="HiddenObjects" unique_id=369760477 instance=ExtResource("7")]
+position = Vector2(385, 590)
 rotation = 0.4
-scale = Vector2(0.55, 0.55)
-data = ExtResource("12_lost_mitten")
+data = ExtResource("12")
+texture_scale = Vector2(0.1515, 0.1515)
 
-[node name="KeepersNote" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(124, 397)
+[node name="KeepersNote" parent="HiddenObjects" unique_id=1354656113 instance=ExtResource("7")]
+position = Vector2(42, 365)
 rotation = -0.08
-scale = Vector2(0.55, 0.55)
-data = ExtResource("13_keepers_note")
+data = ExtResource("13")
+texture_scale = Vector2(0.1515, 0.1515)
 
-[node name="ScratchedSlate" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(602, 528)
+[node name="ScratchedSlate" parent="HiddenObjects" unique_id=1255137779 instance=ExtResource("7")]
+position = Vector2(522, 430)
 rotation = -0.06
-scale = Vector2(0.7, 0.7)
-data = ExtResource("15_scratched_slate")
+data = ExtResource("14")
+texture_scale = Vector2(0.2197, 0.2197)
 
-[node name="Snowshoe" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(906, 642)
-rotation = 1.5
-scale = Vector2(0.6, 0.6)
-data = ExtResource("18_snowshoe")
+[node name="Snowshoe" parent="HiddenObjects" unique_id=1527538959 instance=ExtResource("7")]
+position = Vector2(860, 506)
+rotation = 0.12
+data = ExtResource("15")
+texture_scale = Vector2(0.3977, 0.3977)
 
-[node name="AgnesBasket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("20_container")]
-position = Vector2(250, 640)
+[node name="AgnesBasket" parent="HiddenObjects" unique_id=755546634 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(258, 568)
+scale = Vector2(0.257, 0.257)
 container_id = &"agnes_basket"
 contents = NodePath("../SoupTin")
 open_title = "You lift the lid of the basket..."
 open_message = "A clean cloth, a spoon and an empty soup tin. Someone came here with food."
 style = 6
 tint = Color(0.6, 0.48, 0.3, 1)
-size = Vector2(58, 42)
+size = Vector2(342.4, 233.454)
+closed_texture = ExtResource("17")
+open_texture = ExtResource("18")
 
-[node name="SoupTin" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(250, 634)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("11_soup_tin")
+[node name="SoupTin" parent="HiddenObjects" unique_id=1587782239 instance=ExtResource("7")]
+position = Vector2(258, 562)
+data = ExtResource("19")
+texture_scale = Vector2(0.1515, 0.1515)
 
-[node name="SawdustBin" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("20_container")]
-position = Vector2(470, 640)
+[node name="SawdustBin" parent="HiddenObjects" unique_id=1801063646 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(495, 600)
+scale = Vector2(0.3154, 0.3154)
 container_id = &"sawdust_bin"
 contents = NodePath("../SignalWhistle")
 open_title = "You dig into the sawdust bin..."
 open_message = "Your fingers close on something cold and metal, buried in the sawdust."
 style = 7
 tint = Color(0.42, 0.32, 0.22, 1)
-size = Vector2(72, 46)
+size = Vector2(342.4, 196.563)
+closed_texture = ExtResource("20")
+open_texture = ExtResource("21")
 
-[node name="SignalWhistle" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(470, 634)
+[node name="SignalWhistle" parent="HiddenObjects" unique_id=909872228 instance=ExtResource("7")]
+position = Vector2(500, 590)
 rotation = 0.15
-scale = Vector2(0.55, 0.55)
-data = ExtResource("14_signal_whistle")
+data = ExtResource("22")
+texture_scale = Vector2(0.1818, 0.1818)
 
-[node name="ToolLocker" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("20_container")]
-position = Vector2(690, 470)
+[node name="ToolLocker" parent="HiddenObjects" unique_id=627847164 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+position = Vector2(670, 435.5)
+scale = Vector2(0.479, 0.479)
 container_id = &"tool_locker"
 contents = NodePath("../IceSaw")
 open_title = "The four wheels click into place..."
@@ -137,15 +168,20 @@ code_hint_first_after = 7
 code_hint_second_after = 10
 style = 3
 tint = Color(0.3, 0.36, 0.42, 1)
-size = Vector2(78, 124)
+size = Vector2(225.483, 334.049)
+closed_texture = ExtResource("23")
+open_texture = ExtResource("24")
 
-[node name="IceSaw" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(690, 464)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("16_ice_saw")
+[node name="IceSaw" parent="HiddenObjects" unique_id=2073819139 instance=ExtResource("7")]
+position = Vector2(670, 432)
+rotation = 1.5708
+data = ExtResource("25")
+texture_scale = Vector2(0.4735, 0.4735)
 
-[node name="PikeIce" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("20_container")]
-position = Vector2(885, 272)
+[node name="PikeIce" parent="HiddenObjects" unique_id=1554721245 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("16")]
+self_modulate = Color(0.86, 0.9, 0.95, 1)
+position = Vector2(835, 300)
+scale = Vector2(0.2786, 0.2786)
 container_id = &"pike_ice"
 contents = NodePath("../FrozenPike")
 open_title = "The ice splits apart..."
@@ -157,15 +193,19 @@ hits_to_open = 3
 chip_title = "The ice cracks..."
 style = 9
 tint = Color(0.72, 0.86, 0.95, 1)
-size = Vector2(84, 52)
+size = Vector2(341.026, 201.026)
+closed_texture = ExtResource("26")
+open_texture = ExtResource("27")
 
-[node name="FrozenPike" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(885, 268)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("10_frozen_pike")
+[node name="FrozenPike" parent="HiddenObjects" unique_id=94071540 instance=ExtResource("7")]
+position = Vector2(835, 318)
+data = ExtResource("28")
+texture_scale = Vector2(0.3409, 0.3409)
 
-[node name="BroochIce" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("20_container")]
-position = Vector2(940, 396)
+[node name="BroochIce" parent="HiddenObjects" unique_id=758876854 node_paths=PackedStringArray("contents") instance=ExtResource("16")]
+self_modulate = Color(0.86, 0.9, 0.95, 1)
+position = Vector2(935, 396)
+scale = Vector2(0.1355, 0.1355)
 container_id = &"brooch_ice"
 contents = NodePath("../FrozenBrooch")
 open_title = "The little block falls apart..."
@@ -174,15 +214,19 @@ hits_to_open = 4
 chip_title = "The ice cracks..."
 style = 9
 tint = Color(0.72, 0.86, 0.95, 1)
-size = Vector2(56, 46)
+size = Vector2(324.69, 339.448)
+closed_texture = ExtResource("29")
+open_texture = ExtResource("30")
 
-[node name="FrozenBrooch" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(940, 392)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("17_frozen_brooch")
+[node name="FrozenBrooch" parent="HiddenObjects" unique_id=1838877937 instance=ExtResource("7")]
+position = Vector2(935, 404)
+data = ExtResource("31")
+texture_scale = Vector2(0.1136, 0.1136)
 
-[node name="DrainIce" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("20_container")]
-position = Vector2(600, 654)
+[node name="DrainIce" parent="HiddenObjects" unique_id=240392375 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("16")]
+self_modulate = Color(0.86, 0.9, 0.95, 1)
+position = Vector2(644, 648)
+scale = Vector2(0.3271, 0.3271)
 container_id = &"drain_ice"
 contents = NodePath("../LighthouseKey")
 open_title = "The slab breaks in two..."
@@ -194,38 +238,42 @@ hits_to_open = 5
 chip_title = "The saw bites into the ice..."
 style = 9
 tint = Color(0.72, 0.86, 0.95, 1)
-size = Vector2(104, 48)
+size = Vector2(330.171, 177.314)
+closed_texture = ExtResource("32")
+open_texture = ExtResource("33")
 
-[node name="LighthouseKey" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(600, 650)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("19_lighthouse_key")
+[node name="LighthouseKey" parent="HiddenObjects" unique_id=1659686322 instance=ExtResource("7")]
+position = Vector2(646, 652)
+rotation = 0.1
+data = ExtResource("34")
+texture_scale = Vector2(0.2273, 0.2273)
 
-[node name="FrostCover" type="Node2D" parent="."]
-script = ExtResource("21_frost")
+[node name="FrostCover" type="Node2D" parent="." unique_id=1573419013]
+script = ExtResource("35")
 
-[node name="RoomForeground" type="Node2D" parent="."]
-script = ExtResource("4_art")
+[node name="RoomForeground" type="Node2D" parent="." unique_id=1675456520]
+visible = false
+script = ExtResource("4")
 layer = 1
 
-[node name="HintHighlight" type="Node2D" parent="."]
+[node name="HintHighlight" type="Node2D" parent="." unique_id=1338543851]
 unique_name_in_owner = true
 visible = false
-script = ExtResource("22_hint")
+script = ExtResource("36")
 
-[node name="HUD" parent="." instance=ExtResource("23_hud")]
+[node name="HUD" parent="." unique_id=578241438 instance=ExtResource("37")]
 unique_name_in_owner = true
 
-[node name="Notification" parent="." instance=ExtResource("24_note")]
+[node name="Notification" parent="." unique_id=336918435 instance=ExtResource("38")]
 unique_name_in_owner = true
 
-[node name="VictoryScreen" parent="." instance=ExtResource("25_victory")]
+[node name="VictoryScreen" parent="." unique_id=1237818428 instance=ExtResource("39")]
 unique_name_in_owner = true
 
-[node name="PauseMenu" parent="." instance=ExtResource("26_pause")]
+[node name="PauseMenu" parent="." unique_id=1132299526 instance=ExtResource("40")]
 unique_name_in_owner = true
 
-[node name="LetterPopup" parent="." instance=ExtResource("27_letter")]
+[node name="LetterPopup" parent="." unique_id=344195169 instance=ExtResource("41")]
 unique_name_in_owner = true
 
-[node name="KeypadLock" parent="." instance=ExtResource("28_keypad")]
+[node name="KeypadLock" parent="." unique_id=1691768294 instance=ExtResource("42")]

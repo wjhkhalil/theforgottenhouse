@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://cv34q8sh3s2j7" path="res://assets/objects/lake_pebble_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"lake_pebble"
 display_name = "Lake Pebble"
 description = "A smooth black pebble, still wet."
@@ -12,5 +13,5 @@ clue_text = "A pebble from Blackwater Lake, still wet. Someone came in from the 
 hint_text = "Something cold from the lake sits on the windowsill."
 riddle_text = "A cold stone from the lake"
 placeholder_style = 50
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

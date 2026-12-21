@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"christmas_parlour"
+room_name = "The Christmas Parlour"
+intro_message = "The music stopped when you came in, and the guests are gone. Only the fire is still burning. Find the 8 hidden objects. The old lights may go out: when they do, search by the light of a match."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 120.0
+hint_area_offset = 50.0
+chapter_title = "The Winter House - Part Two Complete"
+chapter_hook = "The key turns, but the clock room door has a second lock. From the kitchen comes the smell of a hot dinner."
+final_letter_title = "Elsie's Letter"
+final_letter_text = "To whoever comes next,
+
+It was the best Christmas we ever had. Nobody was cross and nobody was busy. I did not want it to be over.
+
+So on New Year's Eve, while everyone was counting down, I crept into the clock room and I stopped the clock. I took away its hand, so that midnight could not come.
+
+It worked. It has been working ever since.
+
+Mother and Father do not know. They only know that they are tired. Please help me put it right. I am too small to reach."
+final_letter_signature = "- Elsie"

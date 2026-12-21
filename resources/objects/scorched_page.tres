@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://s488cqf8xvsj" path="res://assets/objects/scorched_page_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"scorched_page"
+display_name = "Scorched Page"
+description = "A page of a register, brown at the edges."
+collection_message = "You found the scorched page!"
+clue_text = "It blew under the door on the draught of the furnace: 'ADMISSIONS 1985'. They are burning the books."
+hint_text = "It lies just behind the boiler room door. You need the boiler room key."
+placeholder_style = 246
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cwh3b6l1enrug" path="res://assets/objects/hurricane_lamp_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"hurricane_lamp"
+display_name = "Hurricane Lamp"
+description = "A paraffin lamp with a wire handle, the glass still warm."
+collection_message = "You found the hurricane lamp!"
+clue_text = "The wick is turned right down. Pike took the other lamp on his rounds. He will be back when it burns low."
+hint_text = "It stands on the left end of the porter's desk."
+placeholder_style = 194
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

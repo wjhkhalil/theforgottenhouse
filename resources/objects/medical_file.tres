@@ -1,16 +1,17 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://cvijqu4kkjdk4" path="res://assets/objects/medical_file_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"medical_file"
 display_name = "Medical File"
 description = "A buff folder: 'PATIENT M. - PRIVATE'."
 collection_message = "You found a medical file!"
 clue_text = "Notes on 'Patient M.', from 1987 to last week: doses, dates, 'memory still gone'. The last entry: 'Moved to the cellar.'"
-hint_text = "On the bookcase, second shelf down, a row of fake book spines swings open."
-riddle_text = ""
+hint_text = "On top of the tall glass medicine cabinet, a row of fake book spines swings open."
 placeholder_style = 190
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

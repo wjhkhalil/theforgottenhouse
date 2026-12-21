@@ -1,16 +1,17 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://7bvsq5p2sygy" path="res://assets/objects/chapel_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"chapel_key"
 display_name = "Chapel Key"
 description = "A big old iron key with a cross cut into its bow."
 collection_message = "You found the chapel key!"
 clue_text = "The key of the island chapel, labelled 'Chapel'. The Sisters gave it to Agnes, so she could always come to Margaret."
 hint_text = "Agnes's sea chest stands on the floor right of the lens. It is locked with a tiny key; look for one tied to something holy."
-riddle_text = ""
 placeholder_style = 161
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

@@ -1,16 +1,16 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://dltf3ddibu01i" path="res://assets/objects/barometer_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"barometer"
 display_name = "Barometer"
 description = "A banjo barometer in a wooden case, its needle swung right round to STORMY."
 collection_message = "You found a barometer!"
 clue_text = "The needle points to STORMY. A pencil note on the case: 'Lowest I have ever seen it - 2.10.88.'"
 hint_text = "High up on the curved wall at the top left of the tower, beside the window."
-riddle_text = ""
 placeholder_style = 142
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

@@ -1,12 +1,13 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/victory_screen.gd" id="1_victory"]
+[ext_resource type="Script" uid="uid://rqmtpf48hlqf" path="res://scripts/victory_screen.gd" id="1"]
+[ext_resource type="Script" uid="uid://dhr7wgfhtiw1g" path="res://scripts/star_rating.gd" id="2"]
 
-[node name="VictoryScreen" type="CanvasLayer"]
+[node name="VictoryScreen" type="CanvasLayer" unique_id=363079717]
 layer = 15
-script = ExtResource("1_victory")
+script = ExtResource("1")
 
-[node name="Root" type="Control" parent="."]
+[node name="Root" type="Control" parent="." unique_id=1973498972]
 unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
@@ -15,7 +16,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Dim" type="ColorRect" parent="Root"]
+[node name="Dim" type="ColorRect" parent="Root" unique_id=271206093]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -24,7 +25,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.01, 0.015, 0.03, 0.82)
 
-[node name="Center" type="CenterContainer" parent="Root"]
+[node name="Center" type="CenterContainer" parent="Root" unique_id=789661053]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -33,15 +34,15 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Panel" type="PanelContainer" parent="Root/Center"]
+[node name="Panel" type="PanelContainer" parent="Root/Center" unique_id=837891980]
 custom_minimum_size = Vector2(640, 0)
 layout_mode = 2
 
-[node name="VBox" type="VBoxContainer" parent="Root/Center/Panel"]
+[node name="VBox" type="VBoxContainer" parent="Root/Center/Panel" unique_id=766353819]
 layout_mode = 2
-theme_override_constants/separation = 16
+theme_override_constants/separation = 12
 
-[node name="TitleLabel" type="Label" parent="Root/Center/Panel/VBox"]
+[node name="TitleLabel" type="Label" parent="Root/Center/Panel/VBox" unique_id=1097222841]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.95, 0.76, 0.48, 1)
@@ -49,17 +50,48 @@ theme_override_font_sizes/font_size = 38
 text = "Chapter One Complete"
 horizontal_alignment = 1
 
-[node name="SummaryLabel" type="Label" parent="Root/Center/Panel/VBox"]
+[node name="Stars" type="Control" parent="Root/Center/Panel/VBox" unique_id=17490951]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 58)
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("2")
+star_size = 56.0
+spacing = 18.0
+
+[node name="SummaryLabel" type="Label" parent="Root/Center/Panel/VBox" unique_id=663605426]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "Objects Found: 5 / 5"
 horizontal_alignment = 1
 
-[node name="Separator" type="HSeparator" parent="Root/Center/Panel/VBox"]
+[node name="StatsLabel" type="Label" parent="Root/Center/Panel/VBox" unique_id=1456556943]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.86, 0.94, 1)
+theme_override_font_sizes/font_size = 17
+text = "Time 0:00   ·   Hints 0   ·   Wrong taps 0"
+horizontal_alignment = 1
+
+[node name="RulesBox" type="VBoxContainer" parent="Root/Center/Panel/VBox" unique_id=1385246523]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="BestLabel" type="Label" parent="Root/Center/Panel/VBox" unique_id=1202141106]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.8, 0.36, 1)
+theme_override_font_sizes/font_size = 17
+text = "New best time!"
+horizontal_alignment = 1
+
+[node name="Separator" type="HSeparator" parent="Root/Center/Panel/VBox" unique_id=421779305]
 layout_mode = 2
 
-[node name="HookLabel" type="Label" parent="Root/Center/Panel/VBox"]
+[node name="HookLabel" type="Label" parent="Root/Center/Panel/VBox" unique_id=114419003]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(580, 0)
 layout_mode = 2
@@ -69,40 +101,40 @@ text = "Hook"
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="ToBeContinued" type="Label" parent="Root/Center/Panel/VBox"]
+[node name="ToBeContinued" type="Label" parent="Root/Center/Panel/VBox" unique_id=1037353201]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.7, 0.66, 0.6, 1)
 theme_override_font_sizes/font_size = 16
 text = "To be continued..."
 horizontal_alignment = 1
 
-[node name="Buttons" type="HBoxContainer" parent="Root/Center/Panel/VBox"]
+[node name="Buttons" type="HBoxContainer" parent="Root/Center/Panel/VBox" unique_id=1249651965]
 layout_mode = 2
 theme_override_constants/separation = 14
 alignment = 1
 
-[node name="ContinueButton" type="Button" parent="Root/Center/Panel/VBox"]
+[node name="ReadLetterButton" type="Button" parent="Root/Center/Panel/VBox/Buttons" unique_id=1101009473]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(170, 48)
+layout_mode = 2
+text = "Read the Letter"
+
+[node name="ReplayButton" type="Button" parent="Root/Center/Panel/VBox/Buttons" unique_id=906260688]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 48)
+layout_mode = 2
+text = "Replay Room"
+
+[node name="MainMenuButton" type="Button" parent="Root/Center/Panel/VBox/Buttons" unique_id=1375774103]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 48)
+layout_mode = 2
+text = "Main Menu"
+
+[node name="ContinueButton" type="Button" parent="Root/Center/Panel/VBox" unique_id=1215231553]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(320, 52)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 21
 text = "Continue: Chapter Two"
-
-[node name="ReadLetterButton" type="Button" parent="Root/Center/Panel/VBox/Buttons"]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(170, 48)
-layout_mode = 2
-text = "Read the Letter"
-
-[node name="ReplayButton" type="Button" parent="Root/Center/Panel/VBox/Buttons"]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(150, 48)
-layout_mode = 2
-text = "Replay Room"
-
-[node name="MainMenuButton" type="Button" parent="Root/Center/Panel/VBox/Buttons"]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(150, 48)
-layout_mode = 2
-text = "Main Menu"

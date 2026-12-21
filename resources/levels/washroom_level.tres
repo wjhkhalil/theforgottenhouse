@@ -1,12 +1,12 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"washroom"
 room_name = "The Washroom"
-intro_message = "The hot tap is running and thick steam fills the room. Move the mouse to wipe the steam away - it drifts back after a few seconds. Find the 8 hidden objects."
+intro_message = "The hot tap is running and thick steam fills the room. Move the mouse to wipe the steam away - it slowly drifts back. Find the 8 hidden objects."
 hint_cooldown_seconds = 30.0
 hint_area_radius = 170.0
 hint_area_offset = 85.0

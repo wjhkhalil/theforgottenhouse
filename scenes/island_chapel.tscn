@@ -1,87 +1,105 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/room_level.gd" id="1_r"]
-[ext_resource type="Resource" path="res://resources/levels/island_chapel_level.tres" id="2_r"]
-[ext_resource type="Script" path="res://scripts/game_manager.gd" id="3_r"]
-[ext_resource type="Script" path="res://scripts/island_chapel_art.gd" id="4_r"]
-[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="5_r"]
-[ext_resource type="Resource" path="res://resources/objects/hymn_book.tres" id="6_r"]
-[ext_resource type="Resource" path="res://resources/objects/collection_plate.tres" id="7_r"]
-[ext_resource type="Resource" path="res://resources/objects/prayer_card.tres" id="8_r"]
-[ext_resource type="Resource" path="res://resources/objects/grey_veil.tres" id="9_r"]
-[ext_resource type="Resource" path="res://resources/objects/parish_register.tres" id="10_r"]
-[ext_resource type="Resource" path="res://resources/objects/hand_bell.tres" id="11_r"]
-[ext_resource type="Resource" path="res://resources/objects/pewter_cup.tres" id="12_r"]
-[ext_resource type="Resource" path="res://resources/objects/embroidery_hoop.tres" id="13_r"]
-[ext_resource type="Resource" path="res://resources/objects/trowel.tres" id="14_r"]
-[ext_resource type="Resource" path="res://resources/objects/doctors_letter.tres" id="15_r"]
-[ext_resource type="Resource" path="res://resources/objects/candle_snuffer.tres" id="16_r"]
-[ext_resource type="Resource" path="res://resources/objects/wooden_cross.tres" id="17_r"]
-[ext_resource type="Resource" path="res://resources/objects/oarlock.tres" id="18_r"]
-[ext_resource type="Resource" path="res://resources/objects/vestry_key.tres" id="19_r"]
-[ext_resource type="Resource" path="res://resources/objects/cottage_map.tres" id="20_r"]
-[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="21_r"]
-[ext_resource type="Script" path="res://scripts/candle_lights.gd" id="22_r"]
-[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="23_r"]
-[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="24_r"]
-[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="25_r"]
-[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="26_r"]
-[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="27_r"]
-[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="28_r"]
-[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="29_r"]
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/island_chapel_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://c3b108btx1wac" path="res://scripts/island_chapel_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://cmpvleiq7c20n" path="res://assets/backgrounds/island_chapel_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/hymn_book.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/collection_plate.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/grey_veil.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/hand_bell.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/trowel.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/oarlock.tres" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="13"]
+[ext_resource type="Texture2D" uid="uid://bfntnbwpkxsk4" path="res://assets/objects/island_chapel_alms_box_closed_v1.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://dilg6kw1y17gt" path="res://assets/objects/island_chapel_alms_box_open_v1.png" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/vestry_key.tres" id="16"]
+[ext_resource type="Texture2D" uid="uid://dgm1004x78car" path="res://assets/objects/island_chapel_vestry_door_closed_v1.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://dklm4ca38yior" path="res://assets/objects/island_chapel_vestry_door_open_v1.png" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/cottage_map.tres" id="19"]
+[ext_resource type="Texture2D" uid="uid://cdgv7yam2qw7s" path="res://assets/objects/island_chapel_sewing_basket_closed_v1.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://u5in8c26b5mh" path="res://assets/objects/island_chapel_sewing_basket_open_v1.png" id="21"]
+[ext_resource type="Resource" path="res://resources/objects/embroidery_hoop.tres" id="22"]
+[ext_resource type="Texture2D" uid="uid://bw4twoebpuee3" path="res://assets/objects/island_chapel_pulpit_drawer_closed_v2.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://evkatyiqtcyb" path="res://assets/objects/island_chapel_pulpit_drawer_open_v3.png" id="24"]
+[ext_resource type="Resource" path="res://resources/objects/doctors_letter.tres" id="25"]
+[ext_resource type="Texture2D" uid="uid://doag4ntifgka3" path="res://assets/objects/island_chapel_parish_chest_closed_v1.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://dc84bbboqg063" path="res://assets/objects/island_chapel_parish_chest_open_v1.png" id="27"]
+[ext_resource type="Resource" path="res://resources/objects/parish_register.tres" id="28"]
+[ext_resource type="Texture2D" uid="uid://dq20oqeovhwht" path="res://assets/objects/island_chapel_font_cover_closed_v2.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://bcqnl51r0xm8k" path="res://assets/objects/island_chapel_font_cover_open_v2.png" id="30"]
+[ext_resource type="Resource" path="res://resources/objects/wooden_cross.tres" id="31"]
+[ext_resource type="Texture2D" uid="uid://cup4yyxg7vl2j" path="res://assets/objects/island_chapel_pew_box_closed_v1.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://fydi160t2u0e" path="res://assets/objects/island_chapel_pew_box_open_v1.png" id="33"]
+[ext_resource type="Resource" path="res://resources/objects/prayer_card.tres" id="34"]
+[ext_resource type="Texture2D" uid="uid://dquirjoojaxt8" path="res://assets/objects/island_chapel_aumbry_closed_v1.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://diyjpuufoc56e" path="res://assets/objects/island_chapel_aumbry_open_v1.png" id="36"]
+[ext_resource type="Resource" path="res://resources/objects/pewter_cup.tres" id="37"]
+[ext_resource type="Texture2D" uid="uid://bq3sid8gysw5g" path="res://assets/objects/island_chapel_candle_box_closed_v1.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://bqh5smlixcn5e" path="res://assets/objects/island_chapel_candle_box_open_v1.png" id="39"]
+[ext_resource type="Resource" path="res://resources/objects/candle_snuffer.tres" id="40"]
+[ext_resource type="Script" uid="uid://ces412ai4yusp" path="res://scripts/candle_lights.gd" id="41"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="42"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="43"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="44"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="45"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="46"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="47"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="48"]
 
-[node name="IslandChapel" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
-script = ExtResource("1_r")
-level_data = ExtResource("2_r")
+[node name="IslandChapel" type="Node2D" unique_id=146555845 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
 keypad_lock = NodePath("KeypadLock")
 
-[node name="GameManager" type="Node" parent="."]
+[node name="GameManager" type="Node" parent="." unique_id=6882077]
 unique_name_in_owner = true
-script = ExtResource("3_r")
+script = ExtResource("3")
 
-[node name="RoomBackground" type="Node2D" parent="."]
-script = ExtResource("4_r")
+[node name="RoomBackground" type="Node2D" parent="." unique_id=265227279]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
 
-[node name="HiddenObjects" type="Node2D" parent="."]
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=257298379]
 unique_name_in_owner = true
 
-[node name="HymnBook" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(250, 236)
-rotation = -0.2
-scale = Vector2(0.55, 0.55)
-data = ExtResource("6_r")
+[node name="HymnBook" parent="HiddenObjects" unique_id=2083609735 instance=ExtResource("6")]
+position = Vector2(292, 224)
+rotation = 0.13
+data = ExtResource("7")
+texture_scale = Vector2(0.1742, 0.1742)
 
-[node name="CollectionPlate" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(420, 598)
-rotation = 0.1
-scale = Vector2(0.6, 0.6)
-data = ExtResource("7_r")
+[node name="CollectionPlate" parent="HiddenObjects" unique_id=2013606513 instance=ExtResource("6")]
+position = Vector2(393, 489)
+rotation = 0.03
+data = ExtResource("8")
+texture_scale = Vector2(0.1515, 0.09)
 
-[node name="GreyVeil" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(835, 372)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("9_r")
+[node name="GreyVeil" parent="HiddenObjects" unique_id=1797502155 instance=ExtResource("6")]
+position = Vector2(864, 338)
+data = ExtResource("9")
+texture_scale = Vector2(0.25, 0.25)
 
-[node name="HandBell" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(338, 418)
-rotation = 0.25
-scale = Vector2(0.55, 0.55)
-data = ExtResource("11_r")
+[node name="HandBell" parent="HiddenObjects" unique_id=999753635 instance=ExtResource("6")]
+position = Vector2(372, 434)
+data = ExtResource("10")
+texture_scale = Vector2(0.1439, 0.1439)
 
-[node name="Trowel" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(212, 668)
-rotation = -0.15
-scale = Vector2(0.6, 0.6)
-data = ExtResource("14_r")
+[node name="Trowel" parent="HiddenObjects" unique_id=1585000519 instance=ExtResource("6")]
+position = Vector2(345, 487)
+data = ExtResource("11")
+texture_scale = Vector2(0.1515, 0.1515)
 
-[node name="Oarlock" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(952, 652)
-rotation = 0.4
-scale = Vector2(0.6, 0.6)
-data = ExtResource("18_r")
+[node name="Oarlock" parent="HiddenObjects" unique_id=841800935 instance=ExtResource("6")]
+position = Vector2(752, 535)
+data = ExtResource("12")
+texture_scale = Vector2(0.1288, 0.1288)
 
-[node name="AlmsBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_r")]
-position = Vector2(510, 292)
+[node name="AlmsBox" parent="HiddenObjects" unique_id=845656647 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+position = Vector2(493, 288)
+scale = Vector2(0.1121, 0.1121)
 container_id = &"alms_box"
 contents = NodePath("../VestryKey")
 open_title = "The four numbers click into place..."
@@ -95,15 +113,19 @@ code_hint_first_after = 9
 code_hint_second_after = 12
 style = 5
 tint = Color(0.3, 0.3, 0.32, 1)
-size = Vector2(40, 38)
+size = Vector2(356.667, 356.667)
+closed_texture = ExtResource("14")
+open_texture = ExtResource("15")
 
-[node name="VestryKey" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(510, 288)
-scale = Vector2(0.5, 0.5)
-data = ExtResource("19_r")
+[node name="VestryKey" parent="HiddenObjects" unique_id=63431048 instance=ExtResource("6")]
+position = Vector2(493, 270)
+data = ExtResource("16")
+texture_scale = Vector2(0.0985, 0.0985)
 
-[node name="VestryDoor" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("21_r")]
-position = Vector2(905, 352)
+[node name="VestryDoor" parent="HiddenObjects" unique_id=445701950 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("13")]
+self_modulate = Color(0.8, 0.8, 0.86, 1)
+position = Vector2(972, 348)
+scale = Vector2(-0.6018, 0.6018)
 container_id = &"vestry_door"
 contents = NodePath("../CottageMap")
 open_title = "The vestry door creaks open..."
@@ -113,147 +135,171 @@ locked_title = "The vestry door is locked."
 locked_message = "A heavy old lock. The vestry key must be somewhere in the chapel."
 style = 3
 tint = Color(0.33, 0.22, 0.14, 1)
-size = Vector2(90, 186)
+size = Vector2(83.0909, 332.364)
+closed_texture = ExtResource("17")
+open_texture = ExtResource("18")
 
-[node name="CottageMap" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(905, 346)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("20_r")
+[node name="CottageMap" parent="HiddenObjects" unique_id=772537148 instance=ExtResource("6")]
+position = Vector2(958, 378)
+data = ExtResource("19")
+texture_scale = Vector2(0.1136, 0.1136)
 
-[node name="SewingBasket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_r")]
-position = Vector2(160, 602)
+[node name="SewingBasket" parent="HiddenObjects" unique_id=869560028 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.85, 0.85, 0.88, 1)
+position = Vector2(130, 466)
+scale = Vector2(0.1402, 0.1402)
 container_id = &"sewing_basket"
 contents = NodePath("../EmbroideryHoop")
 open_title = "You lift the lid of the sewing basket..."
 open_message = "Skeins of blue and red thread, and an embroidery hoop, half finished."
 style = 6
 tint = Color(0.5, 0.42, 0.28, 1)
-size = Vector2(48, 34)
+size = Vector2(356.667, 285.333)
+closed_texture = ExtResource("20")
+open_texture = ExtResource("21")
 
-[node name="EmbroideryHoop" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(160, 596)
-rotation = -0.1
-scale = Vector2(0.55, 0.55)
-data = ExtResource("13_r")
+[node name="EmbroideryHoop" parent="HiddenObjects" unique_id=1192792561 instance=ExtResource("6")]
+position = Vector2(130, 462)
+data = ExtResource("22")
+texture_scale = Vector2(0.0985, 0.0985)
 
-[node name="PulpitDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_r")]
-position = Vector2(232, 330)
+[node name="PulpitDrawer" parent="HiddenObjects" unique_id=1642427727 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.78, 0.885, 0.952, 1)
+position = Vector2(211, 364)
+scale = Vector2(0.1869, 0.1869)
 container_id = &"pulpit_drawer"
 contents = NodePath("../DoctorsLetter")
 open_title = "The little drawer slides out..."
 open_message = "Sermon notes, a pencil stub, and a letter on stiff white paper."
 style = 4
 tint = Color(0.4, 0.28, 0.17, 1)
-size = Vector2(60, 16)
+size = Vector2(374.5, 107)
+closed_texture = ExtResource("23")
+open_texture = ExtResource("24")
 
-[node name="DoctorsLetter" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(232, 326)
-rotation = 0.1
-scale = Vector2(0.5, 0.5)
-data = ExtResource("15_r")
+[node name="DoctorsLetter" parent="HiddenObjects" unique_id=829637552 instance=ExtResource("6")]
+position = Vector2(211, 352)
+data = ExtResource("25")
+texture_scale = Vector2(0.0636, 0.0636)
 
-[node name="ParishChest" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_r")]
-position = Vector2(790, 478)
+[node name="ParishChest" parent="HiddenObjects" unique_id=1579132703 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.85, 0.85, 0.88, 1)
+position = Vector2(838, 457)
+scale = Vector2(0.2056, 0.2056)
 container_id = &"parish_chest"
 contents = NodePath("../ParishRegister")
 open_title = "You lift the lid of the parish chest..."
 open_message = "Old candle ends, a folded altar cloth, and the heavy parish register."
-style = 0
-tint = Color(0.42, 0.29, 0.2, 1)
-size = Vector2(84, 46)
+size = Vector2(389.091, 214)
+closed_texture = ExtResource("26")
+open_texture = ExtResource("27")
 
-[node name="ParishRegister" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(790, 472)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("10_r")
+[node name="ParishRegister" parent="HiddenObjects" unique_id=1283632437 instance=ExtResource("6")]
+position = Vector2(838, 453)
+data = ExtResource("28")
+texture_scale = Vector2(0.0985, 0.0985)
 
-[node name="FontCover" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_r")]
-position = Vector2(430, 449)
+[node name="FontCover" parent="HiddenObjects" unique_id=2141866005 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.86, 0.88, 0.94, 1)
+position = Vector2(448, 393)
+scale = Vector2(0.2243, 0.2243)
 container_id = &"font_cover"
 contents = NodePath("../WoodenCross")
 open_title = "You lift the wooden lid of the font..."
 open_message = "The bowl is dry. Someone has hidden a small wooden cross in it."
 style = 7
 tint = Color(0.3, 0.2, 0.13, 1)
-size = Vector2(74, 18)
+size = Vector2(374.5, 133.75)
+closed_texture = ExtResource("29")
+open_texture = ExtResource("30")
 
-[node name="WoodenCross" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(430, 444)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("17_r")
+[node name="WoodenCross" parent="HiddenObjects" unique_id=513821202 instance=ExtResource("6")]
+position = Vector2(448, 381)
+data = ExtResource("31")
+texture_scale = Vector2(0.1136, 0.1136)
 
-[node name="PewBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_r")]
-position = Vector2(820, 612)
+[node name="PewBox" parent="HiddenObjects" unique_id=796840536 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+position = Vector2(885, 508)
+scale = Vector2(0.1075, 0.1075)
 container_id = &"pew_box"
 contents = NodePath("../PrayerCard")
 open_title = "You open the little pew box..."
 open_message = "A stack of prayer cards. The top one has writing on the back."
 style = 7
 tint = Color(0.38, 0.26, 0.16, 1)
-size = Vector2(40, 24)
+size = Vector2(372.174, 186.087)
+closed_texture = ExtResource("32")
+open_texture = ExtResource("33")
 
-[node name="PrayerCard" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(820, 608)
-rotation = 0.15
-scale = Vector2(0.5, 0.5)
-data = ExtResource("8_r")
+[node name="PrayerCard" parent="HiddenObjects" unique_id=1476860021 instance=ExtResource("6")]
+position = Vector2(885, 500)
+data = ExtResource("34")
+texture_scale = Vector2(0.0758, 0.0758)
 
-[node name="Aumbry" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_r")]
-position = Vector2(790, 300)
+[node name="Aumbry" parent="HiddenObjects" unique_id=786822845 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+self_modulate = Color(0.8, 0.82, 0.9, 1)
+position = Vector2(790, 269)
+scale = Vector2(0.2757, 0.2757)
 container_id = &"aumbry"
 contents = NodePath("../PewterCup")
 open_title = "The aumbry's little doors open..."
 open_message = "A folded linen cloth and a shining pewter cup."
 style = 3
 tint = Color(0.36, 0.26, 0.16, 1)
-size = Vector2(40, 48)
+size = Vector2(253.898, 326.441)
+closed_texture = ExtResource("35")
+open_texture = ExtResource("36")
 
-[node name="PewterCup" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(790, 296)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("12_r")
+[node name="PewterCup" parent="HiddenObjects" unique_id=1651918358 instance=ExtResource("6")]
+position = Vector2(792, 300)
+data = ExtResource("37")
+texture_scale = Vector2(0.1136, 0.1136)
 
-[node name="CandleBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_r")]
-position = Vector2(575, 340)
+[node name="CandleBox" parent="HiddenObjects" unique_id=741774796 node_paths=PackedStringArray("contents") instance=ExtResource("13")]
+position = Vector2(562, 348)
+scale = Vector2(0.1302, 0.1302)
 container_id = &"candle_box"
 contents = NodePath("../CandleSnuffer")
 open_title = "You open the tin candle box..."
 open_message = "Spare candles, a box of matches, and a long brass snuffer."
 style = 7
 tint = Color(0.4, 0.42, 0.45, 1)
-size = Vector2(44, 20)
+size = Vector2(368.571, 168.929)
+closed_texture = ExtResource("38")
+open_texture = ExtResource("39")
 
-[node name="CandleSnuffer" parent="HiddenObjects" instance=ExtResource("5_r")]
-position = Vector2(575, 336)
-rotation = -0.1
-scale = Vector2(0.5, 0.5)
-data = ExtResource("16_r")
+[node name="CandleSnuffer" parent="HiddenObjects" unique_id=2002836096 instance=ExtResource("6")]
+position = Vector2(560, 346)
+data = ExtResource("40")
+texture_scale = Vector2(0.1364, 0.1364)
 
-[node name="RoomForeground" type="Node2D" parent="."]
-script = ExtResource("4_r")
+[node name="RoomForeground" type="Node2D" parent="." unique_id=2037680831]
+visible = false
+script = ExtResource("4")
 layer = 1
 
-[node name="CandleLights" type="Node2D" parent="."]
-script = ExtResource("22_r")
+[node name="CandleLights" type="Node2D" parent="." unique_id=777268733]
+script = ExtResource("41")
+positions = PackedVector2Array(715, 300, 172, 222, 470, 180, 800, 152, 300, 505, 930, 515)
 
-[node name="HintHighlight" type="Node2D" parent="."]
+[node name="HintHighlight" type="Node2D" parent="." unique_id=1831457481]
 unique_name_in_owner = true
 visible = false
-script = ExtResource("23_r")
+script = ExtResource("42")
 
-[node name="HUD" parent="." instance=ExtResource("24_r")]
+[node name="HUD" parent="." unique_id=545541490 instance=ExtResource("43")]
 unique_name_in_owner = true
 
-[node name="Notification" parent="." instance=ExtResource("25_r")]
+[node name="Notification" parent="." unique_id=250198005 instance=ExtResource("44")]
 unique_name_in_owner = true
 
-[node name="VictoryScreen" parent="." instance=ExtResource("26_r")]
+[node name="VictoryScreen" parent="." unique_id=868259958 instance=ExtResource("45")]
 unique_name_in_owner = true
 
-[node name="PauseMenu" parent="." instance=ExtResource("27_r")]
+[node name="PauseMenu" parent="." unique_id=795200609 instance=ExtResource("46")]
 unique_name_in_owner = true
 
-[node name="LetterPopup" parent="." instance=ExtResource("28_r")]
+[node name="LetterPopup" parent="." unique_id=517634666 instance=ExtResource("47")]
 unique_name_in_owner = true
 
-[node name="KeypadLock" parent="." instance=ExtResource("29_r")]
+[node name="KeypadLock" parent="." unique_id=514036658 instance=ExtResource("48")]

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://36rl0bcgpyni" path="res://assets/objects/oil_rag_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"oil_rag"
+display_name = "Oily Rag"
+description = "A rag stiff with oil and soot."
+collection_message = "You found the oily rag!"
+clue_text = "Wrapped inside it: the brass corner of a ledger, snapped off before the rest was burnt."
+hint_text = "It lies on the floor, below the pipes."
+placeholder_style = 250
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

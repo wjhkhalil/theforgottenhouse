@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://btx28j8s1cpps" path="res://assets/objects/bed_frame_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"bed_frame_key"
+display_name = "Spoon Key"
+description = "A key filed out of a spoon handle."
+collection_message = "You found the spoon key!"
+clue_text = "Toby made it in secret over two winters, from a spoon and a wall. It fits the medicine trolley."
+hint_text = "Toby has it. He wants his wooden yo-yo back first."
+placeholder_style = 310
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://buth3qn30s07g" path="res://assets/objects/stokers_cap_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"stokers_cap"
+display_name = "Stoker's Cap"
+description = "A greasy flat cap, black with coal dust."
+collection_message = "You found the stoker's cap!"
+clue_text = "Inked inside: 'J. HOBBS'. He left in a hurry and left the fire door open."
+hint_text = "It hangs on a pipe on the left, inside the first jet of steam. Shut that jet first."
+placeholder_style = 248
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

@@ -1,16 +1,16 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://bak2h8qr72oh6" path="res://assets/objects/paint_tin_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"paint_tin"
 display_name = "Paint Tin"
 description = "A tin of white boat paint with the lid off."
 collection_message = "You found a paint tin!"
 clue_text = "The paint is still wet, and white drips lead across the floor to the lake doors. Somebody painted something in a hurry tonight."
 hint_text = "Under the workbench, on the bottom shelf, in the row of old paint tins."
-riddle_text = ""
 placeholder_style = 97
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

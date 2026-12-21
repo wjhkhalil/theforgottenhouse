@@ -1,16 +1,16 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://c3vk6mauilclb" path="res://assets/objects/binoculars_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"binoculars"
 display_name = "Binoculars"
 description = "A pair of black marine binoculars with brass rims."
 collection_message = "You found the binoculars!"
 clue_text = "Agnes's binoculars, still focused on the island far across the water, where a tiny light burns in the chapel."
-hint_text = "They rest on the wooden window sill to the right, just above the painted ferry board."
-riddle_text = ""
+hint_text = "They rest on the window sill to the right of the great lens, just above the ferry board on the wall."
 placeholder_style = 154
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

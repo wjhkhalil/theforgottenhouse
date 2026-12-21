@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dn2al2jt87jjs" path="res://assets/objects/childs_spectacles_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"childs_spectacles"
+display_name = "Child's Spectacles"
+description = "A pair of small round spectacles, one arm mended with thread."
+collection_message = "You found the child's spectacles!"
+clue_text = "They went through the wash in a pocket. On the case: 'T. Hale'. He has been doing without them."
+hint_text = "They are in the soap crate on the floor."
+placeholder_style = 242
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

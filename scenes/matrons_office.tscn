@@ -1,0 +1,412 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/matrons_office_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://bislclkoe4hfl" path="res://scripts/matrons_office_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://ckt5xmcsu1leb" path="res://assets/backgrounds/matrons_office_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/picture_rail_key.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/caddy_key.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/travelling_cloak.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/ringed_calendar.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/packed_valise.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/muddy_galoshes.tres" id="12"]
+[ext_resource type="Resource" path="res://resources/objects/telephone_receiver.tres" id="13"]
+[ext_resource type="Resource" path="res://resources/objects/silver_inkstand.tres" id="14"]
+[ext_resource type="Resource" path="res://resources/objects/hat_pin.tres" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/brass_desk_bell.tres" id="16"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="17"]
+[ext_resource type="Texture2D" uid="uid://cg1vifnsqwg11" path="res://assets/objects/matrons_office_desk_drawer_left_closed_v2.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://c76a01o6dy5wd" path="res://assets/objects/matrons_office_desk_drawer_left_open_v3.png" id="19"]
+[ext_resource type="Resource" path="res://resources/objects/payment_ledger.tres" id="20"]
+[ext_resource type="Texture2D" uid="uid://4flroj2qsnjw" path="res://assets/objects/matrons_office_desk_drawer_right_closed_v2.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://c0suwon1a38d1" path="res://assets/objects/matrons_office_desk_drawer_right_open_v3.png" id="22"]
+[ext_resource type="Resource" path="res://resources/objects/seven_death_certs.tres" id="23"]
+[ext_resource type="Texture2D" uid="uid://cokdsxqh3vvsy" path="res://assets/objects/matrons_office_filing_cabinet_closed_v2.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://bnx3k04i8yhe7" path="res://assets/objects/matrons_office_filing_cabinet_open_v2.png" id="25"]
+[ext_resource type="Resource" path="res://resources/objects/true_register.tres" id="26"]
+[ext_resource type="Texture2D" uid="uid://de0w3ejy682l4" path="res://assets/objects/matrons_office_waste_basket_closed_v1.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://ds08tkwcftvg6" path="res://assets/objects/matrons_office_waste_basket_open_v1.png" id="28"]
+[ext_resource type="Resource" path="res://resources/objects/eight_tickets.tres" id="29"]
+[ext_resource type="Texture2D" uid="uid://dtwddrxsbkxf4" path="res://assets/objects/matrons_office_carpet_bag_closed_v1.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://hryi6rsha4n3" path="res://assets/objects/matrons_office_carpet_bag_open_v1.png" id="31"]
+[ext_resource type="Resource" path="res://resources/objects/bank_book.tres" id="32"]
+[ext_resource type="Texture2D" uid="uid://ccmhwve5cikw8" path="res://assets/objects/matrons_office_tea_caddy_closed_v1.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://bepy8v1w0odhm" path="res://assets/objects/matrons_office_tea_caddy_open_v1.png" id="34"]
+[ext_resource type="Resource" path="res://resources/objects/sleeping_draught.tres" id="35"]
+[ext_resource type="Texture2D" uid="uid://dv13yimdeubnw" path="res://assets/objects/matrons_office_wall_safe_closed_v1.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://cjkxvhfmjkdfs" path="res://assets/objects/matrons_office_wall_safe_open_v1.png" id="37"]
+[ext_resource type="Resource" path="res://resources/objects/master_key.tres" id="38"]
+[ext_resource type="Texture2D" uid="uid://dfd5baudrpjb4" path="res://assets/objects/matrons_office_bible_box_closed_v1.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://dwvc557n3tp7x" path="res://assets/objects/matrons_office_bible_box_open_v1.png" id="40"]
+[ext_resource type="Resource" path="res://resources/objects/crane_photograph.tres" id="41"]
+[ext_resource type="Texture2D" uid="uid://dtbfk6pq0b70l" path="res://assets/objects/matrons_office_sewing_drawer_closed_v2.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://75bh8gupjk66" path="res://assets/objects/matrons_office_sewing_drawer_open_v3.png" id="43"]
+[ext_resource type="Resource" path="res://resources/objects/name_tape_reel.tres" id="44"]
+[ext_resource type="Texture2D" uid="uid://dga3h4h2rx6vc" path="res://assets/objects/matrons_office_fire_grate_closed_v1.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://k7figumkjrv5" path="res://assets/objects/matrons_office_fire_grate_open_v1.png" id="46"]
+[ext_resource type="Resource" path="res://resources/objects/charred_photographs.tres" id="47"]
+[ext_resource type="Texture2D" uid="uid://btisebxek67vh" path="res://assets/objects/matrons_office_jewel_case_closed_v1.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://ce2hr7oqy7ly1" path="res://assets/objects/matrons_office_jewel_case_open_v1.png" id="49"]
+[ext_resource type="Resource" path="res://resources/objects/vane_family_ring.tres" id="50"]
+[ext_resource type="Texture2D" uid="uid://jxl8xbcw0d06" path="res://assets/objects/matrons_office_ward_stair_door_closed_v1.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://bih2jhael4ela" path="res://assets/objects/matrons_office_ward_stair_door_open_v1.png" id="52"]
+[ext_resource type="Resource" path="res://resources/objects/night_count_slate.tres" id="53"]
+[ext_resource type="Script" uid="uid://8vrstesg0ojl" path="res://scripts/wall_mirror.gd" id="54"]
+[ext_resource type="Texture2D" uid="uid://cyu3eebrud45c" path="res://assets/backgrounds/matrons_office_mirror_reflection_v1.png" id="55"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="56"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="57"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="58"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="59"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="60"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="61"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="62"]
+
+[node name="MatronsOffice" type="Node2D" unique_id=1664961816 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="." unique_id=823131122]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=845666490]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=1935586071]
+unique_name_in_owner = true
+
+[node name="PictureRailKey" parent="HiddenObjects" unique_id=2106390305 instance=ExtResource("6")]
+position = Vector2(120, 181)
+rotation = -0.5
+data = ExtResource("7")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="CaddyKey" parent="HiddenObjects" unique_id=954069210 instance=ExtResource("6")]
+position = Vector2(68, 172)
+rotation = 1.3
+data = ExtResource("8")
+texture_scale = Vector2(0.0833, 0.0833)
+
+[node name="TravellingCloak" parent="HiddenObjects" unique_id=949320338 instance=ExtResource("6")]
+position = Vector2(121, 307)
+data = ExtResource("9")
+texture_scale = Vector2(0.2197, 0.2197)
+
+[node name="RingedCalendar" parent="HiddenObjects" unique_id=1329452371 instance=ExtResource("6")]
+position = Vector2(100, 227)
+data = ExtResource("10")
+texture_scale = Vector2(0.1364, 0.1364)
+
+[node name="PackedValise" parent="HiddenObjects" unique_id=1921758372 instance=ExtResource("6")]
+position = Vector2(74, 278)
+data = ExtResource("11")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="MuddyGaloshes" parent="HiddenObjects" unique_id=1728664229 instance=ExtResource("6")]
+position = Vector2(111, 390)
+data = ExtResource("12")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="TelephoneReceiver" parent="HiddenObjects" unique_id=321405408 instance=ExtResource("6")]
+position = Vector2(928, 424)
+data = ExtResource("13")
+texture_scale = Vector2(0.1894, 0.1894)
+
+[node name="SilverInkstand" parent="HiddenObjects" unique_id=631355224 instance=ExtResource("6")]
+position = Vector2(792, 421)
+data = ExtResource("14")
+texture_scale = Vector2(0.2197, 0.2197)
+
+[node name="HatPin" parent="HiddenObjects" unique_id=82004450 instance=ExtResource("6")]
+position = Vector2(398, 410)
+data = ExtResource("15")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="BrassDeskBell" parent="HiddenObjects" unique_id=523162773 instance=ExtResource("6")]
+position = Vector2(641, 425)
+data = ExtResource("16")
+texture_scale = Vector2(0.1212, 0.1212)
+
+[node name="DeskDrawerLeft" parent="HiddenObjects" unique_id=520240015 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+self_modulate = Color(0.951, 1, 1, 1)
+position = Vector2(712.25, 479)
+scale = Vector2(0.25, 0.25)
+container_id = &"desk_drawer_left"
+contents = NodePath("../PaymentLedger")
+open_title = "You pull open the left-hand drawer..."
+open_message = "Writing paper, sealing wax, and a slim green ledger."
+style = 4
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(422, 112)
+closed_texture = ExtResource("18")
+open_texture = ExtResource("19")
+
+[node name="PaymentLedger" parent="HiddenObjects" unique_id=1130248232 instance=ExtResource("6")]
+position = Vector2(712.25, 470.5)
+data = ExtResource("20")
+texture_scale = Vector2(0.0697, 0.0697)
+
+[node name="DeskDrawerRight" parent="HiddenObjects" unique_id=1747626413 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+self_modulate = Color(1.056, 1.133, 1.222, 1)
+position = Vector2(892.25, 470.5)
+scale = Vector2(0.25, 0.25)
+container_id = &"desk_drawer_right"
+contents = NodePath("../SevenDeathCerts")
+open_title = "The little key from the picture rail turns..."
+open_message = "A single bundle of printed forms, held with a pin."
+required_object = NodePath("../PictureRailKey")
+locked_title = "The drawer is locked."
+locked_message = "The right-hand drawer of the desk is locked. There is no key anywhere in front of you. Try the mirror."
+style = 4
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(422, 84)
+closed_texture = ExtResource("21")
+open_texture = ExtResource("22")
+
+[node name="SevenDeathCerts" parent="HiddenObjects" unique_id=1615194315 instance=ExtResource("6")]
+position = Vector2(892.25, 464)
+data = ExtResource("23")
+texture_scale = Vector2(0.0682, 0.0682)
+
+[node name="FilingCabinet" parent="HiddenObjects" unique_id=786180388 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(341.09, 388.66)
+scale = Vector2(0.25, 0.25)
+container_id = &"filing_cabinet"
+contents = NodePath("../TrueRegister")
+open_title = "The lock clicks round to 1979..."
+open_message = "Rows of files under false numbers, and behind them a black register."
+required_code = "1979"
+code_title = "The Filing Cabinet"
+code_prompt = "The filing cabinet has a four-number lock. The matron chose a year she is proud of."
+code_hint_first = "Wrong. Which year? Something silver on her desk was given to her to mark it."
+code_hint_second = "The silver inkstand is engraved 'To our Matron, 1979'. The code is 1979."
+code_hint_first_after = 12
+code_hint_second_after = 15
+style = 3
+tint = Color(0.25, 0.3, 0.28, 1)
+size = Vector2(274, 412)
+closed_texture = ExtResource("24")
+open_texture = ExtResource("25")
+
+[node name="TrueRegister" parent="HiddenObjects" unique_id=2118825242 instance=ExtResource("6")]
+position = Vector2(340.87, 345.96)
+data = ExtResource("26")
+texture_scale = Vector2(0.1002, 0.1002)
+
+[node name="WasteBasket" parent="HiddenObjects" unique_id=653526635 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(580.1, 587.3)
+scale = Vector2(0.1773, 0.1773)
+container_id = &"waste_basket"
+contents = NodePath("../EightTickets")
+open_title = "You turn out the waste basket..."
+open_message = "Envelopes, pencil shavings, and a handful of torn card."
+style = 6
+tint = Color(0.55, 0.5, 0.4, 1)
+size = Vector2(332.789, 360.992)
+closed_texture = ExtResource("27")
+open_texture = ExtResource("28")
+
+[node name="EightTickets" parent="HiddenObjects" unique_id=77179856 instance=ExtResource("6")]
+position = Vector2(560, 612)
+data = ExtResource("29")
+texture_scale = Vector2(0.1288, 0.1288)
+
+[node name="CarpetBag" parent="HiddenObjects" unique_id=644911040 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(258.1, 482.3)
+scale = Vector2(0.2126, 0.2126)
+container_id = &"carpet_bag"
+contents = NodePath("../BankBook")
+open_title = "You unclasp the carpet bag..."
+open_message = "Clean linen, a sponge bag, and a cloth-covered bank book."
+style = 7
+tint = Color(0.4, 0.16, 0.18, 1)
+size = Vector2(362.154, 277.495)
+closed_texture = ExtResource("30")
+open_texture = ExtResource("31")
+
+[node name="BankBook" parent="HiddenObjects" unique_id=1266515883 instance=ExtResource("6")]
+position = Vector2(258, 470)
+data = ExtResource("32")
+texture_scale = Vector2(0.1364, 0.1364)
+
+[node name="TeaCaddy" parent="HiddenObjects" unique_id=1279017068 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(163.3, 486.2)
+scale = Vector2(0.1386, 0.1386)
+container_id = &"tea_caddy"
+contents = NodePath("../SleepingDraught")
+open_title = "The tiny silver key turns..."
+open_message = "No tea. A corked bottle, wrapped in a napkin."
+required_object = NodePath("../CaddyKey")
+locked_title = "The tea caddy is locked."
+locked_message = "A walnut tea caddy with a silver lock. Why lock up tea? The key is nowhere in front of you. Try the mirror."
+style = 7
+tint = Color(0.3, 0.2, 0.1, 1)
+size = Vector2(360.877, 223.744)
+closed_texture = ExtResource("33")
+open_texture = ExtResource("34")
+
+[node name="SleepingDraught" parent="HiddenObjects" unique_id=159367765 instance=ExtResource("6")]
+position = Vector2(163, 468)
+data = ExtResource("35")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="WallSafe" parent="HiddenObjects" unique_id=32615566 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(777.5, 195.9)
+scale = Vector2(0.1905, 0.1905)
+container_id = &"wall_safe"
+contents = NodePath("../MasterKey")
+open_title = "The dial clicks round to 0125..."
+open_message = "The safe is nearly empty: she has cleared it. One heavy key is left on the shelf."
+required_code = "0125"
+code_title = "The Matron's Wall Safe"
+code_prompt = "A wall safe with a four-number dial. She has set it to the hour she means to be gone."
+code_hint_first = "Wrong. What hour? A train time is ringed on the calendar behind you. Look in the mirror."
+code_hint_second = "The calendar in the mirror is ringed '01.25'. The code is 0125."
+code_hint_first_after = 12
+code_hint_second_after = 15
+style = 5
+tint = Color(0.2, 0.22, 0.26, 1)
+size = Vector2(346.45, 356.948)
+closed_texture = ExtResource("36")
+open_texture = ExtResource("37")
+
+[node name="MasterKey" parent="HiddenObjects" unique_id=666555240 instance=ExtResource("6")]
+position = Vector2(770, 200)
+data = ExtResource("38")
+texture_scale = Vector2(0.1288, 0.1288)
+
+[node name="BibleBox" parent="HiddenObjects" unique_id=971403995 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(714.1, 251.8)
+scale = Vector2(0.1472, 0.1472)
+container_id = &"bible_box"
+contents = NodePath("../CranePhotograph")
+open_title = "You lift the lid of the bible box..."
+open_message = "A family bible, and tucked into it an old studio photograph."
+style = 7
+tint = Color(0.22, 0.14, 0.08, 1)
+size = Vector2(360.063, 230.984)
+closed_texture = ExtResource("39")
+open_texture = ExtResource("40")
+
+[node name="CranePhotograph" parent="HiddenObjects" unique_id=927714578 instance=ExtResource("6")]
+position = Vector2(714, 240)
+data = ExtResource("41")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="SewingDrawer" parent="HiddenObjects" unique_id=2050318593 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+self_modulate = Color(1.125, 1.118, 1.125, 1)
+position = Vector2(408, 469)
+scale = Vector2(0.25, 0.25)
+container_id = &"sewing_drawer"
+contents = NodePath("../NameTapeReel")
+open_title = "You open the drawer of the sewing table..."
+open_message = "Needles, darning wool, and a reel of woven tape."
+style = 4
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(248, 76)
+closed_texture = ExtResource("42")
+open_texture = ExtResource("43")
+
+[node name="NameTapeReel" parent="HiddenObjects" unique_id=1509001085 instance=ExtResource("6")]
+position = Vector2(408, 463.5)
+data = ExtResource("44")
+texture_scale = Vector2(0.059, 0.059)
+
+[node name="FireGrate" parent="HiddenObjects" unique_id=390656419 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(531.9, 430.9)
+scale = Vector2(0.2519, 0.2519)
+container_id = &"fire_grate"
+contents = NodePath("../CharredPhotographs")
+open_title = "You rake through the grate..."
+open_message = "Warm ash and curled black paper. A few small squares have not burnt through."
+style = 6
+tint = Color(0.2, 0.2, 0.22, 1)
+size = Vector2(365.269, 242.189)
+closed_texture = ExtResource("45")
+open_texture = ExtResource("46")
+
+[node name="CharredPhotographs" parent="HiddenObjects" unique_id=1195421746 instance=ExtResource("6")]
+position = Vector2(532, 425)
+data = ExtResource("47")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="JewelCase" parent="HiddenObjects" unique_id=905441494 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(512.1, 245)
+scale = Vector2(0.1278, 0.1278)
+container_id = &"jewel_case"
+contents = NodePath("../VaneFamilyRing")
+open_title = "The catch gives under the hat pin..."
+open_message = "A jet brooch, a watch chain, and at the bottom a gold ring."
+required_object = NodePath("../HatPin")
+locked_title = "The jewel case will not open."
+locked_message = "A small case with a catch too fine for a finger. You need something long and thin."
+style = 1
+tint = Color(0.3, 0.16, 0.16, 1)
+size = Vector2(359.927, 203.437)
+closed_texture = ExtResource("48")
+open_texture = ExtResource("49")
+
+[node name="VaneFamilyRing" parent="HiddenObjects" unique_id=1713212769 instance=ExtResource("6")]
+position = Vector2(512, 240)
+data = ExtResource("50")
+texture_scale = Vector2(0.0758, 0.0758)
+
+[node name="WardStairDoor" parent="HiddenObjects" unique_id=1066716046 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(996.4, 262.9)
+scale = Vector2(0.7571, 0.7571)
+container_id = &"ward_stair_door"
+contents = NodePath("../NightCountSlate")
+open_title = "The master key turns..."
+open_message = "The door opens on a bare stair going up. A slate hangs inside it, and from above come voices, low and frightened."
+required_object = NodePath("../MasterKey")
+locked_title = "The door to the ward stair is locked."
+locked_message = "A grey door marked 'WARD 7 - MATRON ONLY'. Feet are moving overhead. You need the master key."
+style = 3
+tint = Color(0.3, 0.33, 0.36, 1)
+size = Vector2(196.792, 363.207)
+closed_texture = ExtResource("51")
+open_texture = ExtResource("52")
+
+[node name="NightCountSlate" parent="HiddenObjects" unique_id=1109522004 instance=ExtResource("6")]
+position = Vector2(958, 270)
+data = ExtResource("53")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=533654988]
+visible = false
+script = ExtResource("4")
+layer = 1
+
+[node name="WallMirror" type="Node2D" parent="." unique_id=699792915]
+script = ExtResource("54")
+reflection_texture = ExtResource("55")
+glass_rect = Rect2(48, 112, 104, 333)
+arch_height = 26.0
+mirror_objects = [NodePath("../HiddenObjects/PictureRailKey"), NodePath("../HiddenObjects/CaddyKey"), NodePath("../HiddenObjects/TravellingCloak"), NodePath("../HiddenObjects/RingedCalendar"), NodePath("../HiddenObjects/PackedValise"), NodePath("../HiddenObjects/MuddyGaloshes")]
+object_views = PackedInt32Array(0, 0, 1, 1, 2, 2)
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=2098937512]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("56")
+
+[node name="HUD" parent="." unique_id=1205458142 instance=ExtResource("57")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=22735903 instance=ExtResource("58")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=1371655275 instance=ExtResource("59")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=1974131998 instance=ExtResource("60")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=623366241 instance=ExtResource("61")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." unique_id=17444412 instance=ExtResource("62")]

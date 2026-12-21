@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://4h3i3jj2uokh" path="res://assets/objects/laundry_scissors_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"laundry_scissors"
+display_name = "Laundry Scissors"
+description = "Long, black-handled scissors on a loop of tape."
+collection_message = "You found the laundry scissors!"
+clue_text = "Sharp enough to cut the linen tape on the press."
+hint_text = "They lie on the floor beside the mangle."
+placeholder_style = 236
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

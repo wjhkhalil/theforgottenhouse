@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"study"
 room_name = "The Study"
 intro_message = "Greaves's study, lit by a single desk lamp. Somewhere in here are the real will and the boathouse key. Find the 9 hidden objects - and open his safe."

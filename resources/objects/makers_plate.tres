@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://duyfefhsvag4y" path="res://assets/objects/makers_plate_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"makers_plate"
+display_name = "Maker's Plate"
+description = "A brass plate riveted to the boiler."
+collection_message = "You found the maker's plate!"
+clue_text = "'Boiler No. 1911'. Hobbs has polished those four numbers bright with his thumb."
+hint_text = "It is riveted to the boiler, inside the middle jet of steam."
+placeholder_style = 255
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

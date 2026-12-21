@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"boat_shed"
 room_name = "The Boat Shed"
 intro_message = "Inside the boathouse, the lake surges in through the broken boat doors, floods the slip and drains away again. Some things lie at the bottom of the slip: you can only reach them when the water is low. Find the 11 hidden objects."

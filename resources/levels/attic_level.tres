@@ -1,12 +1,12 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"attic"
 room_name = "The Attic"
-intro_message = "You slipped out through the coal chute while the footsteps searched the basement. Your lantern is almost out of oil and its flame flickers. Find the 7 hidden objects. Some things here are locked away."
+intro_message = "You slipped out through the coal chute while the footsteps searched the basement. Grey light falls through the round window. Find the 7 hidden objects. Some things here are locked away."
 hint_cooldown_seconds = 20.0
 hint_area_radius = 150.0
 hint_area_offset = 65.0

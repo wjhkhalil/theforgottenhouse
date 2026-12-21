@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bj7pq83yqdc5e" path="res://assets/objects/duty_roster_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"duty_roster"
+display_name = "Duty Roster"
+description = "The lodge roster, a grid of names and nights."
+collection_message = "You found the duty roster!"
+clue_text = "A. Pike has worked every night for six years with no relief. Whoever pays him wants no second pair of eyes at this gate."
+hint_text = "It is in the drawer of the porter's desk. Click the drawer to open it."
+placeholder_style = 201
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

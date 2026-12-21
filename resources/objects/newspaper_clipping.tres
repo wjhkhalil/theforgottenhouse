@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://yu6euwpqwkla" path="res://assets/objects/newspaper_clipping_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"newspaper_clipping"
 display_name = "Newspaper Clipping"
 description = "An old newspaper clipping."
@@ -11,5 +12,6 @@ collection_message = "You found a newspaper clipping."
 clue_text = "'TWIN GIRL LOST AT BLACKWATER LAKE - search called off.' It is dated 18 April 1987."
 hint_text = "Some secrets are locked away. The old trunk on the floor has not been opened in years."
 placeholder_style = 11
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

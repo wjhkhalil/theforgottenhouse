@@ -1,0 +1,163 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/winter_kitchen_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/winter_kitchen_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Script" path="res://scripts/steam_fog.gd" id="steam"]
+[ext_resource type="Resource" path="res://resources/objects/star_cutter.tres" id="star_cutter"]
+[ext_resource type="Resource" path="res://resources/objects/christmas_pudding.tres" id="christmas_pudding"]
+[ext_resource type="Resource" path="res://resources/objects/dinner_menu.tres" id="dinner_menu"]
+[ext_resource type="Resource" path="res://resources/objects/broken_plate.tres" id="broken_plate"]
+[ext_resource type="Resource" path="res://resources/objects/oven_glove.tres" id="oven_glove"]
+[ext_resource type="Resource" path="res://resources/objects/wishbone.tres" id="wishbone"]
+[ext_resource type="Resource" path="res://resources/objects/pantry_key.tres" id="pantry_key"]
+[ext_resource type="Resource" path="res://resources/objects/back_stairs_key.tres" id="back_stairs_key"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/winter_kitchen_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/winter_kitchen_biscuit_jar_closed_v1.png" id="BiscuitJar_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/winter_kitchen_biscuit_jar_open_v1.png" id="BiscuitJar_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/winter_kitchen_pantry_closed_v1.png" id="Pantry_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/winter_kitchen_pantry_open_v1.png" id="Pantry_o"]
+
+[node name="WinterKitchen" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="StarCutter" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("star_cutter")
+position = Vector2(505, 118)
+rotation = 0.1
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.62, 0.5, 0.42, 1)
+
+[node name="ChristmasPudding" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("christmas_pudding")
+position = Vector2(511, 293)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.5, 0.42, 0.38, 1)
+
+[node name="DinnerMenu" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("dinner_menu")
+position = Vector2(346, 310)
+rotation = 0.04
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.5, 0.41, 0.37, 1)
+
+[node name="BrokenPlate" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("broken_plate")
+position = Vector2(1152, 642)
+rotation = 0.25
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.26)
+modulate = Color(0.55, 0.53, 0.56, 1)
+
+[node name="OvenGlove" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("oven_glove")
+position = Vector2(607, 348)
+rotation = 0.05
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.6, 0.42, 0.42, 1)
+
+[node name="Wishbone" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("wishbone")
+position = Vector2(792, 533)
+rotation = 1.3
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.32)
+modulate = Color(0.6, 0.47, 0.37, 1)
+
+[node name="BiscuitJar" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"biscuit_jar"
+contents = NodePath("../PantryKey")
+open_title = "You lift the lid of the biscuit jar..."
+open_message = "No biscuits. Only crumbs, and an iron key."
+style = 7
+tint = Color(0.5, 0.42, 0.34, 1)
+position = Vector2(152, 352.2)
+scale = Vector2(0.4, 0.4)
+size = Vector2(110, 129)
+closed_texture = ExtResource("BiscuitJar_c")
+open_texture = ExtResource("BiscuitJar_o")
+floor_shadow = 0.5
+
+[node name="PantryKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pantry_key")
+position = Vector2(152, 352)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.85, 0.82, 0.82, 1)
+
+[node name="Pantry" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("container")]
+container_id = &"pantry"
+contents = NodePath("../BackStairsKey")
+open_title = "The pantry door swings open..."
+open_message = "The shelves are full of the same Christmas dinner, a hundred times over. A key hangs at the back."
+required_object = NodePath("../PantryKey")
+locked_title = "The pantry is locked."
+locked_message = "Crumbs lead from the keyhole to the counter. Somebody likes biscuits."
+style = 3
+tint = Color(0.34, 0.25, 0.18, 1)
+position = Vector2(938, 305.6)
+scale = Vector2(0.4, 0.4)
+size = Vector2(355, 857)
+closed_texture = ExtResource("Pantry_c")
+open_texture = ExtResource("Pantry_o")
+floor_shadow = 0.6
+
+[node name="BackStairsKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("back_stairs_key")
+position = Vector2(942, 330)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.85, 0.8, 0.75, 1)
+
+[node name="SteamFog" type="Node2D" parent="."]
+script = ExtResource("steam")
+thickness = 0.7
+return_seconds = 14.0
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

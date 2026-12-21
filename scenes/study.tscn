@@ -1,94 +1,109 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/room_level.gd" id="1_room"]
-[ext_resource type="Resource" path="res://resources/levels/study_level.tres" id="2_level"]
-[ext_resource type="Script" path="res://scripts/game_manager.gd" id="3_manager"]
-[ext_resource type="Script" path="res://scripts/study_art.gd" id="4_art"]
-[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="5_object"]
-[ext_resource type="Resource" path="res://resources/objects/forged_signatures.tres" id="6_forged"]
-[ext_resource type="Resource" path="res://resources/objects/fountain_pen.tres" id="7_pen"]
-[ext_resource type="Resource" path="res://resources/objects/magnifying_glass.tres" id="8_magnifier"]
-[ext_resource type="Resource" path="res://resources/objects/signet_ring.tres" id="9_ring"]
-[ext_resource type="Resource" path="res://resources/objects/calendar_page.tres" id="10_calendar"]
-[ext_resource type="Resource" path="res://resources/objects/letter_opener.tres" id="11_opener"]
-[ext_resource type="Resource" path="res://resources/objects/boathouse_key.tres" id="12_key"]
-[ext_resource type="Resource" path="res://resources/objects/real_will.tres" id="13_will"]
-[ext_resource type="Resource" path="res://resources/objects/mara_portrait.tres" id="14_portrait"]
-[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="15_container"]
-[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="16_hint"]
-[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="17_hud"]
-[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="18_note"]
-[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="19_victory"]
-[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="20_pause"]
-[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="21_letter"]
-[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="22_keypad"]
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/study_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://dlmwsxucu8lub" path="res://scripts/study_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://cslkiqaslrse6" path="res://assets/backgrounds/study_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/forged_signatures.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/fountain_pen.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/magnifying_glass.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/signet_ring.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/calendar_page.tres" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="12"]
+[ext_resource type="Texture2D" uid="uid://dtdt3oltn7dt8" path="res://assets/objects/study_humidor_closed_v1.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://bmvfltfte2n51" path="res://assets/objects/study_humidor_open_v1.png" id="14"]
+[ext_resource type="Resource" path="res://resources/objects/letter_opener.tres" id="15"]
+[ext_resource type="Texture2D" uid="uid://bo5ybitoghitp" path="res://assets/objects/study_desk_drawer_closed_v1.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://cbn1m2ov7kmxn" path="res://assets/objects/study_desk_drawer_open_v2_fit.png" id="17"]
+[ext_resource type="Resource" path="res://resources/objects/boathouse_key.tres" id="18"]
+[ext_resource type="Texture2D" uid="uid://c4h04l7awkccu" path="res://assets/objects/study_wall_safe_closed_v1.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://ct3tfendg6xg7" path="res://assets/objects/study_wall_safe_open_v1.png" id="20"]
+[ext_resource type="Resource" path="res://resources/objects/real_will.tres" id="21"]
+[ext_resource type="Texture2D" uid="uid://bssrdkrm4wgmr" path="res://assets/objects/study_bookcase_compartment_closed_v1.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://bu5wn70c21te4" path="res://assets/objects/study_bookcase_compartment_open_v1.png" id="23"]
+[ext_resource type="Resource" path="res://resources/objects/mara_portrait.tres" id="24"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="25"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="26"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="27"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="28"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="29"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="30"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="31"]
 
 [sub_resource type="Gradient" id="Gradient_dust"]
 offsets = PackedFloat32Array(0, 0.2, 0.8, 1)
 colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
 
-[node name="Study" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
-script = ExtResource("1_room")
-level_data = ExtResource("2_level")
+[node name="Study" type="Node2D" unique_id=793596187 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
 keypad_lock = NodePath("KeypadLock")
 
-[node name="GameManager" type="Node" parent="."]
+[node name="GameManager" type="Node" parent="." unique_id=1177925720]
 unique_name_in_owner = true
-script = ExtResource("3_manager")
+script = ExtResource("3")
 
-[node name="RoomBackground" type="Node2D" parent="."]
-script = ExtResource("4_art")
+[node name="RoomBackground" type="Node2D" parent="." unique_id=480541831]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
 
-[node name="HiddenObjects" type="Node2D" parent="."]
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=1167084365]
 unique_name_in_owner = true
 
-[node name="ForgedSignatures" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(640, 444)
-rotation = -0.12
-scale = Vector2(0.6, 0.6)
-data = ExtResource("6_forged")
+[node name="ForgedSignatures" parent="HiddenObjects" unique_id=2071482716 instance=ExtResource("6")]
+modulate = Color(0.9, 0.84, 0.74, 1)
+position = Vector2(662, 413)
+data = ExtResource("7")
+texture_scale = Vector2(0.2638, 0.2638)
 
-[node name="FountainPen" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(892, 638)
-rotation = 0.35
-scale = Vector2(0.65, 0.65)
-data = ExtResource("7_pen")
+[node name="FountainPen" parent="HiddenObjects" unique_id=30677427 instance=ExtResource("6")]
+position = Vector2(585, 662)
+rotation = 0.2
+data = ExtResource("8")
+texture_scale = Vector2(0.1742, 0.1742)
 
-[node name="MagnifyingGlass" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(112, 399)
-rotation = -0.1
-scale = Vector2(0.62, 0.62)
-data = ExtResource("8_magnifier")
+[node name="MagnifyingGlass" parent="HiddenObjects" unique_id=1437880897 instance=ExtResource("6")]
+position = Vector2(98, 309)
+rotation = 0.75
+data = ExtResource("9")
+texture_scale = Vector2(0.1818, 0.1818)
 
-[node name="SignetRing" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(876, 446)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("9_ring")
+[node name="SignetRing" parent="HiddenObjects" unique_id=42458081 instance=ExtResource("6")]
+position = Vector2(809, 429)
+data = ExtResource("10")
+texture_scale = Vector2(0.0644, 0.0644)
 
-[node name="CalendarPage" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(204, 588)
-rotation = 0.25
-scale = Vector2(0.65, 0.65)
-data = ExtResource("10_calendar")
+[node name="CalendarPage" parent="HiddenObjects" unique_id=1418562172 instance=ExtResource("6")]
+modulate = Color(0.82, 0.74, 0.64, 1)
+position = Vector2(150, 548)
+data = ExtResource("11")
+texture_scale = Vector2(0.209, 0.209)
 
-[node name="Humidor" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("15_container")]
-position = Vector2(1160, 538)
+[node name="Humidor" parent="HiddenObjects" unique_id=2146633358 node_paths=PackedStringArray("contents") instance=ExtResource("12")]
+position = Vector2(945, 403)
+scale = Vector2(0.1893, 0.1893)
 container_id = &"humidor"
 contents = NodePath("../LetterOpener")
 open_title = "You open the cigar humidor..."
 open_message = "A silver letter opener lies on top of the cigars."
 style = 7
 tint = Color(0.5, 0.3, 0.17, 1)
-size = Vector2(60, 36)
+size = Vector2(348.741, 295.901)
+closed_texture = ExtResource("13")
+open_texture = ExtResource("14")
 
-[node name="LetterOpener" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(1160, 532)
+[node name="LetterOpener" parent="HiddenObjects" unique_id=1719871733 instance=ExtResource("6")]
+position = Vector2(945, 417)
 rotation = -0.08
-scale = Vector2(0.62, 0.62)
-data = ExtResource("11_opener")
+data = ExtResource("15")
+texture_scale = Vector2(0.1894, 0.1894)
 
-[node name="DeskDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("15_container")]
-position = Vector2(670, 494)
+[node name="DeskDrawer" parent="HiddenObjects" unique_id=1726764169 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("12")]
+self_modulate = Color(0.628, 0.75, 0.75, 1)
+position = Vector2(450, 492)
+scale = Vector2(0.3388, 0.3388)
 container_id = &"desk_drawer"
 contents = NodePath("../BoathouseKey")
 open_title = "The letter opener forces the drawer..."
@@ -98,15 +113,19 @@ locked_title = "The desk drawer is jammed."
 locked_message = "It is stuck fast. You need something thin and strong to force it."
 style = 4
 tint = Color(0.32, 0.15, 0.1, 1)
-size = Vector2(90, 30)
+size = Vector2(383.724, 188.91)
+closed_texture = ExtResource("16")
+open_texture = ExtResource("17")
 
-[node name="BoathouseKey" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(670, 488)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("12_key")
+[node name="BoathouseKey" parent="HiddenObjects" unique_id=2066324273 instance=ExtResource("6")]
+position = Vector2(450, 467.8)
+data = ExtResource("18")
+texture_scale = Vector2(0.1288, 0.1288)
 
-[node name="WallSafe" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("15_container")]
-position = Vector2(765, 180)
+[node name="WallSafe" parent="HiddenObjects" unique_id=1929961597 node_paths=PackedStringArray("contents") instance=ExtResource("12")]
+self_modulate = Color(0.88, 0.84, 0.8, 1)
+position = Vector2(833, 196)
+scale = Vector2(0.1981, 0.1981)
 container_id = &"wall_safe"
 contents = NodePath("../RealWill")
 open_title = "The safe door swings open..."
@@ -118,34 +137,41 @@ code_hint_first = "Wrong. Mara was lost at the lake on a spring night in 1987. W
 code_hint_second = "The 17th of April. Day first, then month: 1704."
 style = 5
 tint = Color(0.24, 0.29, 0.27, 1)
-size = Vector2(90, 90)
+size = Vector2(393.786, 373.592)
+closed_texture = ExtResource("19")
+open_texture = ExtResource("20")
 
-[node name="RealWill" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(765, 174)
+[node name="RealWill" parent="HiddenObjects" unique_id=98914859 instance=ExtResource("6")]
+position = Vector2(839, 214)
 rotation = -0.06
-scale = Vector2(0.65, 0.65)
-data = ExtResource("13_will")
+data = ExtResource("21")
+texture_scale = Vector2(0.1667, 0.1667)
 
-[node name="BookcaseCompartment" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("15_container")]
-position = Vector2(178, 309)
+[node name="BookcaseCompartment" parent="HiddenObjects" unique_id=1829593272 node_paths=PackedStringArray("contents") instance=ExtResource("12")]
+self_modulate = Color(0.74, 0.68, 0.62, 1)
+position = Vector2(167, 236.3)
+scale = Vector2(0.1754, 0.1754)
 container_id = &"bookcase_compartment"
 contents = NodePath("../MaraPortrait")
 open_title = "A row of fake book spines swings open..."
 open_message = "Hidden behind it is a small rolled painting."
 style = 8
 tint = Color(0.36, 0.2, 0.13, 1)
-size = Vector2(80, 60)
+size = Vector2(387.719, 296.491)
+closed_texture = ExtResource("22")
+open_texture = ExtResource("23")
 
-[node name="MaraPortrait" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(178, 304)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("14_portrait")
+[node name="MaraPortrait" parent="HiddenObjects" unique_id=1499301684 instance=ExtResource("6")]
+position = Vector2(180, 237)
+data = ExtResource("24")
+texture_scale = Vector2(0.1402, 0.1402)
 
-[node name="RoomForeground" type="Node2D" parent="."]
-script = ExtResource("4_art")
+[node name="RoomForeground" type="Node2D" parent="." unique_id=1435315744]
+visible = false
+script = ExtResource("4")
 layer = 1
 
-[node name="DustMotes" type="CPUParticles2D" parent="."]
+[node name="DustMotes" type="CPUParticles2D" parent="." unique_id=501411337]
 position = Vector2(500, 420)
 amount = 22
 lifetime = 10.0
@@ -162,24 +188,24 @@ scale_amount_max = 2.5
 color = Color(1, 0.9, 0.7, 0.35)
 color_ramp = SubResource("Gradient_dust")
 
-[node name="HintHighlight" type="Node2D" parent="."]
+[node name="HintHighlight" type="Node2D" parent="." unique_id=1956191033]
 unique_name_in_owner = true
 visible = false
-script = ExtResource("16_hint")
+script = ExtResource("25")
 
-[node name="HUD" parent="." instance=ExtResource("17_hud")]
+[node name="HUD" parent="." unique_id=1269723585 instance=ExtResource("26")]
 unique_name_in_owner = true
 
-[node name="Notification" parent="." instance=ExtResource("18_note")]
+[node name="Notification" parent="." unique_id=1430643433 instance=ExtResource("27")]
 unique_name_in_owner = true
 
-[node name="VictoryScreen" parent="." instance=ExtResource("19_victory")]
+[node name="VictoryScreen" parent="." unique_id=1449417064 instance=ExtResource("28")]
 unique_name_in_owner = true
 
-[node name="PauseMenu" parent="." instance=ExtResource("20_pause")]
+[node name="PauseMenu" parent="." unique_id=2028891031 instance=ExtResource("29")]
 unique_name_in_owner = true
 
-[node name="LetterPopup" parent="." instance=ExtResource("21_letter")]
+[node name="LetterPopup" parent="." unique_id=2107111155 instance=ExtResource("30")]
 unique_name_in_owner = true
 
-[node name="KeypadLock" parent="." instance=ExtResource("22_keypad")]
+[node name="KeypadLock" parent="." unique_id=48754886 instance=ExtResource("31")]

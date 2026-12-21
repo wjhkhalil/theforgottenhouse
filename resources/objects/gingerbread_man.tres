@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/gingerbread_man_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"gingerbread_man"
+display_name = "Gingerbread Man"
+description = "A cracked gingerbread man."
+collection_message = "You found a gingerbread man!"
+clue_text = "He was baked in 1958. He still smells fresh."
+hint_text = "Something sweet was left beside the lamp on the little table."
+placeholder_style = 322
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

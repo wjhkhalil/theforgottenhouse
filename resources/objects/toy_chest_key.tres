@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/toy_chest_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"toy_chest_key"
+display_name = "Toy Chest Key"
+description = "A tiny brass key on a green ribbon."
+collection_message = "You found the toy chest key!"
+clue_text = "The gift tag says: 'From Elsie, to whoever comes next.'"
+hint_text = "Open the green present under the Christmas tree."
+placeholder_style = 324
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

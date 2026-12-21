@@ -111,7 +111,7 @@ Lighting and effects are nodes in each room scene (`LanternDarkness`, `SteamFog`
 
 ## Playing on an Android phone
 
-A ready-to-install file is at `build/TheForgottenHouse.apk` (a debug build that works on 64-bit and older 32-bit phones).
+A ready-to-install file is at `build/TheForgottenHouse.apk` (a debug build for 64-bit Android phones). It is a slim Cloudflare build: chapter scenes and artwork download from the R2 `levels/` packs when first opened, then stay cached on the device. The game checks the asset server whenever you open a chapter, so an internet connection is required each time you play a chapter, even if its files are cached.
 
 * **Install it:** copy the APK to the phone, open it and allow "Install unknown apps" when the phone asks.
   With a USB cable and USB debugging on, you can instead run `~/Android/Sdk/platform-tools/adb install -r build/TheForgottenHouse.apk`.
@@ -121,12 +121,12 @@ A ready-to-install file is at `build/TheForgottenHouse.apk` (a debug build that 
 * **Controls on a phone:** tap to pick up objects and press buttons. Drag one finger to look around the room
   and pinch with two fingers to zoom. In rooms where your finger moves the lantern light or wipes the steam
   (basement, attic, washroom, living room), look around with TWO fingers instead.
+* **Internet required:** keep an internet connection while playing. Every chapter entry checks the asset server, including chapters whose files are already cached.
 * **Try the phone layout on a computer:** `godot --path . --resolution 1200x540 -- --phone`.
   `tests/phone_screenshots.gd` saves a picture of every screen in that layout.
-* **Build it again after changes:** in the editor choose **Project > Export > Android > Export Project**. The preset is
-  saved in `export_presets.cfg`. Or run this from the command line:
-  `godot --headless --path . --export-debug "Android" build/TheForgottenHouse.apk`.
-  The editor needs **Editor Settings > Export > Android > Java SDK Path** set to `/usr/lib/jvm/java-17-openjdk-amd64`.
+* **Build the Cloudflare APK again after changes:** run `python3 tools/split_build.py --android-base`. This stages only the game shell; chapter resources stay in Cloudflare. To rebuild chapter packs after changing their source art or scenes, run `python3 tools/split_build.py --skip-base` and upload `build/remote-assets/` to the R2 `levels/` prefix.
+
+This debug APK was exported without the AdMob Android runtime because this build environment cannot run the required Gradle integration. A regular Gradle Android export is needed to include ads.
 
 ## Zoom (every chapter)
 

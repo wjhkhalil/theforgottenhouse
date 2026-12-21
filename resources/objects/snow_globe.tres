@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/snow_globe_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"snow_globe"
+display_name = "Snow Globe"
+description = "A snow globe with a tiny house inside."
+collection_message = "You found the snow Globe!"
+clue_text = "It is this house. There are four tiny people at the window, and now there is one more at the door."
+hint_text = "A small round glass stands on the wall shelf, just left of the wooden rabbit."
+placeholder_style = 366
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/star_cutter_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"star_cutter"
+display_name = "Star Cookie Cutter"
+description = "A tin cookie cutter in the shape of a star."
+collection_message = "You found the star Cookie Cutter!"
+clue_text = "There is fresh dough on the edges. It is still soft."
+hint_text = "Something star-shaped hangs from the rail, between the copper pans and the ladles."
+placeholder_style = 357
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

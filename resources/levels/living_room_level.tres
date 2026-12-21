@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"living_room"
 room_name = "The Living Room"
 intro_message = "A record crackles on the gramophone. The lights here are failing - they will cut out at random. Keep searching by match light when they do. Find the 8 hidden objects."

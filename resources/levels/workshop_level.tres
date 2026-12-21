@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"workshop"
 room_name = "The Workshop"
 intro_message = "The stove is still burning: Vane was here minutes ago, getting rid of papers. He tore up a boat plan and threw the pieces around the workshop. Find all four torn scraps to put it back together. Find the 13 hidden objects."

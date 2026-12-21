@@ -1,0 +1,435 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/ward_seven_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://hq4wubslc6k7" path="res://scripts/ward_seven_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dpvsbdpmlo1wi" path="res://assets/backgrounds/ward_seven_background_v1.png" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="6"]
+[ext_resource type="Resource" path="res://resources/objects/bed_frame_key.tres" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/ruths_sampler.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/strongbox_key.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/ivys_token.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/hidden_file.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/scratched_calendar.tres" id="12"]
+[ext_resource type="Resource" path="res://resources/objects/fire_bell_key.tres" id="13"]
+[ext_resource type="Resource" path="res://resources/objects/night_lamp.tres" id="14"]
+[ext_resource type="Resource" path="res://resources/objects/bed_chart.tres" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/ward_slippers.tres" id="16"]
+[ext_resource type="Resource" path="res://resources/objects/fire_bucket.tres" id="17"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="18"]
+[ext_resource type="Texture2D" uid="uid://b55eldi16hxr4" path="res://assets/objects/ward_seven_tobys_locker_closed_v1.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://ce07lrgba87p3" path="res://assets/objects/ward_seven_tobys_locker_open_v1.png" id="20"]
+[ext_resource type="Resource" path="res://resources/objects/reading_glasses.tres" id="21"]
+[ext_resource type="Texture2D" uid="uid://ceqmylrgv40e0" path="res://assets/objects/ward_seven_ruths_locker_closed_v1.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://c47vupvsi2gvj" path="res://assets/objects/ward_seven_ruths_locker_open_v1.png" id="23"]
+[ext_resource type="Resource" path="res://resources/objects/wooden_yoyo.tres" id="24"]
+[ext_resource type="Texture2D" uid="uid://cjivw6uhmioj3" path="res://assets/objects/ward_seven_alberts_locker_closed_v1.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://td1e0o8id008" path="res://assets/objects/ward_seven_alberts_locker_open_v1.png" id="26"]
+[ext_resource type="Resource" path="res://resources/objects/hair_slide.tres" id="27"]
+[ext_resource type="Texture2D" uid="uid://bxa5yrab5fcj5" path="res://assets/objects/ward_seven_linen_chest_closed_v1.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://bds3y33e7tf38" path="res://assets/objects/ward_seven_linen_chest_open_v1.png" id="29"]
+[ext_resource type="Resource" path="res://resources/objects/cloth_rabbit.tres" id="30"]
+[ext_resource type="Texture2D" uid="uid://ccl2jyh00fir3" path="res://assets/objects/ward_seven_nurses_desk_drawer_closed_v1.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://d25hic8a2hs7y" path="res://assets/objects/ward_seven_nurses_desk_drawer_open_v2_fit.png" id="32"]
+[ext_resource type="Resource" path="res://resources/objects/prayer_book.tres" id="33"]
+[ext_resource type="Texture2D" uid="uid://c2db61bkqxej" path="res://assets/objects/ward_seven_medicine_trolley_closed_v1.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://jw3aauyhm4f5" path="res://assets/objects/ward_seven_medicine_trolley_open_v1.png" id="35"]
+[ext_resource type="Resource" path="res://resources/objects/dose_tray.tres" id="36"]
+[ext_resource type="Texture2D" uid="uid://b6rtxcxlym6aw" path="res://assets/objects/ward_seven_nurses_locker_closed_v2.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://c3yeqr1xjkg46" path="res://assets/objects/ward_seven_nurses_locker_open_v2.png" id="38"]
+[ext_resource type="Resource" path="res://resources/objects/harmonica.tres" id="39"]
+[ext_resource type="Texture2D" uid="uid://cjl3851vwjukp" path="res://assets/objects/ward_seven_confiscation_box_closed_v1.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://hl6kbil8fhgh" path="res://assets/objects/ward_seven_confiscation_box_open_v1.png" id="41"]
+[ext_resource type="Resource" path="res://resources/objects/thimble_case.tres" id="42"]
+[ext_resource type="Texture2D" uid="uid://bdbpedt4w3cjf" path="res://assets/objects/ward_seven_barred_shutter_closed_v2.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://yn7yynnu0v31" path="res://assets/objects/ward_seven_barred_shutter_open_v2.png" id="44"]
+[ext_resource type="Resource" path="res://resources/objects/window_bar.tres" id="45"]
+[ext_resource type="Texture2D" uid="uid://dmt8840ito5rs" path="res://assets/objects/ward_seven_restraint_cupboard_closed_v2.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://pqtyqb300ew4" path="res://assets/objects/ward_seven_restraint_cupboard_open_v2.png" id="47"]
+[ext_resource type="Resource" path="res://resources/objects/restraint_strap.tres" id="48"]
+[ext_resource type="Texture2D" uid="uid://b6k3vhiaag4oe" path="res://assets/objects/ward_seven_ward_strongbox_closed_v1.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://vm31nqp770wj" path="res://assets/objects/ward_seven_ward_strongbox_open_v1.png" id="50"]
+[ext_resource type="Resource" path="res://resources/objects/seven_envelopes.tres" id="51"]
+[ext_resource type="Texture2D" uid="uid://ceavv2qgk368i" path="res://assets/objects/ward_seven_fire_bell_box_closed_v1.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://d32rqsbwghfce" path="res://assets/objects/ward_seven_fire_bell_box_open_v1.png" id="53"]
+[ext_resource type="Resource" path="res://resources/objects/alarm_handle.tres" id="54"]
+[ext_resource type="Script" uid="uid://fnm0r8uwk0ro" path="res://scripts/keepsakes.gd" id="55"]
+[ext_resource type="Script" uid="uid://btan3hfq7i4n8" path="res://scripts/room_camera.gd" id="56"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="57"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="58"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="59"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="60"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="61"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="62"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="63"]
+
+[node name="WardSeven" type="Node2D" unique_id=943361730 node_paths=PackedStringArray("keypad_lock", "room_camera")]
+script = ExtResource("1")
+level_data = ExtResource("2")
+keypad_lock = NodePath("KeypadLock")
+room_camera = NodePath("RoomCamera")
+
+[node name="GameManager" type="Node" parent="." unique_id=1385166844]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="." unique_id=727043035]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
+room_size = Vector2(2024, 720)
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=1016158115]
+unique_name_in_owner = true
+
+[node name="BedFrameKey" parent="HiddenObjects" unique_id=1989389769 instance=ExtResource("6")]
+position = Vector2(160, 421)
+rotation = 0.55
+data = ExtResource("7")
+texture_scale = Vector2(0.1364, 0.1364)
+
+[node name="RuthsSampler" parent="HiddenObjects" unique_id=791098125 instance=ExtResource("6")]
+position = Vector2(405, 418)
+data = ExtResource("8")
+texture_scale = Vector2(0.1061, 0.1061)
+
+[node name="StrongboxKey" parent="HiddenObjects" unique_id=1747982517 instance=ExtResource("6")]
+position = Vector2(640, 421)
+rotation = 1.3
+data = ExtResource("9")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="IvysToken" parent="HiddenObjects" unique_id=1981081652 instance=ExtResource("6")]
+position = Vector2(893, 420)
+data = ExtResource("10")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="HiddenFile" parent="HiddenObjects" unique_id=1013612386 instance=ExtResource("6")]
+position = Vector2(1254, 418)
+rotation = 0.6
+data = ExtResource("11")
+texture_scale = Vector2(0.1212, 0.1212)
+
+[node name="ScratchedCalendar" parent="HiddenObjects" unique_id=1531834163 instance=ExtResource("6")]
+position = Vector2(1499, 417)
+data = ExtResource("12")
+texture_scale = Vector2(0.1136, 0.1136)
+
+[node name="FireBellKey" parent="HiddenObjects" unique_id=2143406347 instance=ExtResource("6")]
+position = Vector2(1708, 424)
+rotation = 1.2
+data = ExtResource("13")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="NightLamp" parent="HiddenObjects" unique_id=1326107057 instance=ExtResource("6")]
+position = Vector2(1114, 427)
+data = ExtResource("14")
+texture_scale = Vector2(0.2045, 0.2045)
+
+[node name="BedChart" parent="HiddenObjects" unique_id=759793194 instance=ExtResource("6")]
+position = Vector2(150, 458)
+data = ExtResource("15")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="WardSlippers" parent="HiddenObjects" unique_id=876604481 instance=ExtResource("6")]
+position = Vector2(688, 520)
+data = ExtResource("16")
+texture_scale = Vector2(0.1212, 0.1212)
+
+[node name="FireBucket" parent="HiddenObjects" unique_id=1739225041 instance=ExtResource("6")]
+position = Vector2(1556, 553)
+data = ExtResource("17")
+texture_scale = Vector2(0.18, 0.18)
+
+[node name="TobysLocker" parent="HiddenObjects" unique_id=1255691509 node_paths=PackedStringArray("contents") instance=ExtResource("18")]
+self_modulate = Color(0.7, 0.73, 0.82, 1)
+position = Vector2(333.4, 458.1)
+scale = Vector2(0.2075, 0.2075)
+container_id = &"tobys_locker"
+contents = NodePath("../ReadingGlasses")
+open_title = "You open the locker by Toby's bed..."
+open_message = "Nothing of Toby's. A spectacle case that belongs to a much older man."
+style = 3
+tint = Color(0.7, 0.68, 0.6, 1)
+size = Vector2(250.631, 404.865)
+closed_texture = ExtResource("19")
+open_texture = ExtResource("20")
+
+[node name="ReadingGlasses" parent="HiddenObjects" unique_id=644069666 instance=ExtResource("6")]
+position = Vector2(334, 468)
+data = ExtResource("21")
+texture_scale = Vector2(0.0909, 0.0909)
+
+[node name="RuthsLocker" parent="HiddenObjects" unique_id=577709802 node_paths=PackedStringArray("contents") instance=ExtResource("18")]
+self_modulate = Color(0.7, 0.73, 0.82, 1)
+position = Vector2(583.5, 461.1)
+scale = Vector2(0.1925, 0.1925)
+container_id = &"ruths_locker"
+contents = NodePath("../WoodenYoyo")
+open_title = "You open the locker by Ruth's bed..."
+open_message = "Nothing of Ruth's. A child's toy, pushed to the back."
+style = 3
+tint = Color(0.7, 0.68, 0.6, 1)
+size = Vector2(249.32, 405.146)
+closed_texture = ExtResource("22")
+open_texture = ExtResource("23")
+
+[node name="WoodenYoyo" parent="HiddenObjects" unique_id=1916253539 instance=ExtResource("6")]
+position = Vector2(584, 470)
+data = ExtResource("24")
+texture_scale = Vector2(0.0758, 0.0758)
+
+[node name="AlbertsLocker" parent="HiddenObjects" unique_id=114821555 node_paths=PackedStringArray("contents") instance=ExtResource("18")]
+self_modulate = Color(0.7, 0.73, 0.82, 1)
+position = Vector2(829.2, 457.1)
+scale = Vector2(0.2124, 0.2124)
+container_id = &"alberts_locker"
+contents = NodePath("../HairSlide")
+open_title = "You open the locker by Albert's bed..."
+open_message = "Nothing of Albert's. Something small that belongs to a girl."
+style = 3
+tint = Color(0.7, 0.68, 0.6, 1)
+size = Vector2(254.257, 404.928)
+closed_texture = ExtResource("25")
+open_texture = ExtResource("26")
+
+[node name="HairSlide" parent="HiddenObjects" unique_id=196932580 instance=ExtResource("6")]
+position = Vector2(830, 468)
+data = ExtResource("27")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="LinenChest" parent="HiddenObjects" unique_id=165073047 node_paths=PackedStringArray("contents") instance=ExtResource("18")]
+position = Vector2(432, 550.6)
+scale = Vector2(0.3352, 0.3352)
+container_id = &"linen_chest"
+contents = NodePath("../ClothRabbit")
+open_title = "You lift the lid of the linen chest..."
+open_message = "Grey blankets, and squashed flat under them a small sewn rabbit."
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(411.738, 259.574)
+closed_texture = ExtResource("28")
+open_texture = ExtResource("29")
+
+[node name="ClothRabbit" parent="HiddenObjects" unique_id=1216825227 instance=ExtResource("6")]
+position = Vector2(432, 538)
+data = ExtResource("30")
+texture_scale = Vector2(0.1515, 0.1515)
+
+[node name="NursesDeskDrawer" parent="HiddenObjects" unique_id=276027345 node_paths=PackedStringArray("contents") instance=ExtResource("18")]
+self_modulate = Color(0.471, 0.373, 0.35, 1)
+position = Vector2(1094.6, 490.1)
+scale = Vector2(0.1478, 0.1478)
+container_id = &"nurses_desk_drawer"
+contents = NodePath("../PrayerBook")
+open_title = "You pull open the nurses' desk drawer..."
+open_message = "A thermometer, a watch key, and a small black book."
+style = 4
+tint = Color(0.36, 0.23, 0.14, 1)
+size = Vector2(405.839, 257.032)
+closed_texture = ExtResource("31")
+open_texture = ExtResource("32")
+
+[node name="PrayerBook" parent="HiddenObjects" unique_id=2081201273 instance=ExtResource("6")]
+position = Vector2(1095, 477.9)
+rotation = 1.2
+data = ExtResource("33")
+texture_scale = Vector2(0.0743, 0.0743)
+
+[node name="MedicineTrolley" parent="HiddenObjects" unique_id=1662461864 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("18")]
+self_modulate = Color(0.7, 0.73, 0.82, 1)
+position = Vector2(799.9, 582.5)
+scale = Vector2(0.2832, 0.2832)
+container_id = &"medicine_trolley"
+contents = NodePath("../DoseTray")
+open_title = "Toby's spoon key turns in the lock..."
+open_message = "The trolley doors open. A tin tray of seven small cups, poured ready."
+required_object = NodePath("../BedFrameKey")
+locked_title = "The medicine trolley is locked."
+locked_message = "A white trolley with a small lock. The first bed's boy is watching you very hard. He has something, but he wants his yo-yo first."
+style = 3
+tint = Color(0.7, 0.72, 0.7, 1)
+size = Vector2(374.323, 406.106)
+closed_texture = ExtResource("34")
+open_texture = ExtResource("35")
+
+[node name="DoseTray" parent="HiddenObjects" unique_id=1485603018 instance=ExtResource("6")]
+position = Vector2(800, 578)
+data = ExtResource("36")
+texture_scale = Vector2(0.1667, 0.1667)
+
+[node name="NursesLocker" parent="HiddenObjects" unique_id=1009382529 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("18")]
+position = Vector2(1321, 435)
+scale = Vector2(0.25, 0.25)
+container_id = &"nurses_locker"
+contents = NodePath("../Harmonica")
+open_title = "Ivy's token fits the slot..."
+open_message = "The locker opens on shelves of confiscated things, each with a number tied to it."
+required_object = NodePath("../IvysToken")
+locked_title = "The nurses' locker is locked."
+locked_message = "A tall locker with a brass slot instead of a keyhole. It takes a token. One of the patients may have one."
+style = 3
+tint = Color(0.25, 0.3, 0.28, 1)
+size = Vector2(200, 480)
+closed_texture = ExtResource("37")
+open_texture = ExtResource("38")
+
+[node name="Harmonica" parent="HiddenObjects" unique_id=428443897 instance=ExtResource("6")]
+position = Vector2(1312.6, 437)
+data = ExtResource("39")
+texture_scale = Vector2(0.0849, 0.0849)
+
+[node name="ConfiscationBox" parent="HiddenObjects" unique_id=794027260 node_paths=PackedStringArray("contents") instance=ExtResource("18")]
+z_index = 1
+position = Vector2(986, 437.25)
+scale = Vector2(0.125, 0.125)
+container_id = &"confiscation_box"
+contents = NodePath("../ThimbleCase")
+open_title = "The lock clicks round to 0510..."
+open_message = "The box is full of small private things: letters, a wedding ring, a bone thimble case."
+required_code = "0510"
+code_title = "The Confiscation Box"
+code_prompt = "A locked box labelled 'CONFISCATED'. A card says: 'Reset after each of the Doctor's visits, to the date.'"
+code_hint_first = "Wrong. When was the doctor's last visit? One of the patients has counted every day. Give Dora her prayer book."
+code_hint_second = "Dora's calendar has the doctor's last visit ringed: '05-10'. The code is 0510."
+code_hint_first_after = 12
+code_hint_second_after = 15
+style = 7
+tint = Color(0.3, 0.12, 0.1, 1)
+size = Vector2(408.716, 317.89)
+closed_texture = ExtResource("40")
+open_texture = ExtResource("41")
+
+[node name="ThimbleCase" parent="HiddenObjects" unique_id=730774459 instance=ExtResource("6")]
+z_index = 1
+position = Vector2(993.9, 441.9)
+data = ExtResource("42")
+texture_scale = Vector2(0.0645, 0.0645)
+
+[node name="BarredShutter" parent="HiddenObjects" unique_id=1343885871 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("18")]
+position = Vector2(1487, 234)
+scale = Vector2(0.25, 0.25)
+container_id = &"barred_shutter"
+contents = NodePath("../WindowBar")
+open_title = "You work the shutter loose with Sam's file..."
+open_message = "Cold night air and the smell of the moor. One bar of the window is cut almost through."
+required_object = NodePath("../HiddenFile")
+locked_title = "The shutter is screwed down."
+locked_message = "An iron shutter over the end window, held with four screws. You need a tool, and Sam keeps looking at it."
+style = 3
+tint = Color(0.3, 0.33, 0.36, 1)
+size = Vector2(336, 330)
+closed_texture = ExtResource("43")
+open_texture = ExtResource("44")
+
+[node name="WindowBar" parent="HiddenObjects" unique_id=1025071865 instance=ExtResource("6")]
+position = Vector2(1475, 232)
+rotation = -0.7
+data = ExtResource("45")
+texture_scale = Vector2(0.197, 0.197)
+
+[node name="RestraintCupboard" parent="HiddenObjects" unique_id=1538256608 node_paths=PackedStringArray("contents") instance=ExtResource("18")]
+position = Vector2(270, 215)
+scale = Vector2(0.2523, 0.2523)
+container_id = &"restraint_cupboard"
+contents = NodePath("../RestraintStrap")
+open_title = "The lock clicks round to 1923..."
+open_message = "Seven leather straps on seven hooks, each with a bed number."
+required_code = "1923"
+code_title = "The Restraint Cupboard"
+code_prompt = "A cupboard with a four-number lock. Nobody ever changed it from the year the ward was opened."
+code_hint_first = "Wrong. There is a brass plate on the wall of the ward. Read the year on it."
+code_hint_second = "The brass plate says 'WARD 7 - ENDOWED 1923'. The code is 1923."
+code_hint_first_after = 12
+code_hint_second_after = 15
+style = 3
+tint = Color(0.3, 0.2, 0.13, 1)
+size = Vector2(273.444, 408.185)
+closed_texture = ExtResource("46")
+open_texture = ExtResource("47")
+
+[node name="RestraintStrap" parent="HiddenObjects" unique_id=2055623245 instance=ExtResource("6")]
+position = Vector2(270.9, 222.5)
+data = ExtResource("48")
+texture_scale = Vector2(0.1288, 0.1288)
+
+[node name="WardStrongbox" parent="HiddenObjects" unique_id=1723624610 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("18")]
+position = Vector2(1188.6, 564.8)
+scale = Vector2(0.1288, 0.1288)
+container_id = &"ward_strongbox"
+contents = NodePath("../SevenEnvelopes")
+open_title = "Albert's key turns..."
+open_message = "The strongbox opens. Seven envelopes tied with tape, and a box of matches lying on top."
+required_object = NodePath("../StrongboxKey")
+locked_title = "The ward strongbox is locked."
+locked_message = "An iron strongbox bolted to the floor. The old man in the third bed has one fist shut tight. He wants his reading glasses."
+style = 5
+tint = Color(0.2, 0.24, 0.3, 1)
+size = Vector2(395, 378)
+closed_texture = ExtResource("49")
+open_texture = ExtResource("50")
+
+[node name="SevenEnvelopes" parent="HiddenObjects" unique_id=218538506 instance=ExtResource("6")]
+position = Vector2(1190, 553)
+data = ExtResource("51")
+texture_scale = Vector2(0.1212, 0.1212)
+
+[node name="FireBellBox" parent="HiddenObjects" unique_id=217497430 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("18")]
+position = Vector2(1700.5, 246.5)
+scale = Vector2(0.1937, 0.1937)
+container_id = &"fire_bell_box"
+contents = NodePath("../AlarmHandle")
+open_title = "The red key turns..."
+open_message = "The glass front swings open on a brass handle and a chain that goes up through the roof."
+required_object = NodePath("../FireBellKey")
+locked_title = "The fire bell box is locked."
+locked_message = "A red box on the wall: 'FIRE BELL - RINGS IN THE VILLAGE'. It is locked. The girl in the last bed is holding something under her pillow."
+style = 7
+tint = Color(0.6, 0.1, 0.08, 1)
+size = Vector2(268.468, 407.865)
+closed_texture = ExtResource("52")
+open_texture = ExtResource("53")
+
+[node name="AlarmHandle" parent="HiddenObjects" unique_id=22048078 instance=ExtResource("6")]
+position = Vector2(1699, 262)
+data = ExtResource("54")
+texture_scale = Vector2(0.0985, 0.0985)
+
+[node name="RoomForeground" type="Node2D" parent="." unique_id=994891520]
+visible = false
+script = ExtResource("4")
+layer = 1
+room_size = Vector2(2024, 720)
+
+[node name="Keepsakes" type="Node2D" parent="." unique_id=2133021975]
+script = ExtResource("55")
+patient_positions = PackedVector2Array(240, 400, 490, 400, 713, 400, 959, 400, 1174, 400, 1415, 400, 1639, 400)
+patient_names = PackedStringArray("Toby", "Ruth", "Albert", "Ivy", "Sam", "Dora", "Winnie")
+wanted = [NodePath("../HiddenObjects/WoodenYoyo"), NodePath("../HiddenObjects/ThimbleCase"), NodePath("../HiddenObjects/ReadingGlasses"), NodePath("../HiddenObjects/HairSlide"), NodePath("../HiddenObjects/Harmonica"), NodePath("../HiddenObjects/PrayerBook"), NodePath("../HiddenObjects/ClothRabbit")]
+gifts = [NodePath("../HiddenObjects/BedFrameKey"), NodePath("../HiddenObjects/RuthsSampler"), NodePath("../HiddenObjects/StrongboxKey"), NodePath("../HiddenObjects/IvysToken"), NodePath("../HiddenObjects/HiddenFile"), NodePath("../HiddenObjects/ScratchedCalendar"), NodePath("../HiddenObjects/FireBellKey")]
+thanks = PackedStringArray("He winds the string round his finger, and puts a key made from a spoon into your hand.", "She holds the thimble to her cheek, then unfolds a square of stitched cloth for you.", "He puts them on, looks at you properly for the first time, and opens his fist.", "She pins back her hair, and takes a bootlace from round her neck.", "He plays three notes, very softly, and pulls a rag from under his mattress.", "She kisses the cover, and hands you a piece of slate covered in scratches.", "She hugs the rabbit, thinks about it, and gives you what was under her pillow.")
+
+[node name="RoomCamera" type="Camera2D" parent="." unique_id=1186758383]
+script = ExtResource("56")
+room_size = Vector2(2024, 720)
+
+[node name="HintHighlight" type="Node2D" parent="." unique_id=3453708]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("57")
+
+[node name="HUD" parent="." unique_id=1621977202 instance=ExtResource("58")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." unique_id=1750342502 instance=ExtResource("59")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." unique_id=2063043746 instance=ExtResource("60")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." unique_id=600410996 instance=ExtResource("61")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." unique_id=1298157164 instance=ExtResource("62")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." unique_id=1180291174 instance=ExtResource("63")]

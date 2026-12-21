@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://hqvv6brqym0k" path="res://assets/objects/picture_rail_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"picture_rail_key"
+display_name = "Key on the Picture Rail"
+description = "A small key lying along the top of the picture rail."
+collection_message = "You found the key on the picture rail!"
+clue_text = "Hidden above eye level, where only a mirror tilted up would show it. It fits a desk drawer."
+hint_text = "It is behind you, up on the picture rail. Tilt the mirror UP and take it from the reflection."
+placeholder_style = 288
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

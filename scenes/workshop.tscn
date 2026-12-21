@@ -1,150 +1,195 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/room_level.gd" id="1_room"]
-[ext_resource type="Resource" path="res://resources/levels/workshop_level.tres" id="2_level"]
-[ext_resource type="Script" path="res://scripts/game_manager.gd" id="3_manager"]
-[ext_resource type="Script" path="res://scripts/workshop_art.gd" id="4_art"]
-[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="5_object"]
-[ext_resource type="Resource" path="res://resources/objects/hand_drill.tres" id="6_hand_drill"]
-[ext_resource type="Resource" path="res://resources/objects/wooden_bung.tres" id="7_wooden_bung"]
-[ext_resource type="Resource" path="res://resources/objects/oil_can.tres" id="8_oil_can"]
-[ext_resource type="Resource" path="res://resources/objects/wood_plane.tres" id="9_wood_plane"]
-[ext_resource type="Resource" path="res://resources/objects/paint_tin.tres" id="10_paint_tin"]
-[ext_resource type="Resource" path="res://resources/objects/letter_stencil.tres" id="11_letter_stencil"]
-[ext_resource type="Resource" path="res://resources/objects/work_glove.tres" id="12_work_glove"]
-[ext_resource type="Resource" path="res://resources/objects/job_book.tres" id="13_job_book"]
-[ext_resource type="Resource" path="res://resources/objects/hull_plan.tres" id="14_hull_plan"]
-[ext_resource type="Resource" path="res://resources/objects/cupboard_key.tres" id="15_cupboard_key"]
-[ext_resource type="Resource" path="res://resources/objects/boat_model.tres" id="16_boat_model"]
-[ext_resource type="Resource" path="res://resources/objects/mallet.tres" id="17_mallet"]
-[ext_resource type="Resource" path="res://resources/objects/diving_lamp.tres" id="18_diving_lamp"]
-[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="19_container"]
-[ext_resource type="Script" path="res://scripts/torn_pieces.gd" id="20_pieces"]
-[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="21_hint"]
-[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="22_hud"]
-[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="23_note"]
-[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="24_victory"]
-[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="25_pause"]
-[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="26_letter"]
-[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="27_keypad"]
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/workshop_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://bm6dlryluiujk" path="res://scripts/workshop_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://bg8fxkc7v8f5g" path="res://assets/backgrounds/workshop_background_v1.png" id="5"]
+[ext_resource type="Script" uid="uid://cgig6x6dnu8uh" path="res://scripts/clue_mark.gd" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="7"]
+[ext_resource type="Resource" path="res://resources/objects/hand_drill.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/oil_can.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/wood_plane.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/paint_tin.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/work_glove.tres" id="12"]
+[ext_resource type="Resource" path="res://resources/objects/boat_model.tres" id="13"]
+[ext_resource type="Resource" path="res://resources/objects/hull_plan.tres" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="15"]
+[ext_resource type="Texture2D" uid="uid://cstgb4i75u6hs" path="res://assets/objects/workshop_bench_drawer_closed_v2.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://b4ypbh1rtbj2h" path="res://assets/objects/workshop_bench_drawer_open_v2.png" id="17"]
+[ext_resource type="Resource" path="res://resources/objects/job_book.tres" id="18"]
+[ext_resource type="Texture2D" uid="uid://d0pyvh6etcq5h" path="res://assets/objects/workshop_bung_crate_closed_v1.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://dpgmgpwktyibg" path="res://assets/objects/workshop_bung_crate_open_v1.png" id="20"]
+[ext_resource type="Resource" path="res://resources/objects/wooden_bung.tres" id="21"]
+[ext_resource type="Texture2D" uid="uid://dtehc6fubbh78" path="res://assets/objects/workshop_log_basket_closed_v1.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://b0t7fdxr2ipdq" path="res://assets/objects/workshop_log_basket_open_v1.png" id="23"]
+[ext_resource type="Resource" path="res://resources/objects/mallet.tres" id="24"]
+[ext_resource type="Texture2D" uid="uid://c2e24vo1yxkmk" path="res://assets/objects/workshop_stencil_box_closed_v1.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://1lgjqm6rf7x" path="res://assets/objects/workshop_stencil_box_open_v1.png" id="26"]
+[ext_resource type="Resource" path="res://resources/objects/letter_stencil.tres" id="27"]
+[ext_resource type="Texture2D" uid="uid://b8phxp8pqpdsp" path="res://assets/objects/workshop_cash_box_closed_v1.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://c6d80i4rxgmw6" path="res://assets/objects/workshop_cash_box_open_v1.png" id="29"]
+[ext_resource type="Resource" path="res://resources/objects/cupboard_key.tres" id="30"]
+[ext_resource type="Texture2D" uid="uid://dauwlanqpdvn3" path="res://assets/objects/workshop_tool_cupboard_closed_v1.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://bbyvcege21w81" path="res://assets/objects/workshop_tool_cupboard_open_v1.png" id="32"]
+[ext_resource type="Resource" path="res://resources/objects/diving_lamp.tres" id="33"]
+[ext_resource type="Script" uid="uid://cpmmjrm1ogjqj" path="res://scripts/torn_pieces.gd" id="34"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="35"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="36"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="37"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="38"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="39"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="40"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="41"]
 
-[node name="Workshop" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
-script = ExtResource("1_room")
-level_data = ExtResource("2_level")
+[node name="Workshop" type="Node2D" unique_id=923113450 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
 keypad_lock = NodePath("KeypadLock")
 
-[node name="GameManager" type="Node" parent="."]
+[node name="GameManager" type="Node" parent="." unique_id=586134929]
 unique_name_in_owner = true
-script = ExtResource("3_manager")
+script = ExtResource("3")
 
-[node name="RoomBackground" type="Node2D" parent="."]
-script = ExtResource("4_art")
+[node name="RoomBackground" type="Node2D" parent="." unique_id=615735734]
+script = ExtResource("4")
+replacement_texture = ExtResource("5")
 
-[node name="HiddenObjects" type="Node2D" parent="."]
+[node name="WallCalendar" type="Node2D" parent="." unique_id=287269034]
+position = Vector2(485, 64)
+rotation = 0.02
+script = ExtResource("6")
+lines = PackedStringArray("OCTOBER 1988", "1st: LADY M", "- last job")
+sizes = PackedInt32Array(6, 5, 5)
+ink = Color(0.16, 0.13, 0.12, 1)
+paper_size = Vector2(52, 74)
+paper_color = Color(0.66, 0.6, 0.47, 1)
+calendar_days = 31
+first_day_column = 5
+ringed_day = 1
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=2048040811]
 unique_name_in_owner = true
 
-[node name="HandDrill" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(940, 646)
-rotation = -0.25
-scale = Vector2(0.65, 0.65)
-data = ExtResource("6_hand_drill")
+[node name="HandDrill" parent="HiddenObjects" unique_id=1148187455 instance=ExtResource("7")]
+position = Vector2(938, 590)
+rotation = -0.2
+data = ExtResource("8")
+texture_scale = Vector2(0.303, 0.303)
 
-[node name="OilCan" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(284, 422)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("8_oil_can")
+[node name="OilCan" parent="HiddenObjects" unique_id=409605968 instance=ExtResource("7")]
+position = Vector2(338, 336)
+data = ExtResource("9")
+texture_scale = Vector2(0.2424, 0.2424)
 
-[node name="WoodPlane" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(516, 428)
-rotation = 0.05
-scale = Vector2(0.62, 0.62)
-data = ExtResource("9_wood_plane")
+[node name="WoodPlane" parent="HiddenObjects" unique_id=213703800 instance=ExtResource("7")]
+position = Vector2(500, 343)
+data = ExtResource("10")
+texture_scale = Vector2(0.2576, 0.2576)
 
-[node name="PaintTin" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(372, 585)
-scale = Vector2(0.7, 0.7)
-data = ExtResource("10_paint_tin")
+[node name="PaintTin" parent="HiddenObjects" unique_id=1736697766 instance=ExtResource("7")]
+modulate = Color(0.88, 0.78, 0.66, 1)
+position = Vector2(381, 464)
+data = ExtResource("11")
+texture_scale = Vector2(0.2652, 0.2652)
 
-[node name="WorkGlove" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(612, 688)
-rotation = 0.6
-scale = Vector2(0.6, 0.6)
-data = ExtResource("12_work_glove")
+[node name="WorkGlove" parent="HiddenObjects" unique_id=360692695 instance=ExtResource("7")]
+position = Vector2(600, 640)
+rotation = 0.3
+data = ExtResource("12")
+texture_scale = Vector2(0.2197, 0.2197)
 
-[node name="BoatModel" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(905, 286)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("16_boat_model")
+[node name="BoatModel" parent="HiddenObjects" unique_id=536780455 instance=ExtResource("7")]
+modulate = Color(0.9, 0.8, 0.68, 1)
+position = Vector2(858, 293)
+data = ExtResource("13")
+texture_scale = Vector2(0.2803, 0.2803)
 
-[node name="HullPlan" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(350, 422)
-scale = Vector2(0.8, 0.8)
-data = ExtResource("14_hull_plan")
+[node name="HullPlan" parent="HiddenObjects" unique_id=418140247 instance=ExtResource("7")]
+position = Vector2(412, 337)
+data = ExtResource("14")
+texture_scale = Vector2(0.2652, 0.2652)
 
-[node name="BenchDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("19_container")]
-position = Vector2(430, 474)
+[node name="BenchDrawer" parent="HiddenObjects" unique_id=1281415731 node_paths=PackedStringArray("contents") instance=ExtResource("15")]
+self_modulate = Color(1.126, 1.109, 1.056, 1)
+position = Vector2(388, 406)
+scale = Vector2(0.2313, 0.2313)
 container_id = &"bench_drawer"
 contents = NodePath("../JobBook")
 open_title = "The bench drawer sticks, then slides out..."
 open_message = "Pencils, a rule, and a cloth-bound book with 'JOBS' on the cover."
 style = 4
 tint = Color(0.4, 0.29, 0.19, 1)
-size = Vector2(84, 24)
+size = Vector2(389.091, 103.758)
+closed_texture = ExtResource("16")
+open_texture = ExtResource("17")
 
-[node name="JobBook" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(430, 468)
-scale = Vector2(0.5, 0.5)
-data = ExtResource("13_job_book")
+[node name="JobBook" parent="HiddenObjects" unique_id=1992257805 instance=ExtResource("7")]
+position = Vector2(392, 403)
+data = ExtResource("18")
+texture_scale = Vector2(0.12, 0.07)
 
-[node name="BungCrate" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("19_container")]
-position = Vector2(790, 630)
+[node name="BungCrate" parent="HiddenObjects" unique_id=998931822 node_paths=PackedStringArray("contents") instance=ExtResource("15")]
+self_modulate = Color(0.92, 0.78, 0.62, 1)
+position = Vector2(736, 509.5)
+scale = Vector2(0.2437, 0.2437)
 container_id = &"bung_crate"
 contents = NodePath("../WoodenBung")
 open_title = "You lift the lid of the little crate..."
 open_message = "It smells of grease. Most of it is empty, but one wooden plug is left in the corner."
 style = 7
 tint = Color(0.5, 0.38, 0.24, 1)
-size = Vector2(70, 42)
+size = Vector2(328.293, 180.561)
+closed_texture = ExtResource("19")
+open_texture = ExtResource("20")
 
-[node name="WoodenBung" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(790, 624)
+[node name="WoodenBung" parent="HiddenObjects" unique_id=1982362862 instance=ExtResource("7")]
+modulate = Color(0.92, 0.78, 0.62, 1)
+position = Vector2(738, 492)
 rotation = 0.3
-scale = Vector2(0.6, 0.6)
-data = ExtResource("7_wooden_bung")
+data = ExtResource("21")
+texture_scale = Vector2(0.1515, 0.1515)
 
-[node name="LogBasket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("19_container")]
-position = Vector2(150, 512)
+[node name="LogBasket" parent="HiddenObjects" unique_id=634150577 node_paths=PackedStringArray("contents") instance=ExtResource("15")]
+position = Vector2(150, 549)
+scale = Vector2(0.2519, 0.2519)
 container_id = &"log_basket"
 contents = NodePath("../Mallet")
 open_title = "You dig through the logs..."
 open_message = "Under the kindling, pushed down out of sight: a wooden mallet."
 style = 6
 tint = Color(0.45, 0.36, 0.22, 1)
-size = Vector2(72, 44)
+size = Vector2(333.423, 246.098)
+closed_texture = ExtResource("22")
+open_texture = ExtResource("23")
 
-[node name="Mallet" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(150, 506)
-rotation = -0.3
-scale = Vector2(0.55, 0.55)
-data = ExtResource("17_mallet")
+[node name="Mallet" parent="HiddenObjects" unique_id=1310903511 instance=ExtResource("7")]
+position = Vector2(156, 530)
+rotation = -0.5
+data = ExtResource("24")
+texture_scale = Vector2(0.2045, 0.2045)
 
-[node name="StencilBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("19_container")]
-position = Vector2(500, 588)
+[node name="StencilBox" parent="HiddenObjects" unique_id=2138655856 node_paths=PackedStringArray("contents") instance=ExtResource("15")]
+position = Vector2(468, 483)
+scale = Vector2(0.229, 0.229)
 container_id = &"stencil_box"
 contents = NodePath("../LetterStencil")
 open_title = "The flat box slides open..."
 open_message = "Rows of brass letters. One plate is still sticky with white paint."
 style = 7
 tint = Color(0.3, 0.36, 0.42, 1)
-size = Vector2(78, 22)
+size = Vector2(340.653, 96.0816)
+closed_texture = ExtResource("25")
+open_texture = ExtResource("26")
 
-[node name="LetterStencil" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(500, 583)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("11_letter_stencil")
+[node name="LetterStencil" parent="HiddenObjects" unique_id=910235968 instance=ExtResource("7")]
+position = Vector2(468, 474)
+data = ExtResource("27")
+texture_scale = Vector2(0.1667, 0.1667)
 
-[node name="CashBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("19_container")]
-position = Vector2(300, 652)
+[node name="CashBox" parent="HiddenObjects" unique_id=1508985781 node_paths=PackedStringArray("contents") instance=ExtResource("15")]
+position = Vector2(400, 536)
+scale = Vector2(0.2009, 0.2009)
 container_id = &"cash_box"
 contents = NodePath("../CupboardKey")
 open_title = "The four wheels click into place..."
@@ -158,15 +203,19 @@ code_hint_first_after = 6
 code_hint_second_after = 9
 style = 5
 tint = Color(0.32, 0.34, 0.38, 1)
-size = Vector2(58, 44)
+size = Vector2(318.512, 189.116)
+closed_texture = ExtResource("28")
+open_texture = ExtResource("29")
 
-[node name="CupboardKey" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(300, 646)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("15_cupboard_key")
+[node name="CupboardKey" parent="HiddenObjects" unique_id=1242031822 instance=ExtResource("7")]
+position = Vector2(400, 532)
+data = ExtResource("30")
+texture_scale = Vector2(0.1591, 0.1591)
 
-[node name="ToolCupboard" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("19_container")]
-position = Vector2(552, 330)
+[node name="ToolCupboard" parent="HiddenObjects" unique_id=538798860 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("15")]
+self_modulate = Color(0.95, 0.85, 0.72, 1)
+position = Vector2(541, 190)
+scale = Vector2(0.2617, 0.2617)
 container_id = &"tool_cupboard"
 contents = NodePath("../DivingLamp")
 open_title = "The cupboard key turns..."
@@ -176,39 +225,46 @@ locked_title = "The tool cupboard is locked."
 locked_message = "A big iron lock. Greaves must have kept the key somewhere safe in the workshop."
 style = 3
 tint = Color(0.28, 0.36, 0.3, 1)
-size = Vector2(84, 112)
+size = Vector2(290.429, 374.5)
+closed_texture = ExtResource("31")
+open_texture = ExtResource("32")
 
-[node name="DivingLamp" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(552, 324)
-scale = Vector2(0.7, 0.7)
-data = ExtResource("18_diving_lamp")
+[node name="DivingLamp" parent="HiddenObjects" unique_id=1444776105 instance=ExtResource("7")]
+position = Vector2(544, 183)
+data = ExtResource("33")
+texture_scale = Vector2(0.1515, 0.1515)
 
-[node name="TornPieces" type="Node2D" parent="." node_paths=PackedStringArray("hull_plan")]
-script = ExtResource("20_pieces")
+[node name="TornPieces" type="Node2D" parent="." unique_id=921576267 node_paths=PackedStringArray("hull_plan")]
+script = ExtResource("34")
 hull_plan = NodePath("../HiddenObjects/HullPlan")
+piece_positions = PackedVector2Array(468, 694, 222, 482, 706, 600, 332, 236)
+piece_scale = 1.0
+tear_down = PackedVector2Array(125, 17, 127, 45, 132, 66, 133, 96, 129, 105, 128, 126, 133, 154, 139, 172, 139, 210)
+tear_across = PackedVector2Array(11, 107, 60, 108, 100, 106, 129, 105, 160, 103, 200, 104, 253, 106)
 
-[node name="RoomForeground" type="Node2D" parent="."]
-script = ExtResource("4_art")
+[node name="RoomForeground" type="Node2D" parent="." unique_id=1864136495]
+visible = false
+script = ExtResource("4")
 layer = 1
 
-[node name="HintHighlight" type="Node2D" parent="."]
+[node name="HintHighlight" type="Node2D" parent="." unique_id=949305607]
 unique_name_in_owner = true
 visible = false
-script = ExtResource("21_hint")
+script = ExtResource("35")
 
-[node name="HUD" parent="." instance=ExtResource("22_hud")]
+[node name="HUD" parent="." unique_id=710840138 instance=ExtResource("36")]
 unique_name_in_owner = true
 
-[node name="Notification" parent="." instance=ExtResource("23_note")]
+[node name="Notification" parent="." unique_id=638808904 instance=ExtResource("37")]
 unique_name_in_owner = true
 
-[node name="VictoryScreen" parent="." instance=ExtResource("24_victory")]
+[node name="VictoryScreen" parent="." unique_id=452006293 instance=ExtResource("38")]
 unique_name_in_owner = true
 
-[node name="PauseMenu" parent="." instance=ExtResource("25_pause")]
+[node name="PauseMenu" parent="." unique_id=731793082 instance=ExtResource("39")]
 unique_name_in_owner = true
 
-[node name="LetterPopup" parent="." instance=ExtResource("26_letter")]
+[node name="LetterPopup" parent="." unique_id=446196352 instance=ExtResource("40")]
 unique_name_in_owner = true
 
-[node name="KeypadLock" parent="." instance=ExtResource("27_keypad")]
+[node name="KeypadLock" parent="." unique_id=1099378102 instance=ExtResource("41")]

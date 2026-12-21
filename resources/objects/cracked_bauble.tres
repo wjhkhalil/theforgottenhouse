@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/cracked_bauble_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"cracked_bauble"
+display_name = "Cracked Bauble"
+description = "A red glass bauble with a crack across it."
+collection_message = "You found a cracked bauble!"
+clue_text = "Scratched inside the cap: 'Christmas 1958'. The glass is still warm, as if someone had just held it."
+hint_text = "Something red and shiny hangs from the porch post, just right of the door."
+riddle_text = ""
+placeholder_style = 310
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

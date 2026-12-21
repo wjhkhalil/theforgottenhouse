@@ -1,16 +1,17 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://dvu60mrknnnqa" path="res://assets/objects/frozen_pike_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"frozen_pike"
 display_name = "Frozen Pike"
 description = "A big lake pike, frozen stiff."
 collection_message = "You found a frozen pike!"
 clue_text = "Someone caught this pike and put it on ice long ago. The fishermen used to keep their catch in here."
-hint_text = "It is frozen inside the block of ice on the top shelf, on the right. The ice is too hard: you'll need the ice pick."
-riddle_text = ""
+hint_text = "It is frozen inside the cloudy block of ice on the top shelf, on the left. The ice is too hard: you'll need the ice pick."
 placeholder_style = 123
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

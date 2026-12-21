@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://crqkdbuucgcbw" path="res://assets/objects/ringed_calendar_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"ringed_calendar"
+display_name = "Ringed Calendar"
+description = "A wall calendar with tonight's date ringed twice."
+collection_message = "You found the ringed calendar!"
+clue_text = "Tonight's date, ringed in red, and beside it '01.25'."
+hint_text = "It hangs on the wall behind you. Set the mirror LEVEL to see it."
+placeholder_style = 291
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

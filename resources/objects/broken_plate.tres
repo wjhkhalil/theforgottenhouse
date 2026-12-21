@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/broken_plate_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"broken_plate"
+display_name = "Broken Plate"
+description = "One half of a blue and white plate."
+collection_message = "You found the broken Plate!"
+clue_text = "It breaks at eleven fifty-nine, every evening. By morning it is whole again."
+hint_text = "It lies on the floor with the other broken pieces, in front of the dresser."
+placeholder_style = 360
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

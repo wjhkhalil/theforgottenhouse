@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"winter_kitchen"
+room_name = "The Christmas Kitchen"
+intro_message = "Dinner is on the table and the pots are still boiling, but nobody has cooked here since 1958. Find the 8 hidden objects. Wipe the steam away to see."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 120.0
+hint_area_offset = 50.0
+chapter_title = "The Winter House - Part Three Complete"
+chapter_hook = "Up the back stairs, very softly, someone is winding a music box."
+final_letter_title = "Mrs Hollis's Note"
+final_letter_text = "To whoever is in my kitchen,
+
+Please excuse the steam. I have been cooking this dinner for a long time.
+
+Every evening I set five places, and every evening I cannot think who the fifth one is for. Then the plate breaks, and I start again.
+
+I believe my daughter knows why. She goes very quiet when I ask. She is upstairs. Would you talk to her?
+
+And do eat something. You look cold."
+final_letter_signature = "- Margaret Hollis"

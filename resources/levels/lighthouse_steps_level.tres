@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"lighthouse_steps"
 room_name = "The Lighthouse Steps"
 intro_message = "The great lamp turns high above, and every few seconds its beam sweeps through the windows. Some things are too dark to make out: click them while the beam lights them up. Scroll down to search the whole tower. Find the 14 hidden objects."

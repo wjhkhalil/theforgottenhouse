@@ -1,0 +1,113 @@
+class_name HolidayBackdrop
+extends Control
+## The snowy Winter House picture behind the splash screen and main menu while
+## the Holiday Special is on: twinkling lights, falling snow and a dark fade at
+## the bottom for the text. Decoration only, it never blocks a click.
+
+@export var picture: Texture2D
+@export var flake_count: int = 130
+## How dark the bottom of the picture gets (0 = not at all).
+@export_range(0.0, 1.0) var shade: float = 0.9
+
+const RED := Color(1.0, 0.2, 0.15)
+const AMBER := Color(1.0, 0.65, 0.2)
+const GREEN := Color(0.25, 1.0, 0.35)
+
+## The lit bulbs painted in the picture: x, y (in picture pixels) and colour.
+const BULBS: Array = [
+	[340, 152, RED], [404, 148, AMBER], [471, 145, GREEN], [808, 143, RED], [865, 138, GREEN],
+	[1042, 142, RED], [1272, 135, RED], [1377, 146, AMBER], [1430, 152, GREEN], [1483, 155, RED],
+	[1663, 144, AMBER],
+]
+const LAMP := Vector2(107, 245)
+
+var _time: float = 0.0
+var _flakes: Array[Dictionary] = []
+var _glow: GradientTexture2D
+var _fade: GradientTexture2D
+var _lights: Control
+
+
+func _ready() -> void:
+	mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_glow = _make_texture(Color.WHITE, Color(1, 1, 1, 0))
+	_glow.fill = GradientTexture2D.FILL_RADIAL
+	_glow.fill_from = Vector2(0.5, 0.5)
+	_glow.fill_to = Vector2(1.0, 0.5)
+	_fade = _make_texture(Color(0.015, 0.03, 0.075, 0), Color(0.015, 0.03, 0.075, 1))
+	_fade.fill_from = Vector2(0, 0)
+	_fade.fill_to = Vector2(0, 1)
+	for i in range(flake_count):
+		var near := randf()
+		_flakes.append({"x": randf(), "y": randf(), "speed": lerpf(22, 75, near),
+			"size": lerpf(0.8, 2.8, near), "phase": randf() * TAU})
+
+	# The glows add light to the picture, so they need their own layer.
+	_lights = Control.new()
+	_lights.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_lights.show_behind_parent = false
+	var additive := CanvasItemMaterial.new()
+	additive.blend_mode = CanvasItemMaterial.BLEND_MODE_ADD
+	_lights.material = additive
+	_lights.draw.connect(_draw_lights)
+	add_child(_lights)
+	var front := Control.new()
+	front.name = "Snow"
+	front.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	front.draw.connect(_draw_snow.bind(front))
+	add_child(front)
+	resized.connect(queue_redraw)
+
+
+func _process(delta: float) -> void:
+	if not is_visible_in_tree():
+		return
+	_time += delta
+	_lights.queue_redraw()
+	get_node("Snow").queue_redraw()
+
+
+func _make_texture(from: Color, to: Color) -> GradientTexture2D:
+	var texture := GradientTexture2D.new()
+	texture.gradient = Gradient.new()
+	texture.gradient.set_color(0, from)
+	texture.gradient.set_color(1, to)
+	return texture
+
+
+## Where the picture goes: it fills the screen, cropped evenly like the normal menu.
+func _picture_rect() -> Rect2:
+	var picture_size := picture.get_size()
+	var fit := maxf(size.x / picture_size.x, size.y / picture_size.y)
+	return Rect2((size - picture_size * fit) / 2.0, picture_size * fit)
+
+
+func _draw() -> void:
+	if picture != null:
+		draw_texture_rect(picture, _picture_rect(), false)
+
+
+func _draw_lights() -> void:
+	if picture == null:
+		return
+	var rect := _picture_rect()
+	var fit := rect.size.x / picture.get_width()
+	for i in range(BULBS.size()):
+		var pulse := 0.5 + 0.5 * sin(_time * (1.1 + 0.17 * (i % 4)) + i * 2.1)
+		_draw_glow(rect.position + Vector2(BULBS[i][0], BULBS[i][1]) * fit, 46.0 * fit, BULBS[i][2], 0.1 + 0.5 * pulse)
+	var flicker := 0.3 + 0.05 * sin(_time * 5.3) + 0.04 * sin(_time * 11.7)
+	_draw_glow(rect.position + LAMP * fit, 190.0 * fit, AMBER, flicker)
+
+
+func _draw_glow(at: Vector2, radius: float, color: Color, strength: float) -> void:
+	_lights.draw_texture_rect(_glow, Rect2(at - Vector2.ONE * radius, Vector2.ONE * radius * 2.0), false,
+		Color(color, strength))
+
+
+func _draw_snow(canvas: Control) -> void:
+	var top := size.y * 0.5
+	canvas.draw_texture_rect(_fade, Rect2(0, top, size.x, size.y - top), false, Color(1, 1, 1, shade))
+	for flake in _flakes:
+		var y := fmod(flake["y"] * size.y + _time * flake["speed"], size.y)
+		var x := fposmod(flake["x"] * size.x + sin(_time * 0.7 + flake["phase"]) * 18.0 - _time * 8.0, size.x)
+		canvas.draw_circle(Vector2(x, y), flake["size"], Color(1, 1, 1, 0.7))

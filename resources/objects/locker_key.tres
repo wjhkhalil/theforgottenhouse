@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://d3gvodjdj1fig" path="res://assets/objects/locker_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"locker_key"
+display_name = "Locker Key"
+description = "A small steel key on a safety pin."
+collection_message = "You found the locker key!"
+clue_text = "Pinned where no one would look: at the bottom of the copper. It fits a staff locker."
+hint_text = "It is at the bottom of the wash copper. Lift the lid."
+placeholder_style = 238
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

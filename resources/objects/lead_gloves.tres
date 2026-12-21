@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b7rjhxyfbpjcv" path="res://assets/objects/lead_gloves_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"lead_gloves"
+display_name = "Lead Gloves"
+description = "A pair of heavy lead-lined gloves."
+collection_message = "You found a pair of lead gloves!"
+clue_text = "Tucked in one finger is a list in the matron's hand: seven first names, each crossed out and given a number."
+hint_text = "They are at the bottom of the laundry hamper on the left."
+placeholder_style = 218
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

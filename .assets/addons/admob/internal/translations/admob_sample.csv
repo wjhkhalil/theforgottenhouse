@@ -1,0 +1,137 @@
+﻿key,en,es,ja,pt_BR,zh_CN
+<!MissingKey:0:Top Left>,Top Left,Superior Izquierda,左上,Superior Esquerda,左上角
+<!MissingKey:1:Native destroyed>,Native destroyed,Nativo destruido,ネイティブが破棄されました,Nativo destruído,原生广告已销毁
+<!MissingKey:2:Ad closed height: {0}>,Ad closed height: {0},Altura del anuncio cerrado: {0},閉じた広告の高さ: {0},Altura do anúncio fechado: {0},关闭广告高度：{0}
+<!MissingKey:3:Interstitial>,Interstitial,Intersticial,インタースティシャル,Intersticial,插屏
+<!MissingKey:4:Mobile Ads>,Mobile Ads,Anuncios Móviles,モバイル広告,Anúncios Móveis,移动广告
+<!MissingKey:5:Show Privacy Options Form>,Show Privacy Options Form,Mostrar Formulario de Opciones de Privacidad,プライバシーオプションフォームを表示,Mostrar Formulário de Opções de Privacidade,显示隐私选项表单
+<!MissingKey:6:Top>,Top,Superior,上,Superior,顶部
+<!MissingKey:7:WIDE_SKYSCRAPER (160x600)>,WIDE_SKYSCRAPER (160x600),RASCACIELOS ANCHO (160x600),WIDE_SKYSCRAPER (160x600),ARRANHA-CÉU LARGO (160x600),WIDE_SKYSCRAPER (160x600)
+<!MissingKey:8:Success: Collapsible banner loaded.>,Success: Collapsible banner loaded.,Éxito: Banner contraíble cargado.,成功: 折りたたみ可能バナーがロードされました。,Sucesso: Banner recolhível carregado.,成功：已加载可折叠横幅。
+<!MissingKey:9:Update>,Update,Actualizar,更新,Atualizar,更新
+<!MissingKey:10:Bottom Left>,Bottom Left,Inferior Izquierda,左下,Inferior Esquerda,左下角
+<!MissingKey:11:Collapsible>,Collapsible,Contraíble,折りたたみ可能,Recolhível,可折叠
+<!MissingKey:12:Consent not required (Status: {0})>,Consent not required (Status: {0}),Consentimiento no requerido (Estado: {0}),同意は不要です (ステータス: {0}),Consentimento não necessário (Status: {0}),不需要同意 (状态: {0})
+<!MissingKey:13:SMART BANNER>,SMART BANNER,BANNER INTELIGENTE,スマートバナー,BANNER INTELIGENTE,智能横幅
+<!MissingKey:14:Ad expired (more than 4 hours). Destroying and please load again.>,Ad expired (more than 4 hours). Destroying and please load again.,"Anuncio expirado (más de 4 horas). Destruyendo, por favor cargue de nuevo.",広告の期限が切れました（4時間以上）。破棄しています、再ロードしてください。,Anúncio expirado (mais de 4 horas). Destruindo e por favor carregue novamente.,广告已过期（超过 4 小时）。正在销毁，请重新加载。
+<!MissingKey:15:BANNER (320x50)>,BANNER (320x50),BANNER (320x50),BANNER (320x50),BANNER (320x50),BANNER (320x50)
+<!MissingKey:16:Consent OBTAINED. You can now request ads.>,Consent OBTAINED. You can now request ads.,Consentimiento OBTENIDO. Ahora puede solicitar anuncios.,同意を取得しました。これで広告をリクエストできます。,Consentimento OBTIDO. Você agora pode solicitar anúncios.,已获得同意。您现在可以请求广告了。
+<!MissingKey:17:Loading app open ad...>,Loading app open ad...,Cargando anuncio de apertura de app...,アプリ起動時広告をロード中...,Carregando anúncio de abertura de app...,正在加载开屏广告...
+<!MissingKey:18:Consent form not available at this time>,Consent form not available at this time,Formulario de consentimiento no disponible en este momento,現在同意フォームは利用できません,Formulário de consentimento não disponível neste momento,同意表单目前不可用
+<!MissingKey:19:Open Ad Inspector>,Open Ad Inspector,Abrir Inspector de Anuncios,広告インスペクターを開く,Abrir Inspetor de Anúncios,打开广告检查器
+<!MissingKey:20:Button BG:>,Button BG:,Fondo del Botón:,ボタンの背景:,BG do Botão:,按钮背景：
+<!MissingKey:21:Resetting consent information...>,Resetting consent information...,Restableciendo información de consentimiento...,同意情報をリセット中...,Redefinindo informações de consentimento...,正在重置同意信息...
+<!MissingKey:22:INTERSTITIAL CONTROLS>,INTERSTITIAL CONTROLS,CONTROLES DE INTERSTICIAL,インタースティシャルコントロール,CONTROLES DE INTERSTITIAL,插屏广告控制
+<!MissingKey:23:Update failure: [{0}] {1}>,Update failure: [{0}] {1},Fallo de actualización: [{0}] {1},更新の失敗: [{0}] {1},Falha na atualização: [{0}] {1},更新失败：[{0}] {1}
+<!MissingKey:24:Native hidden>,Native hidden,Nativo oculto,ネイティブが非表示になりました,Nativo escondido,原生广告已隐藏
+<!MissingKey:25:Showing rewarded interstitial ad...>,Showing rewarded interstitial ad...,Mostrando anuncio intersticial recompensado...,リワードインタースティシャル広告を表示中...,Mostrando anúncio interstitial premiado...,正在展示激励插屏广告...
+<!MissingKey:26:Success: Collapsible banner loaded.>,Success: Collapsible banner loaded.,Éxito: Banner contraíble cargado.,成功: 折りたたみ可能バナーがロードされました。,Sucesso: Banner recolhível carregado.,成功：已加载可折叠横幅。
+<!MissingKey:27:Hide>,Hide,Ocultar,非表示,Esconder,隐藏
+<!MissingKey:28:Applying custom position: ({0} {1})>,Applying custom position: ({0} {1}),Aplicando posición personalizada: ({0} {1}),カスタム位置を適用中: ({0} {1}),Aplicando posição customizada: ({0} {1}),正在应用自定义位置：({0} {1})
+<!MissingKey:29:Mute Ads>,Mute Ads,Silenciar Anuncios,広告をミュート,Silenciar Anúncios,静音广告
+<!MissingKey:30:Updating position to: {0}>,Updating position to: {0},Actualizando posición a: {0},位置を更新中: {0},Atualizando posição para: {0},正在更新位置到：{0}
+<!MissingKey:31:Get Initialization Status>,Get Initialization Status,Obtener Estado de Inicialización,初期化ステータスを取得,Obter Status de Inicialização,获取初始化状态
+<!MissingKey:32:Ad impression recorded>,Ad impression recorded,Impresión del anuncio registrada,広告のインプレッションが記録されました,Impressão do anúncio registrada,已记录广告展示
+<!MissingKey:33:Banner destroyed>,Banner destroyed,Banner destruido,バナーが破棄されました,Banner destruído,横幅已销毁
+<!MissingKey:34:Center>,Center,Centro,中央,Centro,居中
+<!MissingKey:35:Right>,Right,Derecha,右,Direita,右侧
+<!MissingKey:36:FULL_BANNER (468x60)>,FULL_BANNER (468x60),BANNER COMPLETO (468x60),FULL_BANNER (468x60),BANNER COMPLETO (468x60),FULL_BANNER (468x60)
+<!MissingKey:37:Failed to load: {0}>,Failed to load: {0},Fallo al cargar: {0},ロードに失敗しました: {0},Falha ao carregar: {0},加载失败：{0}
+<!MissingKey:38:Video>,Video,Video,動画,Vídeo,视频
+<!MissingKey:39:Ad clicked>,Ad clicked,Anuncio clicado,広告がクリックされました,Anúncio clicado,广告被点击
+<!MissingKey:40:Failed to show: {0}>,Failed to show: {0},Fallo al mostrar: {0},表示に失敗しました: {0},Falha ao mostrar: {0},展示失败：{0}
+<!MissingKey:41:Changing language to: {0}>,Changing language to: {0},Cambiando idioma a: {0},言語を変更中: {0},Alterando idioma para: {0},正在更改语言为：{0}
+<!MissingKey:42:AdMob Plugin (C#)>,AdMob Plugin (C#),Plugin AdMob (C#),AdMob プラグイン (C#),Plugin AdMob (C#),AdMob 插件 (C#)
+<!MissingKey:43:Form load failure: [{0}] {1}>,Form load failure: [{0}] {1},Fallo al cargar el formulario: [{0}] {1},フォームのロードに失敗しました: [{0}] {1},Falha ao carregar formulário: [{0}] {1},表单加载失败：[{0}] {1}
+<!MissingKey:44:Template:>,Template:,Plantilla:,テンプレート:,Modelo:,模板：
+<!MissingKey:45:Ad loaded successfully. Collapsible: false>,Ad loaded successfully. Collapsible: false,Anuncio cargado con éxito. Contraíble: falso,広告が正常にロードされました。折りたたみ可能: false,Anúncio carregado com sucesso. Recolhível: falso,广告加载成功。可折叠：false
+<!MissingKey:46: - Ad Unit ID: {0}>, - Ad Unit ID: {0}, - ID de Unidad de Anuncio: {0}, - 広告ユニットID: {0}, - ID da Unidade de Anúncio: {0}, - 广告单元 ID：{0}
+<!MissingKey:47:Mute Music>,Mute Music,Silenciar Música,音楽をミュート,Silenciar Música,静音音乐
+<!MissingKey:48:Ad showed>,Ad showed,Anuncio mostrado,広告が表示されました,Anúncio mostrado,广告已展示
+<!MissingKey:49:Background:>,Background:,Fondo:,背景:,Fundo:,背景：
+<!MissingKey:50:Loading native ad{0}...>,Loading native ad{0}...,Cargando anuncio nativo {0}...,ネイティブ広告をロード中{0}...,Carregando anúncio nativo {0}...,正在加载原生广告{0}...
+<!MissingKey:51:Loading rewarded ad...>,Loading rewarded ad...,Cargando anuncio recompensado...,リワード広告をロード中...,Carregando anúncio premiado...,正在加载激励广告...
+<!MissingKey:52:Form dismissal error: {0}>,Form dismissal error: {0},Error al descartar el formulario: {0},フォームを閉じる際のエラー: {0},Erro ao descartar formulário: {0},关闭表单错误：{0}
+<!MissingKey:53:Banner>,Banner,Banner,バナー,Banner,横幅
+<!MissingKey:54:Ad closed callback triggered>,Ad closed callback triggered,Callback de cierre del anuncio activado,広告を閉じるコールバックがトリガーされました,Callback de fechado do anúncio acionado,触发了广告关闭回调
+<!MissingKey:55:CUSTOM>,CUSTOM,PERSONALIZADO,カスタム,CUSTOMIZADO,自定义
+<!MissingKey:56:APP OPEN CONTROLS>,APP OPEN CONTROLS,CONTROLES DE APP OPEN,アプリ起動時コントロール,CONTROLES DE APP OPEN,开屏广告控制
+<!MissingKey:57:MobileAds initialization complete>,MobileAds initialization complete,Inicialización de MobileAds completada,MobileAds の初期化が完了しました,Inicialização do MobileAds concluída,MobileAds 初始化完成
+<!MissingKey:58:REWARDED CONTROLS>,REWARDED CONTROLS,CONTROLES DE RECOMPENSADO,リワードコントロール,CONTROLES DE REWARDED,激励广告控制
+<!MissingKey:59:Showing rewarded ad...>,Showing rewarded ad...,Mostrando anuncio recompensado...,リワード広告を表示中...,Mostrando anúncio premiado...,正在展示激励广告...
+<!MissingKey:60:Anchored Adaptive>,Anchored Adaptive,Adaptativo Anclado,アンカー付きアダプティブ,Adaptativo Ancorado,锚定自适应
+<!MissingKey:61:Top Right>,Top Right,Superior Derecha,右上,Superior Direita,右上角
+<!MissingKey:62:Set iOS App Pause On Background>,Set iOS App Pause On Background,Pausar App iOS en Segundo Plano,iOS アプリのバックグラウンド一時停止を設定,Pausar App iOS em Segundo Plano,设置 iOS 应用在后台暂停
+<!MissingKey:63:Showing app open ad...>,Showing app open ad...,Mostrando anuncio de apertura de app...,アプリ起動時広告を表示中...,Mostrando anúncio de abertura de app...,正在展示开屏广告...
+<!MissingKey:64:Rewarded Interstitial>,Rewarded Interstitial,Intersticial Recompensado,リワードインタースティシャル,Intersticial Premiado,激励插屏
+<!MissingKey:65:PRESET POSITIONS>,PRESET POSITIONS,POSICIONES PREESTABLECIDAS,プリセット位置,POSIÇÕES PRÉ-DEFINIDAS,预设位置
+<!MissingKey:66:Load Background>,Load Background,Cargar en Segundo Plano,バックグラウンドでロード,Carregar Segundo Plano,后台加载
+<!MissingKey:67:REWARDED INTERSTITIAL CONTROLS>,REWARDED INTERSTITIAL CONTROLS,CONTROLES DE INTERSTICIAL RECOMPENSADO,リワードインタースティシャルコントロール,CONTROLES DE REWARDED INTERSTITIAL,激励插屏广告控制
+<!MissingKey:68:Setting iOS App Pause on Background: {0}>,Setting iOS App Pause on Background: {0},Definiendo Pausa de la App de iOS en Segundo Plano: {0},iOSアプリのバックグラウンド一時停止を設定中: {0},Definindo Pausa do App iOS em Segundo Plano: {0},正在设置 iOS 应用在后台暂停：{0}
+<!MissingKey:69:Requesting collapsible banner ({0})>,Requesting collapsible banner ({0}),Solicitando banner contraíble ({0}),折りたたみ可能バナーをリクエスト中 ({0}),Solicitando banner recolhível ({0}),正在请求可折叠横幅 ({0})
+<!MissingKey:70:Show>,Show,Mostrar,表示,Mostrar,显示
+<!MissingKey:71:BANNER CONTROLS>,BANNER CONTROLS,CONTROLES DE BANNER,バナーコントロール,CONTROLES DE BANNER,横幅广告控制
+<!MissingKey:72:Left>,Left,Izquierda,左,Esquerda,左侧
+<!MissingKey:73:Ad dismissed>,Ad dismissed,Anuncio descartado,広告が閉じられました,Anúncio descartado,广告已关闭
+<!MissingKey:74:Banner shown>,Banner shown,Banner mostrado,バナーが表示されました,Banner mostrado,横幅已展示
+<!MissingKey:75:Ad paid: {0} {1} (precision: {2} source: {3})>,Ad paid: {0} {1} (precision: {2} source: {3}),Anuncio pagado: {0} {1} (precisión: {2} fuente: {3}),広告の支払い: {0} {1} (精度: {2} ソース: {3}),Anúncio pago: {0} {1} (precisão: {2} fonte: {3}),广告已支付：{0} {1} (精度: {2} 来源: {3})
+<!MissingKey:76:Loading banner ({0}){1}{2}...>,Loading banner ({0}){1}{2}...,Cargando banner ({0}){1}{2}...,バナーをロード中 ({0}){1}{2}...,Carregando banner ({0}){1}{2}...,正在加载横幅广告 ({0}){1}{2}...
+<!MissingKey:77:Setting ad volume: {0}>,Setting ad volume: {0},Definiendo volumen del anuncio: {0},広告の音量を設定中: {0},Definindo volume do anúncio: {0},设置广告音量：{0}
+<!MissingKey:78:Bottom Right>,Bottom Right,Inferior Derecha,右下,Inferior Direita,右下角
+<!MissingKey:79:Muting music: {0}>,Muting music: {0},Silenciando música: {0},音楽をミュート中: {0},Silenciando música: {0},静音音乐：{0}
+<!MissingKey:80:MEDIUM_RECTANGLE (300x250)>,MEDIUM_RECTANGLE (300x250),RECTÁNGULO MEDIO (300x250),MEDIUM_RECTANGLE (300x250),RETÂNGULO MÉDIO (300x250),MEDIUM_RECTANGLE (300x250)
+<!MissingKey:81:Load>,Load,Cargar,ロード,Carregar,加载
+<!MissingKey:82:None>,None,Ninguno,なし,Nenhum,无
+<!MissingKey:83: - Response ID: {0}>, - Response ID: {0}, - ID de la Respuesta: {0}, - レスポンスID: {0}, - ID da Resposta: {0}, - 响应 ID：{0}
+<!MissingKey:84:Privacy options form dismissal error: {0}>,Privacy options form dismissal error: {0},Error al descartar el formulario de opciones de privacidad: {0},プライバシーオプションフォームを閉じる際のエラー: {0},Erro ao descartar formulário de opções de privacidade: {0},关闭隐私选项表单时出错：{0}
+<!MissingKey:85:Loading rewarded interstitial...>,Loading rewarded interstitial...,Cargando intersticial recompensado...,リワードインタースティシャルをロード中...,Carregando interstitial premiado...,正在加载激励插屏广告...
+<!MissingKey:86:Ad loaded successfully (UID: {0})>,Ad loaded successfully (UID: {0}),Anuncio cargado con éxito (UID: {0}),広告が正常にロードされました (UID: {0}),Anúncio carregado com sucesso (UID: {0}),广告加载成功 (UID: {0})
+<!MissingKey:87:Banner hidden>,Banner hidden,Banner oculto,バナーが非表示になりました,Banner escondido,横幅已隐藏
+"<!MissingKey:88:Consent REQUIRED, showing form...>","Consent REQUIRED, showing form...","Consentimiento REQUERIDO, mostrando formulario...",同意が必要です、フォームを表示中...,"Consentimento NECESSÁRIO, mostrando formulário...",需要同意，正在显示表单...
+<!MissingKey:89:Ad closed (destroyed)>,Ad closed (destroyed),Anuncio cerrado (destruido),広告が閉じられました（破棄）,Anúncio fechado (destruído),广告已关闭（销毁）
+<!MissingKey:90:Ad destroyed>,Ad destroyed,Anuncio destruido,広告が破棄されました,Anúncio destruído,广告已销毁
+<!MissingKey:91:Destroy>,Destroy,Destruir,破棄,Destruir,销毁
+<!MissingKey:92:Form loaded successfully>,Form loaded successfully,Formulario cargado con éxito,フォームが正常にロードされました,Formulário carregado com sucesso,表单加载成功
+<!MissingKey:93: in background>, in background, en segundo plano, バックグラウンド, em segundo plano, 在后台
+<!MissingKey:94:Privacy options form dismissed successfully>,Privacy options form dismissed successfully,Formulario de opciones de privacidad descartado con éxito,プライバシーオプションフォームが正常に閉じられました,Formulário de opções de privacidade descartado com sucesso,成功关闭隐私选项表单
+<!MissingKey:95:--- LOGS START --->,--- LOGS START ---,--- INICIO DE REGISTROS ---,--- ログ開始 ---,--- INÍCIO DOS LOGS ---,--- 日志开始 ---
+<!MissingKey:96:Ad loaded successfully>,Ad loaded successfully,Anuncio cargado con éxito,広告が正常にロードされました,Anúncio carregado com sucesso,广告加载成功
+<!MissingKey:97:Showing interstitial ad...>,Showing interstitial ad...,Mostrando anuncio intersticial...,インタースティシャル広告を表示中...,Mostrando anúncio interstitial...,正在展示插屏广告...
+<!MissingKey:98:W: {0} H: {1} | Pixels: {2}x{3}>,W: {0} H: {1} | Pixels: {2}x{3},A: {0} Al: {1} | Píxeles: {2}x{3},幅: {0} 高さ: {1} | ピクセル: {2}x{3},L: {0} A: {1} | Pixels: {2}x{3},宽: {0} 高: {1} | 像素: {2}x{3}
+<!MissingKey:99: - Adapter: {0}>, - Adapter: {0}, - Adaptador: {0}, - アダプター: {0}, - Adaptador: {0}, - 适配器：{0}
+<!MissingKey:100:[{0}] State: {1} | Latency: {2}ms | Desc: {3}>,[{0}] State: {1} | Latency: {2}ms | Desc: {3},[{0}] Estado: {1} | Latencia: {2}ms | Desc: {3},[{0}] 状態: {1} | レイテンシ: {2}ms | 説明: {3},[{0}] Estado: {1} | Latência: {2}ms | Desc: {3},[{0}] 状态: {1} | 延迟: {2}ms | 描述: {3}
+<!MissingKey:101:LEADERBOARD (728x90)>,LEADERBOARD (728x90),TABLA DE CLASIFICACIÓN (728x90),LEADERBOARD (728x90),TABELA DE CLASSIFICAÇÃO (728x90),LEADERBOARD (728x90)
+<!MissingKey:102:Ad Volume>,Ad Volume,Volumen del Anuncio,広告の音量,Volume do Anúncio,广告音量
+<!MissingKey:103:Position updated>,Position updated,Posición actualizada,位置が更新されました,Posição atualizada,位置已更新
+<!MissingKey:104:NATIVE CONTROLS>,NATIVE CONTROLS,CONTROLES DE NATIVO,ネイティブコントロール,CONTROLES DE NATIVE,原生广告控制
+<!MissingKey:105:TEMPLATE STYLE>,TEMPLATE STYLE,ESTILO DE PLANTILLA,テンプレートスタイル,ESTILO DO MODELO,模板样式
+<!MissingKey:106:Reset Consent Information>,Reset Consent Information,Restablecer Información de Consentimiento,同意情報をリセット,Redefinir Informações de Consentimento,重置同意信息
+<!MissingKey:107:Reward earned: {0} {1}>,Reward earned: {0} {1},Recompensa ganada: {0} {1},リワードを獲得しました: {0} {1},Recompensa ganha: {0} {1},获得奖励：{0} {1}
+<!MissingKey:108:Showing privacy options form...>,Showing privacy options form...,Mostrando formulario de opciones de privacidad...,プライバシーオプションフォームを表示中...,Mostrando formulário de opções de privacidade...,正在展示隐私选项表单...
+<!MissingKey:109:AdMob Plugin (GDScript)>,AdMob Plugin (GDScript),Plugin AdMob (GDScript),AdMob プラグイン (GDScript),Plugin AdMob (GDScript),AdMob 插件 (GDScript)
+<!MissingKey:110:Small>,Small,Pequeño,小,Pequeno,小
+<!MissingKey:111:LARGE_BANNER (320x100)>,LARGE_BANNER (320x100),BANNER GRANDE (320x100),LARGE_BANNER (320x100),BANNER GRANDE (320x100),LARGE_BANNER (320x100)
+<!MissingKey:112: (collapsible)>, (collapsible), (contraíble), (折りたたみ可能), (recolhível), (可折叠)
+"<!MissingKey:113:Consent form available, loading...>","Consent form available, loading...","Formulario de consentimiento disponible, cargando...",同意フォームが利用可能です、ロード中...,"Formulário de consentimento disponível, carregando...",同意表单可用，正在加载...
+<!MissingKey:114:Consent info updated successfully>,Consent info updated successfully,Información de consentimiento actualizada con éxito,同意情報が正常に更新されました,Informações de consentimento atualizadas com sucesso,同意信息更新成功
+<!MissingKey:115:Rewarded>,Rewarded,Recompensado,リワード,Premiado,激励
+<!MissingKey:116:Get Size>,Get Size,Obtener Tamaño,サイズを取得,Obter Tamanho,获取尺寸
+<!MissingKey:117:Get Consent Status>,Get Consent Status,Obtener Estado de Consentimiento,同意ステータスを取得,Obter Status de Consentimento,获取同意状态
+<!MissingKey:118:Button Text:>,Button Text:,Texto del Botón:,ボタンのテキスト:,Texto do Botão:,按钮文本：
+<!MissingKey:119:AD SIZE>,AD SIZE,TAMAÑO DEL ANUNCIO,広告サイズ,TAMANHO DO ANÚNCIO,广告尺寸
+<!MissingKey:120:Loading interstitial...>,Loading interstitial...,Cargando intersticial...,インタースティシャルをロード中...,Carregando interstitial...,正在加载插屏广告...
+<!MissingKey:121:Main initialized>,Main initialized,Main inicializado,Main が初期化されました,Main inicializado,Main 已初始化
+<!MissingKey:122:Native>,Native,Nativo,ネイティブ,Nativo,原生
+<!MissingKey:123:S U P P O R T   T H E   P R O J E C T>,S U P P O R T   T H E   P R O J E C T,A P O Y A   E L   P R O Y E C T O,プ  ロ  ジ  ェ  ク  ト  を  支  援  す  る,A P O I E   O   P R O J E T O,支   持   本   项   目
+<!MissingKey:124:App Open>,App Open,App Open,アプリ起動時,App Open,开屏
+<!MissingKey:125:NATIVE OVERLAY CONTROLS>,NATIVE OVERLAY CONTROLS,CONTROLES DE SUPERPOSICIÓN NATIVA,ネイティブオーバーレイコントロール,CONTROLES DE SOBREPOSIÇÃO NATIVA,原生覆盖控制
+<!MissingKey:126:Medium>,Medium,Medio,中,Médio,中
+<!MissingKey:127:Ad opened>,Ad opened,Anuncio abierto,広告が開かれました,Anúncio aberto,广告已打开
+<!MissingKey:128:CUSTOM POSITION (XY)>,CUSTOM POSITION (XY),POSICIÓN PERSONALIZADA (XY),カスタム位置 (XY),POSIÇÃO CUSTOMIZADA (XY),自定义位置 (XY)
+<!MissingKey:129:Default (None)>,Default (None),Por defecto (Ninguno),デフォルト (なし),Padrão (Nenhum),默认（无）
+<!MissingKey:130:UMP>,UMP,UMP,UMP,UMP,UMP
+<!MissingKey:131:COLOR CUSTOMIZATION>,COLOR CUSTOMIZATION,PERSONALIZACIÓN DE COLORES,色のカスタマイズ,CUSTOMIZAÇÃO DE CORES,颜色自定义
+<!MissingKey:132:Native shown>,Native shown,Nativo mostrado,ネイティブが表示されました,Nativo mostrado,原生广告已展示
+<!MissingKey:133: (video)>, (video), (video), (動画), (vídeo), (视频)
+<!MissingKey:134:Bottom>,Bottom,Inferior,下,Inferior,底部
+<!MissingKey:135:Muting ads: {0}>,Muting ads: {0},Silenciando anuncios: {0},広告をミュート中: {0},Silenciando anúncios: {0},静音广告：{0}

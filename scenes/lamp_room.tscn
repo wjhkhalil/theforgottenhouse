@@ -1,160 +1,213 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/room_level.gd" id="1_room"]
-[ext_resource type="Resource" path="res://resources/levels/lamp_room_level.tres" id="2_level"]
-[ext_resource type="Script" path="res://scripts/game_manager.gd" id="3_manager"]
-[ext_resource type="Script" path="res://scripts/lamp_room_art.gd" id="4_art"]
-[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="5_object"]
-[ext_resource type="Resource" path="res://resources/objects/lens_cloth.tres" id="6_lens_cloth"]
-[ext_resource type="Resource" path="res://resources/objects/lamp_mantle.tres" id="7_lamp_mantle"]
-[ext_resource type="Resource" path="res://resources/objects/telegram_form.tres" id="8_telegram_form"]
-[ext_resource type="Resource" path="res://resources/objects/postcard.tres" id="9_postcard"]
-[ext_resource type="Resource" path="res://resources/objects/pencil_sketch.tres" id="10_pencil_sketch"]
-[ext_resource type="Resource" path="res://resources/objects/newspaper_page.tres" id="11_newspaper_page"]
-[ext_resource type="Resource" path="res://resources/objects/oil_funnel.tres" id="12_oil_funnel"]
-[ext_resource type="Resource" path="res://resources/objects/binoculars.tres" id="13_binoculars"]
-[ext_resource type="Resource" path="res://resources/objects/radio_valve.tres" id="14_radio_valve"]
-[ext_resource type="Resource" path="res://resources/objects/bell_hammer.tres" id="15_bell_hammer"]
-[ext_resource type="Resource" path="res://resources/objects/tobacco_tin.tres" id="16_tobacco_tin"]
-[ext_resource type="Resource" path="res://resources/objects/rosary.tres" id="17_rosary"]
-[ext_resource type="Resource" path="res://resources/objects/ferry_ticket.tres" id="18_ferry_ticket"]
-[ext_resource type="Resource" path="res://resources/objects/wind_gauge.tres" id="19_wind_gauge"]
-[ext_resource type="Resource" path="res://resources/objects/chapel_key.tres" id="20_chapel_key"]
-[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="21_container"]
-[ext_resource type="Script" path="res://scripts/wind_gusts.gd" id="22_wind"]
-[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="23_hint"]
-[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="24_hud"]
-[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="25_note"]
-[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="26_victory"]
-[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="27_pause"]
-[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="28_letter"]
-[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="29_keypad"]
+[ext_resource type="Script" uid="uid://b2pu1pbhd6ndx" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/levels/lamp_room_level.tres" id="2"]
+[ext_resource type="Script" uid="uid://cb22fjf6wxh6a" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" uid="uid://dgcw647p01sbn" path="res://scripts/lamp_room_art.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://bb17aypajdkeh" path="res://assets/backgrounds/lamp_room_window_mask_v1.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://car1k8eqlll3l" path="res://assets/backgrounds/lamp_room_background_v2.png" id="6"]
+[ext_resource type="Script" uid="uid://cgig6x6dnu8uh" path="res://scripts/clue_mark.gd" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="8"]
+[ext_resource type="Resource" path="res://resources/objects/telegram_form.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/objects/postcard.tres" id="10"]
+[ext_resource type="Resource" path="res://resources/objects/pencil_sketch.tres" id="11"]
+[ext_resource type="Resource" path="res://resources/objects/newspaper_page.tres" id="12"]
+[ext_resource type="Resource" path="res://resources/objects/ferry_ticket.tres" id="13"]
+[ext_resource type="Resource" path="res://resources/objects/lamp_mantle.tres" id="14"]
+[ext_resource type="Resource" path="res://resources/objects/binoculars.tres" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/wind_gauge.tres" id="16"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="17"]
+[ext_resource type="Texture2D" uid="uid://dnbacq7nbod4r" path="res://assets/objects/lamp_room_lens_cupboard_closed_v1.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://ch2l1oaybiwe0" path="res://assets/objects/lamp_room_lens_cupboard_open_v1.png" id="19"]
+[ext_resource type="Resource" path="res://resources/objects/lens_cloth.tres" id="20"]
+[ext_resource type="Texture2D" uid="uid://cq7m2qoojnyss" path="res://assets/objects/lamp_room_desk_drawer_closed_v2.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://dir08xh4sexf0" path="res://assets/objects/lamp_room_desk_drawer_open_v2.png" id="22"]
+[ext_resource type="Resource" path="res://resources/objects/tobacco_tin.tres" id="23"]
+[ext_resource type="Texture2D" uid="uid://brbad8hn56nle" path="res://assets/objects/lamp_room_radio_cabinet_closed_v1.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://dqgv7x6dd6deg" path="res://assets/objects/lamp_room_radio_cabinet_open_v1.png" id="25"]
+[ext_resource type="Resource" path="res://resources/objects/radio_valve.tres" id="26"]
+[ext_resource type="Texture2D" uid="uid://7e3w4i4xmnwy" path="res://assets/objects/lamp_room_rope_basket_closed_v1.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://csig5fxdbvh2k" path="res://assets/objects/lamp_room_rope_basket_open_v1.png" id="28"]
+[ext_resource type="Resource" path="res://resources/objects/bell_hammer.tres" id="29"]
+[ext_resource type="Texture2D" uid="uid://qiesiwk6mc6f" path="res://assets/objects/lamp_room_oil_locker_closed_v1.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://djhnlspw6i7w1" path="res://assets/objects/lamp_room_oil_locker_open_v1.png" id="31"]
+[ext_resource type="Resource" path="res://resources/objects/oil_funnel.tres" id="32"]
+[ext_resource type="Texture2D" uid="uid://cnnba7rln8nlb" path="res://assets/objects/lamp_room_writing_box_closed_v1.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://b6kwe0pustvt2" path="res://assets/objects/lamp_room_writing_box_open_v1.png" id="34"]
+[ext_resource type="Resource" path="res://resources/objects/rosary.tres" id="35"]
+[ext_resource type="Texture2D" uid="uid://dpehlr72qydxi" path="res://assets/objects/lamp_room_sea_chest_closed_v1.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://fclrxp30pf07" path="res://assets/objects/lamp_room_sea_chest_open_v1.png" id="37"]
+[ext_resource type="Resource" path="res://resources/objects/chapel_key.tres" id="38"]
+[ext_resource type="Script" uid="uid://dajlrpqwamu1i" path="res://scripts/wind_gusts.gd" id="39"]
+[ext_resource type="Script" uid="uid://258v0ma1f4hl" path="res://scripts/hint_highlight.gd" id="40"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="41"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="42"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="43"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="44"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="45"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="46"]
 
-[node name="LampRoom" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
-script = ExtResource("1_room")
-level_data = ExtResource("2_level")
+[node name="LampRoom" type="Node2D" unique_id=334222891 node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("1")
+level_data = ExtResource("2")
 keypad_lock = NodePath("KeypadLock")
 
-[node name="GameManager" type="Node" parent="."]
+[node name="GameManager" type="Node" parent="." unique_id=2113206808]
 unique_name_in_owner = true
-script = ExtResource("3_manager")
+script = ExtResource("3")
 
-[node name="RoomBackground" type="Node2D" parent="."]
-script = ExtResource("4_art")
+[node name="RoomBackground" type="Node2D" parent="." unique_id=266080703]
+script = ExtResource("4")
+window_mask = ExtResource("5")
+replacement_texture = ExtResource("6")
 
-[node name="HiddenObjects" type="Node2D" parent="."]
+[node name="FerryBoard" type="Node2D" parent="." unique_id=513254699]
+position = Vector2(846, 414)
+script = ExtResource("7")
+lines = PackedStringArray("ISLAND FERRY", "sails daily", "06:40")
+sizes = PackedInt32Array(12, 9, 22)
+ink = Color(0.95, 0.86, 0.6, 0.9)
+carved = true
+
+[node name="HiddenObjects" type="Node2D" parent="." unique_id=1532524518]
 unique_name_in_owner = true
 
-[node name="TelegramForm" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(262, 450)
-rotation = 0.2
-scale = Vector2(0.62, 0.62)
-data = ExtResource("8_telegram_form")
-
-[node name="Postcard" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(170, 600)
-rotation = -0.3
-scale = Vector2(0.62, 0.62)
-data = ExtResource("9_postcard")
-
-[node name="PencilSketch" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(780, 300)
+[node name="TelegramForm" parent="HiddenObjects" unique_id=380537393 instance=ExtResource("8")]
+modulate = Color(0.8, 0.74, 0.62, 1)
+position = Vector2(400, 425)
 rotation = 0.15
-scale = Vector2(0.58, 0.58)
-data = ExtResource("10_pencil_sketch")
+data = ExtResource("9")
+texture_scale = Vector2(0.1439, 0.0979)
 
-[node name="NewspaperPage" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(450, 640)
+[node name="Postcard" parent="HiddenObjects" unique_id=1555360161 instance=ExtResource("8")]
+modulate = Color(0.8, 0.74, 0.62, 1)
+position = Vector2(170, 625)
+rotation = -0.3
+data = ExtResource("10")
+texture_scale = Vector2(0.1742, 0.1185)
+
+[node name="PencilSketch" parent="HiddenObjects" unique_id=1879310258 instance=ExtResource("8")]
+modulate = Color(0.8, 0.74, 0.62, 1)
+position = Vector2(480, 565)
+rotation = 0.2
+data = ExtResource("11")
+texture_scale = Vector2(0.1818, 0.1236)
+
+[node name="NewspaperPage" parent="HiddenObjects" unique_id=1914252700 instance=ExtResource("8")]
+modulate = Color(0.8, 0.74, 0.62, 1)
+position = Vector2(450, 655)
 rotation = 0.35
-scale = Vector2(0.62, 0.62)
-data = ExtResource("11_newspaper_page")
+data = ExtResource("12")
+texture_scale = Vector2(0.2045, 0.1391)
 
-[node name="FerryTicket" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(960, 660)
+[node name="FerryTicket" parent="HiddenObjects" unique_id=89211523 instance=ExtResource("8")]
+modulate = Color(0.8, 0.74, 0.62, 1)
+position = Vector2(950, 680)
 rotation = -0.4
-scale = Vector2(0.6, 0.6)
-data = ExtResource("18_ferry_ticket")
+data = ExtResource("13")
+texture_scale = Vector2(0.1439, 0.0979)
 
-[node name="LampMantle" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(676, 545)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("7_lamp_mantle")
+[node name="LampMantle" parent="HiddenObjects" unique_id=772371446 instance=ExtResource("8")]
+modulate = Color(0.86, 0.8, 0.68, 1)
+position = Vector2(588, 536)
+data = ExtResource("14")
+texture_scale = Vector2(0.1136, 0.1136)
 
-[node name="Binoculars" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(820, 341)
-rotation = 0.08
-scale = Vector2(0.55, 0.55)
-data = ExtResource("13_binoculars")
+[node name="Binoculars" parent="HiddenObjects" unique_id=433659044 instance=ExtResource("8")]
+position = Vector2(880, 385)
+data = ExtResource("15")
+texture_scale = Vector2(0.1818, 0.1818)
 
-[node name="WindGauge" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(120, 400)
-rotation = -0.12
-scale = Vector2(0.6, 0.6)
-data = ExtResource("19_wind_gauge")
+[node name="WindGauge" parent="HiddenObjects" unique_id=1825231729 instance=ExtResource("8")]
+position = Vector2(270, 369)
+data = ExtResource("16")
+texture_scale = Vector2(0.2121, 0.2121)
 
-[node name="LensCupboard" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_container")]
-position = Vector2(445, 402)
+[node name="LensCupboard" parent="HiddenObjects" unique_id=272395671 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(497, 447)
+scale = Vector2(0.1623, 0.1623)
 container_id = &"lens_cupboard"
 contents = NodePath("../LensCloth")
 open_title = "The little iron cupboard creaks open..."
 open_message = "Spare wicks, a tin of polish, and a folded chamois cloth."
 style = 3
 tint = Color(0.3, 0.38, 0.35, 1)
-size = Vector2(54, 56)
+size = Vector2(351.258, 332.771)
+closed_texture = ExtResource("18")
+open_texture = ExtResource("19")
 
-[node name="LensCloth" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(445, 398)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("6_lens_cloth")
+[node name="LensCloth" parent="HiddenObjects" unique_id=530741680 instance=ExtResource("8")]
+position = Vector2(498, 455)
+data = ExtResource("20")
+texture_scale = Vector2(0.0985, 0.0985)
 
-[node name="DeskDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_container")]
-position = Vector2(256, 489)
+[node name="DeskDrawer" parent="HiddenObjects" unique_id=1835405913 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+self_modulate = Color(0.968, 1, 1.143, 1)
+position = Vector2(305.2, 444.7)
+rotation = -0.06
+scale = Vector2(0.3325, 0.3325)
 container_id = &"desk_drawer"
 contents = NodePath("../TobaccoTin")
 open_title = "The desk drawer sticks, then slides out..."
 open_message = "Pencils, string, a pipe, and a flat red tin."
 style = 4
 tint = Color(0.44, 0.3, 0.18, 1)
-size = Vector2(100, 26)
+size = Vector2(363.935, 153.394)
+closed_texture = ExtResource("21")
+open_texture = ExtResource("22")
 
-[node name="TobaccoTin" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(256, 484)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("16_tobacco_tin")
+[node name="TobaccoTin" parent="HiddenObjects" unique_id=2008653994 instance=ExtResource("8")]
+position = Vector2(334, 445)
+rotation = 0.1
+data = ExtResource("23")
+texture_scale = Vector2(0.1136, 0.1136)
 
-[node name="RadioCabinet" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_container")]
-position = Vector2(360, 434)
+[node name="RadioCabinet" parent="HiddenObjects" unique_id=886251079 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+self_modulate = Color(0.5, 0.47, 0.48, 1)
+position = Vector2(116.5, 561)
+rotation = -0.19
+scale = Vector2(0.18, 0.18)
+skew = 0.19
 container_id = &"radio_cabinet"
 contents = NodePath("../RadioValve")
 open_title = "You open the cabinet under the radio..."
 open_message = "Batteries, a coil of wire and a spare glass valve."
 style = 3
 tint = Color(0.34, 0.21, 0.12, 1)
-size = Vector2(70, 40)
+size = Vector2(314.232, 230.702)
+closed_texture = ExtResource("24")
+open_texture = ExtResource("25")
+floor_shadow = 0.7
 
-[node name="RadioValve" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(360, 430)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("14_radio_valve")
+[node name="RadioValve" parent="HiddenObjects" unique_id=398223854 instance=ExtResource("8")]
+position = Vector2(116.5, 565)
+rotation = -0.19
+skew = 0.19
+data = ExtResource("26")
+texture_scale = Vector2(0.082, 0.082)
 
-[node name="RopeBasket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_container")]
-position = Vector2(870, 602)
+[node name="RopeBasket" parent="HiddenObjects" unique_id=839267111 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(925.1, 560.5)
+scale = Vector2(0.2551, 0.2551)
 container_id = &"rope_basket"
 contents = NodePath("../BellHammer")
 open_title = "You lift the lid of the rope basket..."
 open_message = "Under the coils of rope lies the fog bell's hammer."
 style = 6
 tint = Color(0.55, 0.45, 0.28, 1)
-size = Vector2(64, 46)
+size = Vector2(317.515, 231.277)
+closed_texture = ExtResource("27")
+open_texture = ExtResource("28")
 
-[node name="BellHammer" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(870, 596)
+[node name="BellHammer" parent="HiddenObjects" unique_id=928630579 instance=ExtResource("8")]
+position = Vector2(915, 562)
 rotation = -0.2
-scale = Vector2(0.6, 0.6)
-data = ExtResource("15_bell_hammer")
+data = ExtResource("29")
+texture_scale = Vector2(0.1894, 0.1894)
 
-[node name="OilLocker" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("21_container")]
-position = Vector2(948, 458)
+[node name="OilLocker" parent="HiddenObjects" unique_id=634308857 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(788.1, 477.8)
+scale = Vector2(0.2953, 0.2953)
 container_id = &"oil_locker"
 contents = NodePath("../OilFunnel")
 open_title = "Clang! The hammer knocks the rusty latch free..."
@@ -164,15 +217,18 @@ locked_title = "The oil locker is rusted shut."
 locked_message = "The latch has rusted solid in the salt air. A sharp knock with something heavy might free it."
 style = 3
 tint = Color(0.5, 0.2, 0.15, 1)
-size = Vector2(66, 96)
+size = Vector2(193.029, 321.715)
+closed_texture = ExtResource("30")
+open_texture = ExtResource("31")
 
-[node name="OilFunnel" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(948, 452)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("12_oil_funnel")
+[node name="OilFunnel" parent="HiddenObjects" unique_id=600604060 instance=ExtResource("8")]
+position = Vector2(790, 505)
+data = ExtResource("32")
+texture_scale = Vector2(0.1136, 0.1136)
 
-[node name="WritingBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("21_container")]
-position = Vector2(180, 441)
+[node name="WritingBox" parent="HiddenObjects" unique_id=640668782 node_paths=PackedStringArray("contents") instance=ExtResource("17")]
+position = Vector2(202.1, 407)
+scale = Vector2(0.1953, 0.1953)
 container_id = &"writing_box"
 contents = NodePath("../Rosary")
 open_title = "The four wheels click into place..."
@@ -186,15 +242,18 @@ code_hint_first_after = 8
 code_hint_second_after = 11
 style = 7
 tint = Color(0.36, 0.22, 0.14, 1)
-size = Vector2(60, 28)
+size = Vector2(322.543, 250.867)
+closed_texture = ExtResource("33")
+open_texture = ExtResource("34")
 
-[node name="Rosary" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(180, 436)
-scale = Vector2(0.55, 0.55)
-data = ExtResource("17_rosary")
+[node name="Rosary" parent="HiddenObjects" unique_id=1585302612 instance=ExtResource("8")]
+position = Vector2(205, 420)
+data = ExtResource("35")
+texture_scale = Vector2(0.1136, 0.1136)
 
-[node name="SeaChest" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("21_container")]
-position = Vector2(735, 655)
+[node name="SeaChest" parent="HiddenObjects" unique_id=1124665120 node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("17")]
+position = Vector2(799.8, 637.6)
+scale = Vector2(0.4274, 0.4274)
 container_id = &"sea_chest"
 contents = NodePath("../ChapelKey")
 open_title = "The tiny brass key turns..."
@@ -202,43 +261,44 @@ open_message = "Agnes's sea chest opens. On top of her Sunday coat lies a big ir
 required_object = NodePath("../Rosary")
 locked_title = "Agnes's sea chest is locked."
 locked_message = "A small brass padlock holds it shut. Agnes must have kept the key somewhere close to her heart."
-style = 0
-tint = Color(0.42, 0.29, 0.2, 1)
-size = Vector2(112, 58)
+size = Vector2(322.847, 229.268)
+closed_texture = ExtResource("36")
+open_texture = ExtResource("37")
 
-[node name="ChapelKey" parent="HiddenObjects" instance=ExtResource("5_object")]
-position = Vector2(735, 649)
-scale = Vector2(0.6, 0.6)
-data = ExtResource("20_chapel_key")
+[node name="ChapelKey" parent="HiddenObjects" unique_id=1756316212 instance=ExtResource("8")]
+position = Vector2(800, 640)
+data = ExtResource("38")
+texture_scale = Vector2(0.1742, 0.1742)
 
-[node name="WindGusts" type="Node2D" parent="."]
-script = ExtResource("22_wind")
-papers = Array[NodePath]([NodePath("../HiddenObjects/TelegramForm"), NodePath("../HiddenObjects/Postcard"), NodePath("../HiddenObjects/PencilSketch"), NodePath("../HiddenObjects/NewspaperPage"), NodePath("../HiddenObjects/FerryTicket")])
-landing_spots = PackedVector2Array(262, 450, 170, 600, 780, 300, 450, 640, 960, 660, 330, 610, 610, 690, 440, 320, 790, 480, 130, 520, 870, 480)
-broken_pane = Rect2(14, 62, 150, 134)
+[node name="WindGusts" type="Node2D" parent="." unique_id=859660834]
+script = ExtResource("39")
+papers = [NodePath("../HiddenObjects/TelegramForm"), NodePath("../HiddenObjects/Postcard"), NodePath("../HiddenObjects/PencilSketch"), NodePath("../HiddenObjects/NewspaperPage"), NodePath("../HiddenObjects/FerryTicket")]
+landing_spots = PackedVector2Array(400, 424, 170, 625, 480, 565, 450, 655, 950, 680, 330, 590, 590, 625, 620, 695, 690, 600, 250, 690, 360, 700)
+broken_pane = Rect2(46, 42, 107, 123)
 
-[node name="RoomForeground" type="Node2D" parent="."]
-script = ExtResource("4_art")
+[node name="RoomForeground" type="Node2D" parent="." unique_id=1221967399]
+visible = false
+script = ExtResource("4")
 layer = 1
 
-[node name="HintHighlight" type="Node2D" parent="."]
+[node name="HintHighlight" type="Node2D" parent="." unique_id=594682892]
 unique_name_in_owner = true
 visible = false
-script = ExtResource("23_hint")
+script = ExtResource("40")
 
-[node name="HUD" parent="." instance=ExtResource("24_hud")]
+[node name="HUD" parent="." unique_id=996738657 instance=ExtResource("41")]
 unique_name_in_owner = true
 
-[node name="Notification" parent="." instance=ExtResource("25_note")]
+[node name="Notification" parent="." unique_id=1712800669 instance=ExtResource("42")]
 unique_name_in_owner = true
 
-[node name="VictoryScreen" parent="." instance=ExtResource("26_victory")]
+[node name="VictoryScreen" parent="." unique_id=1732578113 instance=ExtResource("43")]
 unique_name_in_owner = true
 
-[node name="PauseMenu" parent="." instance=ExtResource("27_pause")]
+[node name="PauseMenu" parent="." unique_id=1943529095 instance=ExtResource("44")]
 unique_name_in_owner = true
 
-[node name="LetterPopup" parent="." instance=ExtResource("28_letter")]
+[node name="LetterPopup" parent="." unique_id=517325689 instance=ExtResource("45")]
 unique_name_in_owner = true
 
-[node name="KeypadLock" parent="." instance=ExtResource("29_keypad")]
+[node name="KeypadLock" parent="." unique_id=1054826913 instance=ExtResource("46")]

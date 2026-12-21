@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"sunken_boat"
 room_name = "The Sunken Boat"
 intro_message = "You dive down to the wreck of the Lady Margaret with the diving lamp. Watch the air gauge at the bottom: when it runs out you must swim up for a breath, and for a moment you can't pick anything up. Find the 13 hidden objects."

@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"loft"
 room_name = "The Loft"
 intro_message = "You climb up into the loft where Mara was kept. Bats are sleeping under the beam. Search carefully: clicking on empty spots wakes them, and while they swoop around you can't pick anything up. Find the 12 hidden objects."

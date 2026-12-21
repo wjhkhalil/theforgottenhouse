@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/tin_soldier_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"tin_soldier"
+display_name = "Tin Soldier"
+description = "A little painted tin soldier."
+collection_message = "You found a tin soldier!"
+clue_text = "He stands with his back to the snow, guarding the window. He isn't keeping something out. He is keeping it in."
+hint_text = "A tiny guard stands on the sill of the right window."
+riddle_text = ""
+placeholder_style = 315
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

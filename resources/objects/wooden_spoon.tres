@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://bmh0li6ypav2u" path="res://assets/objects/wooden_spoon_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"wooden_spoon"
 display_name = "Wooden Spoon"
 description = "A well-used wooden spoon."
@@ -12,5 +13,5 @@ clue_text = "Burnt at the tip. Mother used it every birthday, for the cake."
 hint_text = "Something that stirs hangs near the stove."
 riddle_text = "I stir the pot but never eat"
 placeholder_style = 42
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bs4hhgvxryejw" path="res://assets/objects/unburnt_file_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"unburnt_file"
+display_name = "Unburnt File"
+description = "A buff file that fell behind the grate."
+collection_message = "You found the unburnt file!"
+clue_text = "'No. 4 - real name Ivy Pell, of Sheffield. Family told: died of fever.' One of seven. It did not burn."
+hint_text = "It is behind the fire door of the boiler, inside the middle jet. The door is too hot to touch: hook it open with the rake."
+placeholder_style = 260
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
+starts_visible = false

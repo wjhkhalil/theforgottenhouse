@@ -1,16 +1,17 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://b7ndutniirwem" path="res://assets/objects/signal_whistle_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"signal_whistle"
 display_name = "Signal Whistle"
 description = "A brass signal whistle on a tarred cord."
 collection_message = "You found a signal whistle!"
 clue_text = "A lighthouse keeper's whistle. Agnes must have blown it to call for help, then dropped it in the sawdust."
 hint_text = "Look inside the sawdust bin on the floor, in front of the straw bales."
-riddle_text = ""
 placeholder_style = 127
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

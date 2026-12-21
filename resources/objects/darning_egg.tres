@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c5gciv0vmb2r1" path="res://assets/objects/darning_egg_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
+
+[resource]
+script = ExtResource("2")
+object_id = &"darning_egg"
+display_name = "Darning Egg"
+description = "A smooth wooden darning egg on a handle."
+collection_message = "You found the darning egg!"
+clue_text = "It unscrews. Inside is a folded strip of paper: 'Thank you for the note. T.'"
+hint_text = "It lies on the ironing table, near the flat iron."
+placeholder_style = 234
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

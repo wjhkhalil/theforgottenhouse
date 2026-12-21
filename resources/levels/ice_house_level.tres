@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"ice_house"
 room_name = "The Ice House"
 intro_message = "You unlock the old ice house on the far shore. Some things are frozen into blocks of ice: click a block several times to chip it open. Frost also keeps creeping back over things, so click a frosted object once to rub it clean. Find the 14 hidden objects."

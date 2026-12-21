@@ -1,16 +1,16 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://j5moso0m51ms" path="res://assets/objects/brass_compass_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"brass_compass"
 display_name = "Brass Compass"
 description = "A ship's compass, its glass cracked."
 collection_message = "You found a brass compass!"
 clue_text = "Scratched inside the lid: 'Lady Margaret, 1985'. The needle still points across the lake, toward the far shore."
 hint_text = "Look among the ropes and barrels in the middle of the jetty."
-riddle_text = ""
 placeholder_style = 65
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

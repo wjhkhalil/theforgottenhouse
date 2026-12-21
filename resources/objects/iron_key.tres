@@ -1,16 +1,17 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://c1x0503tlbg3w" path="res://assets/objects/iron_key_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"iron_key"
 display_name = "Small Iron Key"
 description = "A small iron key with a drawer tag."
 collection_message = "You found a small iron key."
 clue_text = "A paper tag reads 'Hall table'. It was hidden inside the grandfather clock."
 hint_text = "Time has stopped in the tall clock. Look inside its case."
-riddle_text = ""
 placeholder_style = 24
-is_required = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")
 starts_visible = false

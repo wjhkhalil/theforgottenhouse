@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/oven_glove_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"oven_glove"
+display_name = "Oven Glove"
+description = "A quilted oven glove, burnt at the thumb."
+collection_message = "You found the oven Glove!"
+clue_text = "'For Mother' is sewn inside, in big uneven stitches."
+hint_text = "It hangs from the brass rail on the stove, half hidden by the red cloth."
+placeholder_style = 361
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -9,3 +9,9 @@ build/
 
 # Local tool files
 .claude/
+.env
+
+# Recovery tool leftovers
+_cl_/
+.lscode/
+gdre_export.log

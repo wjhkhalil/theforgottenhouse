@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/second_skate_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"second_skate"
+display_name = "The Other Skate"
+description = "The other half of Elsie's pair of skates."
+collection_message = "You found the other skate!"
+clue_text = "The snow on the blade is melting. After all these years, something in this house has begun to change."
+hint_text = "It stands in the dark corner, just to the right of the piano."
+placeholder_style = 333
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

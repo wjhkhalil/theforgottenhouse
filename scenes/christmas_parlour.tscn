@@ -1,0 +1,162 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/christmas_parlour_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/christmas_parlour_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/power_cuts.gd" id="cuts"]
+[ext_resource type="Script" path="res://scripts/lantern_darkness.gd" id="dark"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/objects/paper_crown.tres" id="paper_crown"]
+[ext_resource type="Resource" path="res://resources/objects/nutcracker.tres" id="nutcracker"]
+[ext_resource type="Resource" path="res://resources/objects/wish_list.tres" id="wish_list"]
+[ext_resource type="Resource" path="res://resources/objects/hollis_photograph.tres" id="hollis_photograph"]
+[ext_resource type="Resource" path="res://resources/objects/gingerbread_man.tres" id="gingerbread_man"]
+[ext_resource type="Resource" path="res://resources/objects/glass_angel.tres" id="glass_angel"]
+[ext_resource type="Resource" path="res://resources/objects/toy_chest_key.tres" id="toy_chest_key"]
+[ext_resource type="Resource" path="res://resources/objects/clock_room_key.tres" id="clock_room_key"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/christmas_parlour_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/christmas_parlour_gift_box_closed_v1.png" id="GiftBox_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/christmas_parlour_gift_box_open_v1.png" id="GiftBox_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/christmas_parlour_toy_chest_closed_v1.png" id="ToyChest_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/christmas_parlour_toy_chest_open_v1.png" id="ToyChest_o"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/christmas_parlour_foreground_v1.png" id="fg"]
+
+[node name="ChristmasParlour" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="PaperCrown" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("paper_crown")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(222, 420)
+rotation = -0.14
+modulate = Color(0.66, 0.52, 0.4, 1)
+
+[node name="Nutcracker" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("nutcracker")
+position = Vector2(446, 204)
+rotation = 0
+texture_scale = Vector2(0.4, 0.4)
+
+[node name="WishList" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("wish_list")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(696, 463)
+rotation = 0.1
+modulate = Color(0.52, 0.41, 0.34, 1)
+
+[node name="HollisPhotograph" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("hollis_photograph")
+position = Vector2(642, 208)
+rotation = 0
+texture_scale = Vector2(0.4, 0.4)
+
+[node name="GingerbreadMan" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("gingerbread_man")
+position = Vector2(974, 362)
+rotation = -0.1
+texture_scale = Vector2(0.4, 0.4)
+
+[node name="GlassAngel" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("glass_angel")
+position = Vector2(212, 318)
+rotation = 0
+texture_scale = Vector2(0.4, 0.4)
+
+[node name="GiftBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"gift_box"
+contents = NodePath("../ToyChestKey")
+open_title = "You untie the ribbon..."
+open_message = "Tissue paper, and a tiny brass key."
+style = 7
+tint = Color(0.16, 0.38, 0.27, 1)
+position = Vector2(196, 578.0)
+scale = Vector2(0.4, 0.4)
+size = Vector2(240, 260)
+closed_texture = ExtResource("GiftBox_c")
+open_texture = ExtResource("GiftBox_o")
+
+[node name="ToyChestKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("toy_chest_key")
+position = Vector2(196, 596)
+rotation = 0
+texture_scale = Vector2(0.4, 0.4)
+
+[node name="ToyChest" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("container")]
+container_id = &"toy_chest"
+contents = NodePath("../ClockRoomKey")
+open_title = "The toy chest creaks open..."
+open_message = "It is empty except for one heavy brass key."
+required_object = NodePath("../ToyChestKey")
+locked_title = "The toy chest is locked."
+locked_message = "The lock is tiny. Perhaps someone wrapped the key up as a present."
+style = 7
+tint = Color(0.3, 0.42, 0.56, 1)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("ToyChest_c")
+open_texture = ExtResource("ToyChest_o")
+position = Vector2(1125, 493.2)
+size = Vector2(215, 199)
+floor_shadow = 0.9
+
+[node name="ClockRoomKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("clock_room_key")
+texture_scale = Vector2(0.4, 0.4)
+position = Vector2(1125, 500)
+rotation = 0
+modulate = Color(0.85, 0.78, 0.7, 1)
+
+[node name="RoomForeground" type="Node2D" parent="."]
+script = ExtResource("art")
+layer = 1
+replacement_texture = ExtResource("fg")
+
+[node name="PowerCuts" type="Node" parent="." node_paths=PackedStringArray("darkness_layer")]
+script = ExtResource("cuts")
+darkness_layer = NodePath("../MatchLight")
+
+[node name="MatchLight" type="Node2D" parent="."]
+script = ExtResource("dark")
+darkness = 0.92
+light_radius = 70.0
+soft_edge = 60.0
+flicker_strength = 4.0
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

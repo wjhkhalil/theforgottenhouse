@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/front_door_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"front_door_key"
+display_name = "Front Door Key"
+description = "A cold iron key with a red ribbon."
+collection_message = "You found the front door key!"
+clue_text = "The ribbon is tied in a neat bow, like a present. Someone wanted you to find this."
+hint_text = "It is frozen inside the block of ice at the foot of the wall, just left of the steps. Keep clicking the ice to break it."
+riddle_text = ""
+placeholder_style = 317
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
-[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" uid="uid://cj5a6t1xago3h" path="res://assets/objects/cracked_spectacles_v1.png" id="1"]
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="2"]
 
 [resource]
-script = ExtResource("1_data")
+script = ExtResource("2")
 object_id = &"cracked_spectacles"
 display_name = "Cracked Spectacles"
 description = "Wire-rimmed reading glasses."
@@ -11,5 +12,5 @@ collection_message = "You found a pair of cracked spectacles."
 clue_text = "One lens is freshly cracked. Eleanor never wore glasses. Someone sat up here watching the garden, and left in a hurry."
 hint_text = "Someone sat by the window, rocking slowly back and forth."
 placeholder_style = 16
-is_required = true
-starts_visible = true
+texture = ExtResource("1")
+icon_texture = ExtResource("1")

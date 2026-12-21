@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/nutcracker_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"nutcracker"
+display_name = "Nutcracker"
+description = "A wooden nutcracker with one arm."
+collection_message = "You found the nutcracker!"
+clue_text = "A label on his back: 'For Elsie, so you won't be lonely while we are busy.'"
+hint_text = "He stands guard at the left end of the mantelpiece."
+placeholder_style = 319
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
-[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
 
 [resource]
-script = ExtResource("1_level")
+script = ExtResource("1")
 chapter_id = &"vane_cottage"
 room_name = "Dr Vane's Cottage"
 intro_message = "Vane is outside, pacing the garden path with a lantern. When you hear his footsteps, get ready: while his lantern looks in through the windows, keep still and click NOTHING, or he will see you. Find the 16 hidden objects."

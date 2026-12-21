@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/paper_crown_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"paper_crown"
+display_name = "Paper Crown"
+description = "A crumpled gold paper crown."
+collection_message = "You found a paper crown!"
+clue_text = "It is still warm, as if someone only just took it off."
+hint_text = "Something gold is caught in the dry lower branches of the Christmas tree."
+placeholder_style = 318
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
