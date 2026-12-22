@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"medicine_bottle"
+display_name = "Medicine Bottle"
+description = "A brown bottle with a typed label."
+collection_message = "You found the medicine bottle!"
+clue_text = "'Mr W. Crane. One spoonful at 21.45. R. Vane.' It is still nearly full. He has not swallowed a drop for a month."
+hint_text = "It is under the cushion of the wicker chair."
+placeholder_style = 519
+starts_visible = false

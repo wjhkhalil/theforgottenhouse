@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"floor_plan"
+display_name = "Little Floor Plan"
+description = "A tiny plan, drawn on the doll's house wall."
+collection_message = "You found the little floor plan!"
+clue_text = "The doll's house is this house. Behind the nursery cupboard there is a small door, into the Long Gallery."
+hint_text = "It is in the doll's house. Its key is as small as it is."
+placeholder_style = 442
+starts_visible = false

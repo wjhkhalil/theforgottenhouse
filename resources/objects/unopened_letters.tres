@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"unopened_letters"
+display_name = "Unopened Letters"
+description = "A thick bundle wrapped in oilcloth."
+collection_message = "You found the unopened letters!"
+clue_text = "Twenty-five years of letters, from Edith to Walter. 'Burn these,' Lavinia had told the gardener. He couldn't."
+hint_text = "They are in the tub of the big orange tree. You need something to dig with."
+placeholder_style = 525
+starts_visible = false

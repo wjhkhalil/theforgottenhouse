@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"childs_boot"
+display_name = "Child's Boot"
+description = "A small brown boot with a broken lace."
+collection_message = "You found the child's boot!"
+clue_text = "'Found on the mill stairs, April 1985. Not claimed.' Toby puts his foot beside it. 'I was nine,' he says."
+hint_text = "It is in the lost property cage. You need its key."
+placeholder_style = 396
+starts_visible = false

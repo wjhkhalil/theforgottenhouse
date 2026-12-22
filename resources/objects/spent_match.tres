@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"spent_match"
+display_name = "Spent Match"
+description = "A burnt match, curled at the end."
+collection_message = "You found the spent match!"
+clue_text = "It is still warm. Walter is only a few minutes ahead of you."
+hint_text = "It is on the carpet, in front of the statue."
+placeholder_style = 449

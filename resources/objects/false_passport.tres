@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"false_passport"
+display_name = "False Passport"
+description = "A new passport with an old face."
+collection_message = "You found the false passport!"
+clue_text = "It is Lavinia's photograph, and the name is 'Ada Smith'. Dr Vane once had one just like it made for himself."
+hint_text = "It is in the locked drawer of the dressing table."
+placeholder_style = 557
+starts_visible = false

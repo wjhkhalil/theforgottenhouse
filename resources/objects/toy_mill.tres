@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"toy_mill"
+display_name = "Toy Mill"
+description = "A wooden model of Crane's Mill."
+collection_message = "You found the toy mill!"
+clue_text = "He has tied the little doors of the east floor shut with black thread. He wanted somebody to see it."
+hint_text = "It is in the toy box. The duck has the key."
+placeholder_style = 441
+starts_visible = false

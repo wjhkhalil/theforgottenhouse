@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"crane_seal"
+display_name = "Crane Seal"
+description = "A brass stamp with a bird on it."
+collection_message = "You found the crane seal!"
+clue_text = "The bird on the seal is the bird on the tomb. Press one into the other."
+hint_text = "It is in the drawer of the prayer desk."
+placeholder_style = 590
+starts_visible = false

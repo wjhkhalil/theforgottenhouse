@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/dial_lock.gd" id="2"]
+
+[node name="DialLock" instance=ExtResource("1")]
+script = ExtResource("2")

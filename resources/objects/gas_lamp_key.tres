@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"gas_lamp_key"
+display_name = "Lamplighter's Key"
+description = "An iron key with a long T-shaped handle."
+collection_message = "You found the lamplighter's key!"
+clue_text = "It works the lamps and the lamp room too. Someone put out every lamp at the far end last night."
+hint_text = "It hangs from the first lamp post."
+placeholder_style = 376

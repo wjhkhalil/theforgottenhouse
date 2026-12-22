@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"library_clock_key"
+display_name = "Clock Case Key"
+description = "A long key with a brass bow."
+collection_message = "You found the clock case key!"
+clue_text = "The tall clock says midnight, and it is right. But the pendulum is knocking against something."
+hint_text = "It is in the round leather stool by the fire."
+placeholder_style = 490
+starts_visible = false

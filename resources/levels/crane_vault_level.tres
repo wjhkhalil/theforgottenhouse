@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chapter_id = &"crane_vault"
+room_name = "The Crane Vault"
+intro_message = "Seven coffins, seven brass plates, and one more, with no name. Toby goes in first. 'Come on,' he says. 'I want to see what I weighed.' The locks in here have dials: turn one to a number and press Set, three times. Find the 31 hidden objects."
+hint_cooldown_seconds = 170.0
+hint_area_radius = 450.0
+hint_area_offset = 240.0
+victory_delay_seconds = 8.0
+entry_code = "071112"
+entry_title = "Augustus's Lock"
+entry_prompt = "The vault key turns, but there is a dial under it. Walter shuts his eyes. 'Father changed it for nobody, and then Mother changed it for the fire. The ones she took. The ones who died. The day in April.'"
+entry_hint_first = "No. She took seven. How many wreaths were there? And what was the date on Walter's time card?"
+entry_hint_second = "Seven were taken, eleven died, on the 12th of April. Set 7, then 11, then 12."
+chapter_title = "Crane House - House Four Complete"
+chapter_hook = "She comes down the steps in her grey gloves. 'Walter,' says Lavinia Crane, 'come away from there.' He does not move. 'No, Mother,' he says. 'I'm standing up.' Behind her, eight lanterns are coming across the lawn. On Sunday, at the mill gate, Toby Hale reads out eighteen names. And in a cell, a long way off, Edith asks for a sheet of paper, and writes: 'Dear Mara.'"
+final_letter_title = "Seven Plates"
+final_letter_text = "To Tobias, Ruth, Albert, Ivy, Samuel, Dora and Winifred,
+
+I took down your plates myself this morning. I am having the brass made into a door handle. It will be on the inside.
+
+I won't ask you to forgive me. I sawed through one chain and thought that I had done my part. Then I believed what I was told, because it was easier to be sad than to go and look.
+
+The library is open on Sundays now. There is no lock on it.
+
+I have read your names aloud in every room of this house. It needed to hear them.
+
+Walter Crane
+The last one, I hope."
+final_letter_signature = ""
+journal_memory_title = "Toby remembers"
+journal_memory_text = "I always thought I'd shout at her. I'd practised it for six years. Then she came down the steps, and she was just an old lady with wet shoes. She looked at me and said, 'Who is this?' She really didn't know. So I told her. I said, 'I'm Tobias Hale. I was nine. There was a chain on the door.' And somebody wrote it down."

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"wages_book"
+display_name = "Wages Book"
+description = "A ledger of servants' pay."
+collection_message = "You found the wages book!"
+clue_text = "'E. Vane, housemaid.' In 1961 there is one line in red: 'Left our service. Married my son.'"
+hint_text = "It is in the housekeeper's desk. When did Edith first come here?"
+placeholder_style = 420
+starts_visible = false

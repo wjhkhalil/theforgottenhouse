@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"rent_book"
+display_name = "Rent Book"
+description = "A thin book of names and sums."
+collection_message = "You found the rent book!"
+clue_text = "Nine tenants have paid nothing at all since May 1985. They are the nine from the jury."
+hint_text = "It is in the black deed box, low in the right-hand bookcase."
+placeholder_style = 497
+starts_visible = false

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"bird_cage"
+display_name = "Empty Bird Cage"
+description = "A little wire cage, its door open."
+collection_message = "You found the empty bird cage!"
+clue_text = "'Edith's finch. Let go in 1961.' On the day she came to live upstairs, she opened the cage."
+hint_text = "Its shadow has bars. It is on the floor, to the right of the orange tree."
+placeholder_style = 508

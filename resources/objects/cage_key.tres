@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"cage_key"
+display_name = "Lost Property Key"
+description = "A flat key on a wooden block."
+collection_message = "You found the lost property key!"
+clue_text = "The block says 'Lost Property'. Underneath, someone has scratched: 'Forgive me. Pruitt.'"
+hint_text = "It is inside the stationmaster's office. The door takes four numbers."
+placeholder_style = 393
+starts_visible = false

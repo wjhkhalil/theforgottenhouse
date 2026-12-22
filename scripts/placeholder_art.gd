@@ -96,6 +96,14 @@ const LATER_CHAPTER_ART: Array[String] = [
 	"res://scripts/object_art/matrons_office_objects.gd", 
 	"res://scripts/object_art/ward_seven_objects.gd", 
 	"res://scripts/object_art/winter_house_objects.gd", 
+	"res://scripts/object_art/crane_halt_objects.gd", 
+	"res://scripts/object_art/servants_hall_objects.gd", 
+	"res://scripts/object_art/nursery_objects.gd", 
+	"res://scripts/object_art/long_gallery_objects.gd", 
+	"res://scripts/object_art/library_objects.gd", 
+	"res://scripts/object_art/orangery_objects.gd", 
+	"res://scripts/object_art/lavinias_rooms_objects.gd", 
+	"res://scripts/object_art/crane_vault_objects.gd", 
 ]
 
 static var _later_art_cache: Array[Script] = []

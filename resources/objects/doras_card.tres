@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"doras_card"
+display_name = "Dora's Union Card"
+description = "A red card, well thumbed."
+collection_message = "You found Dora's Union Card!"
+clue_text = "'D. Quill, shop steward.' She had asked for that chain to be taken off three times, in writing."
+hint_text = "It is in the coffin marked Dora Quill."
+placeholder_style = 578
+starts_visible = false

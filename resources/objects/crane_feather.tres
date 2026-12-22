@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"crane_feather"
+display_name = "Long Grey Feather"
+description = "A wing feather, stiff with age."
+collection_message = "You found the long grey feather!"
+clue_text = "It is from the stuffed crane. Somebody opened that glass case in a hurry, and not long ago."
+hint_text = "It is on the floor by the glass case."
+placeholder_style = 452

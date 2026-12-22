@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"fire_door_order"
+display_name = "The Fire Door Order"
+description = "One sheet of Crane House notepaper."
+collection_message = "You found the the fire door order!"
+clue_text = "'The east floor doors are to be chained at night. L. Crane.' It is in her own hand. She had buried it with the dead."
+hint_text = "It is in the iron box. The inspector's card will open it."
+placeholder_style = 584
+starts_visible = false

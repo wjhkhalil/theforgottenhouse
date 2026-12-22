@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"chemists_bill"
+display_name = "Chemist's Bill"
+description = "A long bill with a mortar at the top."
+collection_message = "You found the chemist's bill!"
+clue_text = "'Laudanum, one pint every month, for Mrs Crane's nerves.' There is nothing wrong with her nerves. It is for Walter."
+hint_text = "It is inside the globe."
+placeholder_style = 492
+starts_visible = false

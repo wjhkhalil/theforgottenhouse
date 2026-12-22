@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"relief_book"
+display_name = "Relief Fund Book"
+description = "An account book with a black ribbon."
+collection_message = "You found the relief fund book!"
+clue_text = "The first payment to Hollowmere came out of the Relief Fund. The mill families paid for it themselves."
+hint_text = "It is inside the tall clock."
+placeholder_style = 499
+starts_visible = false

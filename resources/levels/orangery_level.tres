@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chapter_id = &"orangery"
+room_name = "The Orangery"
+intro_message = "The bells have stopped. One low lamp stands on a rail along the floor. Eight things in here you know only by their shadows on the glass. Tap the rail to send the lamp along it: a shadow always falls away from the light. Bring the lamp close to a thing before you take it. Find the 29 hidden objects."
+hint_cooldown_seconds = 160.0
+hint_area_radius = 430.0
+hint_area_offset = 230.0
+victory_delay_seconds = 6.0
+chapter_title = "House Four - Chapter Six Complete"
+chapter_hook = "The shadow on the glass was a man. He stands in the doorway, barefoot, with a lantern in his hand. The hand is burnt. Toby has never seen the face, but he knows the hands. 'She's awake,' says Walter Crane. 'Be quiet. Mrs Penny is taking her some hot milk.'"
+final_letter_title = "Never Read"
+final_letter_text = "Walter,
+
+This is my last letter. You have not answered one in twenty-five years, so I expect I shall manage.
+
+Your mother telephoned. She called me 'my dear'. If I bring the seven to her, she says, there is a place for me at last.
+
+I know what I have done. I know all their names. I never said them aloud, because then I would have had to stop.
+
+I still think about the napkin ring. You had it made before I had ever sat down to dinner.
+
+If you had stood up from that table just once, I would never have needed the chair.
+
+Come to the halt. Stand where I can see you."
+final_letter_signature = "- Edith"
+journal_memory_title = "Toby remembers"
+journal_memory_text = "Sam used to do shadow animals on the ward wall, when the night lamp was low. A dog, a swan, a rabbit for Winnie. One night he did a man with his arms held out. He said, 'Who's that, then?' and nobody knew. I did. I just couldn't think where I'd seen him."

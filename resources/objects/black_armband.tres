@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"black_armband"
+display_name = "Black Armband"
+description = "A band of black cloth, neatly sewn."
+collection_message = "You found the black armband!"
+clue_text = "Seven stitches in white thread, on the inside. Walter wore it for the seven, until his mother cut it off him."
+hint_text = "It is under a dust sheet, near the glass case."
+placeholder_style = 456

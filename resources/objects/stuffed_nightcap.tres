@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"stuffed_nightcap"
+display_name = "Stuffed Nightcap"
+description = "A nightcap, filled with rolled-up socks."
+collection_message = "You found the stuffed nightcap!"
+clue_text = "From the door it looks like a sleeping man. The blankets are still warm."
+hint_text = "It is on the bed, under the covers."
+placeholder_style = 434
+starts_visible = false

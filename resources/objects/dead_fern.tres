@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"dead_fern"
+display_name = "Dead Fern"
+description = "A brown fern in a china pot."
+collection_message = "You found the dead fern!"
+clue_text = "The soil smells bitter. It was the fern that drank Walter's cup every night, not Walter."
+hint_text = "It stands on the cabinet beside the bed."
+placeholder_style = 424

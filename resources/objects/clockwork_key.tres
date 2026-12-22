@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"clockwork_key"
+display_name = "Clockwork Key"
+description = "A winding key shaped like a butterfly."
+collection_message = "You found the clockwork key!"
+clue_text = "Every toy was wound within the hour. Whoever is listening downstairs thinks that Walter is playing."
+hint_text = "The clockwork drummer is carrying it. Catch the drummer first."
+placeholder_style = 430

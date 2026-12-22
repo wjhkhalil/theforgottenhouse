@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"window_catch"
+display_name = "Window Catch"
+description = "A brass catch, sawn half through."
+collection_message = "You found the window catch!"
+clue_text = "He gave up on the window. There are bars outside, painted white so that they look like a pattern."
+hint_text = "The clown on the tricycle is carrying it. Catch the clown first."
+placeholder_style = 431

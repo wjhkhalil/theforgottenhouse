@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"mourning_brooch"
+display_name = "Mourning Brooch"
+description = "A brooch with a lock of hair in it."
+collection_message = "You found the mourning brooch!"
+clue_text = "It is her husband's hair. Augustus built the lock on the vault himself. He told nobody how it turns, except his son."
+hint_text = "It is at the left-hand end of the dressing table."
+placeholder_style = 533

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"ink_blotter"
+display_name = "Ink Blotter"
+description = "A curved blotter, black with ink."
+collection_message = "You found the ink blotter!"
+clue_text = "Hold it up to a mirror and it says: '...the twenty-fourth, and the last.' She pressed very hard on the last word."
+hint_text = "It is on the big desk, at the left."
+placeholder_style = 476

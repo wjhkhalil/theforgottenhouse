@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"boot_brush"
+display_name = "Boot Brush"
+description = "A stiff brush, clogged with mud."
+collection_message = "You found the boot brush!"
+clue_text = "Red clay, still damp: the same clay as in the lane by the halt. Somebody was told to clean her boots tonight."
+hint_text = "It is on the floor near the boot box."
+placeholder_style = 400

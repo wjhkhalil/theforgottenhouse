@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"kite_string"
+display_name = "Ball of Kite String"
+description = "String, with a knot at every foot."
+collection_message = "You found the ball of kite string!"
+clue_text = "He has been measuring the drop from the window. Thirty-one knots."
+hint_text = "It is on the toy shelf."
+placeholder_style = 425

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"cotton_gloves"
+display_name = "Cotton Gloves"
+description = "Soft white gloves, worn thin."
+collection_message = "You found the cotton gloves!"
+clue_text = "A doctor gives you these for burns. The fingertips are worn right through. He has been digging at something."
+hint_text = "They are inside the toy drum."
+placeholder_style = 440
+starts_visible = false

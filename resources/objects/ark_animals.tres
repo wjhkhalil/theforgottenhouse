@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"ark_animals"
+display_name = "Ark Animals"
+description = "Seven little wooden animals, tied together."
+collection_message = "You found the ark animals!"
+clue_text = "A name is pencilled on each: Toby, Ruth, Albert, Ivy, Sam, Dora, Winnie. He thinks he is mourning them."
+hint_text = "They are inside Noah's ark, on the top shelf."
+placeholder_style = 437
+starts_visible = false

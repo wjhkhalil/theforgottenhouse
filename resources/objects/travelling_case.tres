@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"travelling_case"
+display_name = "Travelling Case"
+description = "A small case, strapped and labelled."
+collection_message = "You found the travelling case!"
+clue_text = "'Mrs A. Smith. Boat train, 07.15.' She isn't going to wait for anyone, not even Walter."
+hint_text = "It is on the floor, by the bedroom door."
+placeholder_style = 542

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"curio_key"
+display_name = "Curio Cabinet Key"
+description = "A black key with a square handle."
+collection_message = "You found the curio cabinet key!"
+clue_text = "It was under the bust of a judge. Lavinia has a sense of humour."
+hint_text = "It is inside the plinth, under the bust."
+placeholder_style = 464
+starts_visible = false

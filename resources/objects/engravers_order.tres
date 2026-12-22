@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"engravers_order"
+display_name = "Engraver's Order"
+description = "An order form from a brass engraver."
+collection_message = "You found the engraver's order!"
+clue_text = "'Eight coffin plates. Seven with these names. Leave the eighth blank until I write to you.' It is dated the week after the fire."
+hint_text = "It is behind the left bookcase. A book is missing from the row."
+placeholder_style = 500
+starts_visible = false

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"volume_nine"
+display_name = "Volume Nine"
+description = "A fat red book with no pages."
+collection_message = "You found the volume nine!"
+clue_text = "It is solid wood, with a steel tongue at the back. It isn't a book at all. It is a key."
+hint_text = "It is behind the row of books on the left bookcase."
+placeholder_style = 489
+starts_visible = false

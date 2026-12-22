@@ -1,0 +1,400 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/dust_sheets.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/long_gallery_art.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/room_camera.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="6"]
+[ext_resource type="Resource" path="res://resources/levels/long_gallery_level.tres" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="13"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/bare_footprint.tres" id="16"]
+[ext_resource type="Resource" path="res://resources/objects/spent_match.tres" id="17"]
+[ext_resource type="Resource" path="res://resources/objects/prised_nameplate.tres" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/guidebook.tres" id="19"]
+[ext_resource type="Resource" path="res://resources/objects/crane_feather.tres" id="20"]
+[ext_resource type="Resource" path="res://resources/objects/opera_glasses.tres" id="21"]
+[ext_resource type="Resource" path="res://resources/objects/wreath_ribbon.tres" id="22"]
+[ext_resource type="Resource" path="res://resources/objects/marble_hand.tres" id="23"]
+[ext_resource type="Resource" path="res://resources/objects/black_armband.tres" id="24"]
+[ext_resource type="Resource" path="res://resources/objects/piano_key.tres" id="25"]
+[ext_resource type="Resource" path="res://resources/objects/lot_label.tres" id="26"]
+[ext_resource type="Resource" path="res://resources/objects/picture_pole.tres" id="27"]
+[ext_resource type="Resource" path="res://resources/objects/mill_cutting.tres" id="28"]
+[ext_resource type="Resource" path="res://resources/objects/display_key.tres" id="29"]
+[ext_resource type="Resource" path="res://resources/objects/glaziers_knife.tres" id="30"]
+[ext_resource type="Resource" path="res://resources/objects/easter_postcard.tres" id="31"]
+[ext_resource type="Resource" path="res://resources/objects/curio_key.tres" id="32"]
+[ext_resource type="Resource" path="res://resources/objects/sheet_music.tres" id="33"]
+[ext_resource type="Resource" path="res://resources/objects/thanks_letter.tres" id="34"]
+[ext_resource type="Resource" path="res://resources/objects/relief_slip.tres" id="35"]
+[ext_resource type="Resource" path="res://resources/objects/door_photograph.tres" id="36"]
+[ext_resource type="Resource" path="res://resources/objects/jury_list.tres" id="37"]
+[ext_resource type="Resource" path="res://resources/objects/silver_axe.tres" id="38"]
+[ext_resource type="Resource" path="res://resources/objects/tape_reel.tres" id="39"]
+[ext_resource type="Resource" path="res://resources/objects/dark_lantern.tres" id="40"]
+[ext_resource type="Resource" path="res://resources/objects/builders_drawing.tres" id="41"]
+[ext_resource type="Resource" path="res://resources/objects/inquest_report.tres" id="42"]
+
+[node name="LongGallery" type="Node2D" node_paths=PackedStringArray("keypad_lock", "room_camera")]
+script = ExtResource("2")
+level_data = ExtResource("7")
+keypad_lock = NodePath("KeypadLock")
+room_camera = NodePath("RoomCamera")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("4")
+room_size = Vector2(2560, 720)
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="BareFootprint" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(182, 642)
+rotation = 0.2
+data = ExtResource("16")
+
+[node name="SpentMatch" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(985, 560)
+rotation = 0.3
+data = ExtResource("17")
+
+[node name="PrisedNameplate" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1262, 545)
+rotation = -0.15
+data = ExtResource("18")
+
+[node name="Guidebook" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(760, 338)
+data = ExtResource("19")
+
+[node name="CraneFeather" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1545, 510)
+rotation = 0.4
+data = ExtResource("20")
+
+[node name="OperaGlasses" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(330, 585)
+data = ExtResource("21")
+
+[node name="WreathRibbon" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(720, 600)
+data = ExtResource("22")
+
+[node name="MarbleHand" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1110, 612)
+data = ExtResource("23")
+
+[node name="BlackArmband" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1420, 605)
+data = ExtResource("24")
+
+[node name="PianoKey" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1650, 352)
+rotation = 0.1
+data = ExtResource("25")
+
+[node name="LotLabel" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1890, 603)
+data = ExtResource("26")
+
+[node name="UmbrellaStand" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(190, 410)
+container_id = &"umbrella_stand"
+contents = NodePath("../PicturePole")
+open_title = "You look among the umbrellas..."
+open_message = "Six umbrellas, and one thing much too long to be one."
+style = 6
+tint = Color(0.42, 0.3, 0.2, 1)
+size = Vector2(56, 84)
+
+[node name="PicturePole" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(190, 392)
+rotation = 0.05
+data = ExtResource("27")
+
+[node name="CardTable" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(430, 452)
+container_id = &"card_table"
+contents = NodePath("../MillCutting")
+open_title = "You open the card table..."
+open_message = "Four packs of cards, and a page of newspaper underneath."
+style = 4
+tint = Color(0.36, 0.22, 0.16, 1)
+size = Vector2(104, 30)
+
+[node name="MillCutting" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(430, 452)
+data = ExtResource("28")
+
+[node name="BlueVase" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(690, 410)
+container_id = &"blue_vase"
+contents = NodePath("../DisplayKey")
+open_title = "You tip up the vase..."
+open_message = "Something rattles all the way down."
+style = 11
+tint = Color(0.24, 0.36, 0.6, 1)
+size = Vector2(66, 96)
+
+[node name="DisplayKey" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(690, 412)
+data = ExtResource("29")
+
+[node name="Helmet" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(832, 268)
+container_id = &"helmet"
+contents = NodePath("../GlaziersKnife")
+open_title = "You lift the visor..."
+open_message = "No knight. Only a tool, wrapped in a rag."
+style = 13
+tint = Color(0.5, 0.53, 0.58, 1)
+size = Vector2(48, 50)
+
+[node name="GlaziersKnife" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(832, 268)
+rotation = 0.4
+data = ExtResource("30")
+
+[node name="RedSofa" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(1190, 440)
+container_id = &"red_sofa"
+contents = NodePath("../EasterPostcard")
+open_title = "You lift the sofa cushion..."
+open_message = "A hairpin, a sweet paper, and a postcard."
+style = 14
+tint = Color(0.5, 0.16, 0.18, 1)
+size = Vector2(200, 56)
+
+[node name="EasterPostcard" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1190, 438)
+data = ExtResource("31")
+
+[node name="Plinth" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(1330, 440)
+container_id = &"plinth"
+contents = NodePath("../CurioKey")
+open_title = "You open the back of the plinth..."
+open_message = "It is hollow. Most of the grand things in this house are."
+style = 3
+tint = Color(0.52, 0.5, 0.48, 1)
+size = Vector2(76, 92)
+
+[node name="CurioKey" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1330, 440)
+data = ExtResource("32")
+
+[node name="PianoStool" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(1712, 526)
+container_id = &"piano_stool"
+contents = NodePath("../SheetMusic")
+open_title = "You lift the lid of the stool..."
+open_message = "Every piece of music is torn in half, except for one."
+style = 7
+tint = Color(0.34, 0.21, 0.15, 1)
+size = Vector2(84, 46)
+
+[node name="SheetMusic" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1712, 528)
+data = ExtResource("33")
+
+[node name="WritingBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(1965, 382)
+container_id = &"writing_box"
+contents = NodePath("../ThanksLetter")
+open_title = "You open the writing box..."
+open_message = "A bundle marked 'Not to be answered'."
+style = 7
+tint = Color(0.44, 0.28, 0.17, 1)
+size = Vector2(90, 44)
+
+[node name="ThanksLetter" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1965, 380)
+data = ExtResource("34")
+
+[node name="CollectionBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(2190, 398)
+container_id = &"collection_box"
+contents = NodePath("../ReliefSlip")
+open_title = "You turn the collection box over..."
+open_message = "It says 'FOR THE MILL FAMILIES'. There is no money in it."
+style = 7
+tint = Color(0.6, 0.17, 0.15, 1)
+size = Vector2(56, 72)
+
+[node name="ReliefSlip" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(2190, 398)
+data = ExtResource("35")
+
+[node name="HighPicture" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(560, 190)
+container_id = &"high_picture"
+contents = NodePath("../DoorPhotograph")
+open_title = "You lift the picture down with the pole..."
+open_message = "There is an envelope pinned to the wall behind it."
+required_object = NodePath("../PicturePole")
+locked_title = "The picture hangs too high."
+locked_message = "It is crooked, as if something were behind it. You need something long to lift it down."
+style = 10
+tint = Color(0.62, 0.47, 0.24, 1)
+size = Vector2(120, 144)
+
+[node name="DoorPhotograph" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(560, 190)
+data = ExtResource("36")
+
+[node name="PaperedPicture" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(1400, 200)
+container_id = &"papered_picture"
+contents = NodePath("../JuryList")
+open_title = "You cut the brown paper away..."
+open_message = "There is a typed sheet between the canvas and the board."
+required_object = NodePath("../GlaziersKnife")
+locked_title = "The picture has been sealed."
+locked_message = "The back is covered in new brown paper, glued down tight. A thin blade would do it."
+style = 10
+tint = Color(0.46, 0.33, 0.2, 1)
+size = Vector2(112, 132)
+
+[node name="JuryList" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1400, 200)
+data = ExtResource("37")
+
+[node name="GlassCase" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(1470, 402)
+container_id = &"glass_case"
+contents = NodePath("../SilverAxe")
+open_title = "The case swings open..."
+open_message = "The old bird looks at you. There is a prize between its feet."
+required_object = NodePath("../DisplayKey")
+locked_title = "The glass case is locked."
+locked_message = "A stuffed crane, and a silver thing that shines. The lock is small and rather grand."
+style = 12
+tint = Color(0.38, 0.5, 0.54, 1)
+size = Vector2(124, 116)
+
+[node name="SilverAxe" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1470, 402)
+data = ExtResource("38")
+
+[node name="CurioCabinet" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(1830, 366)
+container_id = &"curio_cabinet"
+contents = NodePath("../TapeReel")
+open_title = "The square key turns..."
+open_message = "Shells, a shark's tooth, and a tape recorder with the tape still on it."
+required_object = NodePath("../CurioKey")
+locked_title = "The black cabinet is locked."
+locked_message = "A square keyhole. Something so heavy must be guarding something small."
+style = 3
+tint = Color(0.13, 0.12, 0.14, 1)
+size = Vector2(112, 154)
+
+[node name="TapeReel" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1830, 372)
+data = ExtResource("39")
+
+[node name="StatueBase" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(1005, 440)
+container_id = &"statue_base"
+contents = NodePath("../DarkLantern")
+open_title = "The marble hand clicks into place, pointing down..."
+open_message = "Inside the wall something turns, and the base slides open."
+required_object = NodePath("../MarbleHand")
+locked_title = "The statue has lost a hand."
+locked_message = "'JOSIAH CRANE, FOUNDER.' His right arm ends at the wrist, in a hole with a brass catch at the bottom of it."
+style = 3
+tint = Color(0.56, 0.55, 0.53, 1)
+size = Vector2(100, 92)
+
+[node name="DarkLantern" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1005, 440)
+data = ExtResource("40")
+
+[node name="IronChest" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(585, 446)
+container_id = &"iron_chest"
+contents = NodePath("../BuildersDrawing")
+open_title = "The lock clicks round to 1874..."
+open_message = "Old Josiah's own papers. No one has wanted to read them for a long time."
+required_code = "1874"
+code_title = "The Iron-Bound Chest"
+code_prompt = "Four brass wheels, worn smooth. Burnt into the lid: 'J.C. Opened with the mill, and to be opened by it.'"
+code_hint_first = "Wrong. In what year did Josiah Crane open his mill? The Gallery used to have visitors, and somebody wrote it down for them."
+code_hint_second = "The guidebook says the mill was opened in 1874. The code is 1874."
+code_hint_first_after = 16
+code_hint_second_after = 19
+style = 0
+tint = Color(0.3, 0.25, 0.2, 1)
+size = Vector2(128, 68)
+
+[node name="BuildersDrawing" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(585, 446)
+data = ExtResource("41")
+
+[node name="BlackBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(2062, 382)
+container_id = &"black_box"
+contents = NodePath("../InquestReport")
+open_title = "The lock clicks round to 0305..."
+open_message = "Everything is in order, signed and sealed. That is what is wrong with it."
+required_code = "0305"
+code_title = "The Black Box"
+code_prompt = "A lawyer's box. The label says: 'The day we answered for it. Day first, then month.'"
+code_hint_first = "Wrong. On what day did the inquest open? It would have been in the newspaper."
+code_hint_second = "The cutting says the inquest was to open on 3 May. Day, then month: the code is 0305."
+code_hint_first_after = 16
+code_hint_second_after = 19
+style = 5
+tint = Color(0.12, 0.12, 0.15, 1)
+size = Vector2(78, 48)
+
+[node name="InquestReport" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(2062, 384)
+data = ExtResource("42")
+
+[node name="DustSheets" type="Node2D" parent="."]
+script = ExtResource("1")
+sheets = [Rect2(350, 403, 160, 118), Rect2(932, 202, 146, 296), Rect2(1078, 376, 212, 120), Rect2(1542, 300, 216, 194), Rect2(1898, 336, 232, 112), Rect2(263, 538, 134, 120), Rect2(650, 551, 140, 122), Rect2(1045, 566, 130, 112), Rect2(1356, 547, 128, 130), Rect2(1817, 555, 146, 118)]
+
+[node name="RoomForeground" type="Node2D" parent="."]
+script = ExtResource("4")
+layer = 1
+room_size = Vector2(2560, 720)
+
+[node name="RoomCamera" type="Camera2D" parent="."]
+script = ExtResource("5")
+room_size = Vector2(2560, 720)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("6")
+
+[node name="HUD" parent="." instance=ExtResource("10")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("11")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("12")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("13")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("14")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." instance=ExtResource("15")]

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"resignation_letter"
+display_name = "Walter's Resignation"
+description = "A short letter, torn across."
+collection_message = "You found Walter's Resignation!"
+clue_text = "'I cannot manage a mill that locks its people in. March 1985.' Across it, in his mother's hand: 'Refused.'"
+hint_text = "It is in the cupboard on the top shelf. The ladder needs its wheel."
+placeholder_style = 493
+starts_visible = false

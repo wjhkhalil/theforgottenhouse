@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"chess_king"
+display_name = "White King"
+description = "A chess king, lying on his side."
+collection_message = "You found the white king!"
+clue_text = "Walter plays against himself in here. The king has given up. The queen has not moved once."
+hint_text = "It is on the small chess table, near the window seat."
+placeholder_style = 481

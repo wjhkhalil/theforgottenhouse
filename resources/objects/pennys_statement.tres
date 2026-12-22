@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"pennys_statement"
+display_name = "Mrs Penny's Statement"
+description = "Three pages in a cook's round hand."
+collection_message = "You found Mrs Penny's Statement!"
+clue_text = "'I put it in the milk. I will say so to any judge you like. Dorcas Penny.' She has signed every page twice."
+hint_text = "It is in the poor box. The key is in the kneeler."
+placeholder_style = 586
+starts_visible = false

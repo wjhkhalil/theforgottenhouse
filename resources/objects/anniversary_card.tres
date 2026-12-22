@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"anniversary_card"
+display_name = "Anniversary Card"
+description = "A card with a pressed flower."
+collection_message = "You found the anniversary card!"
+clue_text = "'To Edith. Thirty years. I should have stood up from the table.' He writes one every year, and has nowhere to send it."
+hint_text = "It is in the drawer beside the bed."
+placeholder_style = 435
+starts_visible = false

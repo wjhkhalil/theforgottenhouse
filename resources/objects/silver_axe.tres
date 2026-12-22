@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"silver_axe"
+display_name = "Silver Fire Axe"
+description = "A little silver axe on a stand."
+collection_message = "You found the silver fire axe!"
+clue_text = "'To Mrs Augustus Crane, for her courage on the night of 12 April 1985.' She was at dinner."
+hint_text = "It is in the glass case with the stuffed crane."
+placeholder_style = 470
+starts_visible = false

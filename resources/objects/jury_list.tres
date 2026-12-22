@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"jury_list"
+display_name = "Jury List"
+description = "Twelve typed names."
+collection_message = "You found the jury list!"
+clue_text = "Nine of the twelve rent their homes from the Cranes. The foreman was Mr Pruitt, the stationmaster."
+hint_text = "It is in the back of the picture that is covered with brown paper."
+placeholder_style = 469
+starts_visible = false

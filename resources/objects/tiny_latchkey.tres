@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"tiny_latchkey"
+display_name = "Tiny Latchkey"
+description = "A key no longer than a fingernail."
+collection_message = "You found the tiny latchkey!"
+clue_text = "It fits a front door four inches high."
+hint_text = "It is in the button tin, on the top shelf."
+placeholder_style = 438
+starts_visible = false

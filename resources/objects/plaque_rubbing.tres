@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"plaque_rubbing"
+display_name = "Plaque Rubbing"
+description = "A pencil rubbing of a brass plaque."
+collection_message = "You found the plaque rubbing!"
+clue_text = "'Crane Halt. Built for the Crane family, 1908.' A whole railway station for one family."
+hint_text = "A corner of it sticks out from behind the noticeboard."
+placeholder_style = 374

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"guards_lamp"
+display_name = "Guard's Lamp"
+description = "A railway lamp, green on one side."
+collection_message = "You found the guard's lamp!"
+clue_text = "It is off the special. The train came in at ten to three, exactly on time and one night late. Eight people have got down from it."
+hint_text = "It is on the steps, at the far left."
+placeholder_style = 562

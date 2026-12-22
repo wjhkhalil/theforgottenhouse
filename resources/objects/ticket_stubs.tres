@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"ticket_stubs"
+display_name = "Return Halves"
+description = "Seven return tickets, still in a strip."
+collection_message = "You found the return halves!"
+clue_text = "Seven return halves to Hollowmere, all stamped 'NOT REQUIRED'."
+hint_text = "They are in the drawer under the ticket window. You need the booking office key."
+placeholder_style = 391
+starts_visible = false

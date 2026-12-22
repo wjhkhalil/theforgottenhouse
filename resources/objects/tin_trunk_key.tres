@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"tin_trunk_key"
+display_name = "Tin Trunk Key"
+description = "A small steel key, sticky with sugar."
+collection_message = "You found the tin trunk key!"
+clue_text = "A paper tag says 'E.V.' Thirty years, and Mrs Penny never gave it back to anyone."
+hint_text = "It is in the sugar crock."
+placeholder_style = 410
+starts_visible = false

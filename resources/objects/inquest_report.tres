@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"inquest_report"
+display_name = "Inquest Report"
+description = "Four pages and a wax seal."
+collection_message = "You found the inquest report!"
+clue_text = "'Verdict: accident. All doors were open. Medical witness, Dr R. Vane.' It is a lie from the first line to the last."
+hint_text = "It is in the black box on the long table. It opens with the day of the inquest."
+placeholder_style = 474
+starts_visible = false

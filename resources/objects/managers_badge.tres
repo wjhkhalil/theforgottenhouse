@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"managers_badge"
+display_name = "Manager's Badge"
+description = "An enamel badge with a snapped pin."
+collection_message = "You found the manager's badge!"
+clue_text = "'CRANE'S MILL. W. CRANE, MANAGER.' It was not taken from him. He tore it off."
+hint_text = "The clockwork elephant is carrying it. Catch the elephant first."
+placeholder_style = 429

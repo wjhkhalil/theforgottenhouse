@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"mrs_hales_letters"
+display_name = "Mrs Hale's Letters"
+description = "A fat bundle of cheap envelopes."
+collection_message = "You found Mrs Hale's Letters!"
+clue_text = "Seventy letters, and all of them ask one thing: 'When can I see my boy?' Each has a neat tick. None has an answer."
+hint_text = "They are sewn into the prayer stool. You need something to cut the stitches."
+placeholder_style = 558
+starts_visible = false

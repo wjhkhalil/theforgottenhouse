@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"place_card"
+display_name = "Place Card"
+description = "A dinner card with silver ink."
+collection_message = "You found the place card!"
+clue_text = "'Mrs Walter Crane.' It was written for a dinner in 1961. The corners are as sharp as new. It was never put out."
+hint_text = "It is on the mantelpiece, by the clock."
+placeholder_style = 538

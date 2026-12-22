@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"builders_drawing"
+display_name = "Builder's Drawing"
+description = "A plan on blue linen."
+collection_message = "You found the builder's drawing!"
+clue_text = "'East floor doors to open OUTWARD, and never to be locked. J. Crane.' They knew. They had always known."
+hint_text = "It is in the iron-bound chest. It opens with the year of the mill."
+placeholder_style = 473
+starts_visible = false

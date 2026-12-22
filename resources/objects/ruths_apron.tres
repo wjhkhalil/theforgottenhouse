@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"ruths_apron"
+display_name = "Ruth's Apron"
+description = "A mill apron, grey with smoke."
+collection_message = "You found Ruth's Apron!"
+clue_text = "The pockets are full of other people's buttons. She used to mend for the whole of the East Floor in her tea break."
+hint_text = "It is in the coffin marked Ruth Marsh."
+placeholder_style = 574
+starts_visible = false

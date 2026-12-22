@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"copybook"
+display_name = "Copybook"
+description = "A school exercise book, filled to the end."
+collection_message = "You found the copybook!"
+clue_text = "'There was no chain. There was no chain. There was no chain.' Five hundred times, in a grown man's hand."
+hint_text = "It is in the school desk."
+placeholder_style = 443
+starts_visible = false

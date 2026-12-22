@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"gardeners_note"
+display_name = "Gardener's Note"
+description = "A page torn from a notebook."
+collection_message = "You found the gardener's note!"
+clue_text = "'April 1985. I carried seven coffins down to the vault. I have carried coffins before. These were the wrong weight.'"
+hint_text = "It is in the box with the painted fruit. The planting list will open it."
+placeholder_style = 531
+starts_visible = false

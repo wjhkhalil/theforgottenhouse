@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"wick_box"
+display_name = "Box of Lamp Wicks"
+description = "A full tin of new lamp wicks."
+collection_message = "You found the box of lamp wicks!"
+clue_text = "Not one of them used. The lamps at the far end did not fail. They were put out."
+hint_text = "It is in the lamp room cupboard. The lamplighter's key fits."
+placeholder_style = 386
+starts_visible = false

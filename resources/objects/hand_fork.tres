@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"hand_fork"
+display_name = "Hand Fork"
+description = "A garden fork, bent double."
+collection_message = "You found the hand fork!"
+clue_text = "Now you know what wore out the fingers of Walter's gloves. He has been digging in here at night, tub by tub."
+hint_text = "Its shadow has three prongs. It is on the floor, to the left of the fountain."
+placeholder_style = 509

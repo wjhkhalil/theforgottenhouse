@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"chauffeurs_note"
+display_name = "Chauffeur's Note"
+description = "A note on the back of a petrol bill."
+collection_message = "You found the chauffeur's note!"
+clue_text = "'Madam. I waited with you until six and no train came. I would rather not do it again tonight.'"
+hint_text = "It is in the letter tray, on the writing desk."
+placeholder_style = 547
+starts_visible = false

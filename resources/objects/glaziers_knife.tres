@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"glaziers_knife"
+display_name = "Glazier's Knife"
+description = "A short hooked blade."
+collection_message = "You found the glazier's knife!"
+clue_text = "Picture framers use these to cut the paper off the back of a frame. There is brown paper on the blade."
+hint_text = "It is inside the helmet of the suit of armour."
+placeholder_style = 462
+starts_visible = false

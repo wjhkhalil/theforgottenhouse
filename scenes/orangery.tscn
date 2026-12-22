@@ -1,0 +1,427 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/shadow_play.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/orangery_art.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/room_camera.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="6"]
+[ext_resource type="Resource" path="res://resources/levels/orangery_level.tres" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="13"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="15"]
+[ext_resource type="Resource" path="res://resources/objects/tub_label.tres" id="16"]
+[ext_resource type="Resource" path="res://resources/objects/orangery_thermometer.tres" id="17"]
+[ext_resource type="Resource" path="res://resources/objects/fallen_orange.tres" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/watering_can.tres" id="19"]
+[ext_resource type="Resource" path="res://resources/objects/garden_shears.tres" id="20"]
+[ext_resource type="Resource" path="res://resources/objects/bird_cage.tres" id="21"]
+[ext_resource type="Resource" path="res://resources/objects/hand_fork.tres" id="22"]
+[ext_resource type="Resource" path="res://resources/objects/wire_crane.tres" id="23"]
+[ext_resource type="Resource" path="res://resources/objects/wedding_glass.tres" id="24"]
+[ext_resource type="Resource" path="res://resources/objects/cupids_arrow.tres" id="25"]
+[ext_resource type="Resource" path="res://resources/objects/straw_hat.tres" id="26"]
+[ext_resource type="Resource" path="res://resources/objects/planting_list.tres" id="27"]
+[ext_resource type="Resource" path="res://resources/objects/stove_key.tres" id="28"]
+[ext_resource type="Resource" path="res://resources/objects/potting_trowel.tres" id="29"]
+[ext_resource type="Resource" path="res://resources/objects/seed_cabinet_key.tres" id="30"]
+[ext_resource type="Resource" path="res://resources/objects/florists_card.tres" id="31"]
+[ext_resource type="Resource" path="res://resources/objects/medicine_bottle.tres" id="32"]
+[ext_resource type="Resource" path="res://resources/objects/picnic_photograph.tres" id="33"]
+[ext_resource type="Resource" path="res://resources/objects/fountain_key.tres" id="34"]
+[ext_resource type="Resource" path="res://resources/objects/grate_hook.tres" id="35"]
+[ext_resource type="Resource" path="res://resources/objects/house_rules.tres" id="36"]
+[ext_resource type="Resource" path="res://resources/objects/blue_cup.tres" id="37"]
+[ext_resource type="Resource" path="res://resources/objects/unopened_letters.tres" id="38"]
+[ext_resource type="Resource" path="res://resources/objects/walters_ring.tres" id="39"]
+[ext_resource type="Resource" path="res://resources/objects/boat_tickets.tres" id="40"]
+[ext_resource type="Resource" path="res://resources/objects/poppy_seeds.tres" id="41"]
+[ext_resource type="Resource" path="res://resources/objects/burnt_draft.tres" id="42"]
+[ext_resource type="Resource" path="res://resources/objects/promise_card.tres" id="43"]
+[ext_resource type="Resource" path="res://resources/objects/gardeners_note.tres" id="44"]
+
+[node name="Orangery" type="Node2D" node_paths=PackedStringArray("keypad_lock", "room_camera")]
+script = ExtResource("2")
+level_data = ExtResource("7")
+keypad_lock = NodePath("KeypadLock")
+room_camera = NodePath("RoomCamera")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("3")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("4")
+room_size = Vector2(2560, 720)
+
+[node name="ShadowPlay" type="Node2D" parent="."]
+script = ExtResource("1")
+objects = Array[NodePath]([NodePath("../HiddenObjects/WateringCan"), NodePath("../HiddenObjects/GardenShears"), NodePath("../HiddenObjects/BirdCage"), NodePath("../HiddenObjects/HandFork"), NodePath("../HiddenObjects/WireCrane"), NodePath("../HiddenObjects/WeddingGlass"), NodePath("../HiddenObjects/CupidsArrow"), NodePath("../HiddenObjects/StrawHat")])
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="TubLabel" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(790, 506)
+rotation = 0.1
+data = ExtResource("16")
+
+[node name="OrangeryThermometer" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(985, 262)
+data = ExtResource("17")
+
+[node name="FallenOrange" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(640, 598)
+data = ExtResource("18")
+
+[node name="WateringCan" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(250, 592)
+data = ExtResource("19")
+
+[node name="GardenShears" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(480, 600)
+rotation = 0.2
+data = ExtResource("20")
+
+[node name="BirdCage" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(830, 588)
+data = ExtResource("21")
+
+[node name="HandFork" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1140, 580)
+rotation = -0.4
+data = ExtResource("22")
+
+[node name="WireCrane" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1330, 582)
+data = ExtResource("23")
+
+[node name="WeddingGlass" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1540, 594)
+data = ExtResource("24")
+
+[node name="CupidsArrow" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1720, 588)
+rotation = 0.3
+data = ExtResource("25")
+
+[node name="StrawHat" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1880, 598)
+data = ExtResource("26")
+
+[node name="SeedBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(195, 436)
+container_id = &"seed_box"
+contents = NodePath("../PlantingList")
+open_title = "You open the seed box..."
+open_message = "Forty packets, all in order, and one list."
+style = 7
+tint = Color(0.38, 0.33, 0.2, 1)
+size = Vector2(92, 50)
+
+[node name="PlantingList" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(195, 436)
+data = ExtResource("27")
+
+[node name="FlowerPot" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(300, 418)
+container_id = &"flower_pot"
+contents = NodePath("../StoveKey")
+open_title = "You tip up the flower pot..."
+open_message = "Dry earth, dead roots, and a clank."
+style = 11
+tint = Color(0.25, 0.42, 0.32, 1)
+size = Vector2(58, 84)
+
+[node name="StoveKey" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(300, 418)
+data = ExtResource("28")
+
+[node name="BenchDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(390, 492)
+container_id = &"bench_drawer"
+contents = NodePath("../PottingTrowel")
+open_title = "You pull out the bench drawer..."
+open_message = "String, labels, and something wrapped in a rag."
+style = 4
+tint = Color(0.38, 0.28, 0.18, 1)
+size = Vector2(130, 40)
+
+[node name="PottingTrowel" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(390, 492)
+data = ExtResource("29")
+
+[node name="GloveBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(408, 446)
+container_id = &"glove_box"
+contents = NodePath("../SeedCabinetKey")
+open_title = "You open the glove box..."
+open_message = "One pair of gloves. Under them is a very small key."
+style = 1
+tint = Color(0.3, 0.42, 0.3, 1)
+size = Vector2(70, 34)
+
+[node name="SeedCabinetKey" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(408, 446)
+data = ExtResource("30")
+
+[node name="FlowerBucket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(545, 468)
+container_id = &"flower_bucket"
+contents = NodePath("../FloristsCard")
+open_title = "You lift out the dead flowers..."
+open_message = "White lilies, a week old. The card is still tied to them."
+style = 6
+tint = Color(0.42, 0.42, 0.36, 1)
+size = Vector2(62, 68)
+
+[node name="FloristsCard" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(545, 468)
+data = ExtResource("31")
+
+[node name="WickerChair" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(890, 440)
+container_id = &"wicker_chair"
+contents = NodePath("../MedicineBottle")
+open_title = "You lift the cushion..."
+open_message = "So this is where he keeps what he doesn't drink."
+style = 14
+tint = Color(0.5, 0.42, 0.27, 1)
+size = Vector2(116, 54)
+
+[node name="MedicineBottle" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(890, 440)
+data = ExtResource("32")
+
+[node name="Hamper" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(1390, 476)
+container_id = &"hamper"
+contents = NodePath("../PicnicPhotograph")
+open_title = "You open the hamper..."
+open_message = "Paper plates, never used, and a photograph."
+style = 6
+tint = Color(0.52, 0.38, 0.22, 1)
+size = Vector2(90, 62)
+
+[node name="PicnicPhotograph" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1390, 476)
+data = ExtResource("33")
+
+[node name="ToolChest" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(1960, 468)
+container_id = &"tool_chest"
+contents = NodePath("../FountainKey")
+open_title = "You open the tool chest..."
+open_message = "Every tool has its own place. One of them is made of brass."
+style = 0
+tint = Color(0.3, 0.3, 0.26, 1)
+size = Vector2(120, 62)
+
+[node name="FountainKey" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1960, 468)
+data = ExtResource("34")
+
+[node name="SoilBin" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(2085, 464)
+container_id = &"soil_bin"
+contents = NodePath("../GrateHook")
+open_title = "You feel about in the soil..."
+open_message = "Something cold and curved."
+style = 7
+tint = Color(0.3, 0.24, 0.18, 1)
+size = Vector2(80, 70)
+
+[node name="GrateHook" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(2085, 464)
+data = ExtResource("35")
+
+[node name="PlantStand" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(2200, 446)
+container_id = &"plant_stand"
+contents = NodePath("../HouseRules")
+open_title = "You open the plant stand..."
+open_message = "A card, printed for the guests. The last line was not."
+style = 4
+tint = Color(0.36, 0.34, 0.26, 1)
+size = Vector2(100, 42)
+
+[node name="HouseRules" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(2200, 446)
+data = ExtResource("36")
+
+[node name="NestBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(2080, 236)
+container_id = &"nest_box"
+contents = NodePath("../BlueCup")
+open_title = "You open the nest box..."
+open_message = "No eggs. There is steam coming out of it."
+style = 7
+tint = Color(0.45, 0.36, 0.24, 1)
+size = Vector2(62, 62)
+
+[node name="BlueCup" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(2080, 236)
+data = ExtResource("37")
+
+[node name="OrangeTub" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(700, 456)
+container_id = &"orange_tub"
+contents = NodePath("../UnopenedLetters")
+open_title = "You dig down among the roots..."
+open_message = "Oilcloth, tied with string. Someone wanted this to last."
+required_object = NodePath("../PottingTrowel")
+locked_title = "The earth is packed hard."
+locked_message = "It has not been dug for years, and your fingers won't do it. You need a proper trowel."
+style = 20
+tint = Color(0.45, 0.29, 0.18, 1)
+size = Vector2(136, 92)
+
+[node name="UnopenedLetters" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(700, 456)
+data = ExtResource("38")
+
+[node name="Fountain" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(1200, 428)
+container_id = &"fountain"
+contents = NodePath("../WaltersRing")
+open_title = "The water runs away..."
+open_message = "Leaves, coins, and one small gold thing."
+required_object = NodePath("../FountainKey")
+locked_title = "The water is black."
+locked_message = "Something shines at the bottom, but it is too deep to reach. There is a keyhole for the drain."
+style = 21
+tint = Color(0.56, 0.58, 0.56, 1)
+size = Vector2(190, 112)
+
+[node name="WaltersRing" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1200, 428)
+data = ExtResource("39")
+
+[node name="FloorGrate" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(1010, 592)
+container_id = &"floor_grate"
+contents = NodePath("../BoatTickets")
+open_title = "The grate lifts with a groan..."
+open_message = "A biscuit tin. In it are the things he could not burn."
+required_object = NodePath("../GrateHook")
+locked_title = "The grate is too heavy."
+locked_message = "There is a slot in the middle, for some kind of hook."
+style = 22
+tint = Color(0.34, 0.37, 0.4, 1)
+size = Vector2(112, 62)
+
+[node name="BoatTickets" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1010, 592)
+data = ExtResource("40")
+
+[node name="SeedCabinet" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(1810, 398)
+container_id = &"seed_cabinet"
+contents = NodePath("../PoppySeeds")
+open_title = "The little drawers unlock..."
+open_message = "The top row has no names on it. Only 'R.V.'"
+required_object = NodePath("../SeedCabinetKey")
+locked_title = "The seed drawers are locked."
+locked_message = "Who locks up seeds?"
+style = 18
+tint = Color(0.36, 0.4, 0.28, 1)
+size = Vector2(112, 146)
+
+[node name="PoppySeeds" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1810, 398)
+data = ExtResource("41")
+
+[node name="Stove" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
+position = Vector2(1645, 408)
+container_id = &"stove"
+contents = NodePath("../BurntDraft")
+open_title = "The stove door swings open..."
+open_message = "The ashes are cold. One page did not burn."
+required_object = NodePath("../StoveKey")
+locked_title = "The stove is locked."
+locked_message = "It takes a square key."
+style = 23
+tint = Color(0.2, 0.2, 0.22, 1)
+size = Vector2(96, 130)
+
+[node name="BurntDraft" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1645, 408)
+data = ExtResource("42")
+
+[node name="VanityBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(1480, 424)
+container_id = &"vanity_box"
+contents = NodePath("../PromiseCard")
+open_title = "The box opens at 1961..."
+open_message = "It smells of violets. There is a card on top."
+required_code = "1961"
+code_title = "Edith's Vanity Box"
+code_prompt = "Painted inside a wreath of violets: 'The year I came upstairs.'"
+code_hint_first = "Wrong. In which year did the housemaid marry the son? She let something go free that day."
+code_hint_second = "The label on the bird cage says 1961. The code is 1961."
+code_hint_first_after = 18
+code_hint_second_after = 21
+style = 1
+tint = Color(0.55, 0.33, 0.36, 1)
+size = Vector2(88, 46)
+
+[node name="PromiseCard" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1480, 424)
+data = ExtResource("43")
+
+[node name="FruitBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
+position = Vector2(1035, 464)
+container_id = &"fruit_box"
+contents = NodePath("../GardenersNote")
+open_title = "The box opens at 4207..."
+open_message = "A pipe, a pair of spectacles, and the truth."
+required_code = "4207"
+code_title = "The Box with Painted Fruit"
+code_prompt = "Four wheels, with a little fruit painted over each one: an orange, a lemon, a lime and a fig."
+code_hint_first = "Wrong. The gardener wrote down how many trees he had of each. Put them in the order of the pictures."
+code_hint_second = "Orange 4, lemon 2, lime none, fig 7. The code is 4207."
+code_hint_first_after = 18
+code_hint_second_after = 21
+style = 7
+tint = Color(0.42, 0.24, 0.16, 1)
+size = Vector2(88, 60)
+
+[node name="GardenersNote" parent="HiddenObjects" instance=ExtResource("8")]
+position = Vector2(1035, 464)
+data = ExtResource("44")
+
+[node name="RoomForeground" type="Node2D" parent="."]
+script = ExtResource("4")
+layer = 1
+room_size = Vector2(2560, 720)
+
+[node name="RoomCamera" type="Camera2D" parent="."]
+script = ExtResource("5")
+room_size = Vector2(2560, 720)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("6")
+
+[node name="HUD" parent="." instance=ExtResource("10")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("11")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("12")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("13")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("14")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." instance=ExtResource("15")]

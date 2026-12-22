@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"ironmongers_bill"
+display_name = "Ironmonger's Bill"
+description = "A bill from a shop in the town."
+collection_message = "You found the ironmonger's bill!"
+clue_text = "'One chain, twelve feet. One padlock. 4 February 1985. Sold to Mrs Crane.' She went and bought it herself."
+hint_text = "It is in the tea caddy, on the small table."
+placeholder_style = 553
+starts_visible = false

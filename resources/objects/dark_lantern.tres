@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"dark_lantern"
+display_name = "Dark Lantern"
+description = "A lantern with a sliding shutter."
+collection_message = "You found the dark lantern!"
+clue_text = "There are two hooks in here and only one lantern. Walter has taken the other, and gone on to the Library."
+hint_text = "It is inside the statue's base. The statue is not complete."
+placeholder_style = 472
+starts_visible = false

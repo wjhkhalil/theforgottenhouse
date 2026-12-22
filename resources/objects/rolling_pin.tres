@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"rolling_pin"
+display_name = "Rolling Pin"
+description = "A heavy beech rolling pin."
+collection_message = "You found the rolling pin!"
+clue_text = "There is no flour on it. Mrs Penny keeps it beside her at night. She is afraid of someone in this house."
+hint_text = "It is on the long table."
+placeholder_style = 401

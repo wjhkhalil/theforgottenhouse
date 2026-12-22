@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"long_cutters"
+display_name = "Long Cutters"
+description = "Heavy cutters with red handles."
+collection_message = "You found the long cutters!"
+clue_text = "Walter brought them. 'I had to use a saw last time,' he says."
+hint_text = "They are on the floor, below the shelves of coffins."
+placeholder_style = 564

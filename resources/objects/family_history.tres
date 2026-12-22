@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"family_history"
+display_name = "The Crane History"
+description = "A thick book with gilt edges."
+collection_message = "You found The Crane History!"
+clue_text = "'The Cranes: Two Hundred Years.' It stops in the spring of 1985. Under the last line someone has written: 'And then?'"
+hint_text = "It is lying on its side in the right-hand bookcase."
+placeholder_style = 482

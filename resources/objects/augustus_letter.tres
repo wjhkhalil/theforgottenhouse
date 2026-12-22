@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"augustus_letter"
+display_name = "Augustus's Letter"
+description = "A letter that was buried with him."
+collection_message = "You found Augustus's Letter!"
+clue_text = "'Lavinia, unlock the doors. You can't keep people by keeping them in. A.' She put it where nobody would ever read it."
+hint_text = "It is in the stone tomb. It opens to the family seal."
+placeholder_style = 582
+starts_visible = false

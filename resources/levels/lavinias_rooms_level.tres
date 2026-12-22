@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chapter_id = &"lavinias_rooms"
+room_name = "Lavinia's Rooms"
+intro_message = "Walter keeps watch by the door. His mother is dozing in the next room, and every sound you make fills the bar. Be slow, and it empties again. She is deaf on her left, so you can be a little bolder in the left half of the room. When the clock strikes, she hears nothing at all. Find the 30 hidden objects."
+hint_cooldown_seconds = 165.0
+hint_area_radius = 440.0
+hint_area_offset = 235.0
+chapter_title = "House Four - Chapter Seven Complete"
+chapter_hook = "Walter lifts the telephone. His burnt hands are quite steady. 'Hollowmere,' he says. 'I want the police. There is a special train still standing in your goods siding. It has eight seats. You will need them all.' Then he gives you the iron key. 'Go down and count them,' he says. Behind the bedroom door, the bed creaks."
+final_letter_title = "Is It Done?"
+final_letter_text = "I rang Hollowmere twice last night.
+
+The first time, it rang and rang. The second time somebody picked it up and did not speak. I said, 'Edith? Edith, is it done?' I could hear breathing. Edith would have said, 'Yes, Mrs Crane.'
+
+So it is not done.
+
+I have been very patient with everybody. I gave Walter a nursery. I gave Edith a profession. I gave seven people six years more than they were entitled to.
+
+Nobody has ever thanked me.
+
+I leave by the boat train in the morning. I shall miss the view.
+
+I must remember to have Walter signed for before I go."
+final_letter_signature = "- L.C."
+journal_memory_title = "Toby remembers"
+journal_memory_text = "She came to Hollowmere once. An old lady with grey gloves. She walked down the ward counting the beds. I said, 'Please, miss, is my mum all right?' She stopped and looked all round the room, to see where the noise was coming from. Then she went on counting."

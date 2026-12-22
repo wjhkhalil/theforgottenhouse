@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"lamp_cupboard_key"
+display_name = "Lamp Cupboard Key"
+description = "A key with a dab of green paint."
+collection_message = "You found the lamp cupboard key!"
+clue_text = "Somebody has been down here tonight already, and left the lamp cupboard ready for you."
+hint_text = "It is in the candle box, on the floor."
+placeholder_style = 592
+starts_visible = false

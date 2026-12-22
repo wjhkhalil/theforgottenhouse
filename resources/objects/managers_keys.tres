@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"managers_keys"
+display_name = "Manager's Keys"
+description = "A heavy ring of mill keys."
+collection_message = "You found the manager's keys!"
+clue_text = "Every door in the mill has a key here, and a label. There is none for the chain. His mother kept that one."
+hint_text = "They are sewn up inside the rocking horse. You need something to pick the stitches."
+placeholder_style = 445
+starts_visible = false

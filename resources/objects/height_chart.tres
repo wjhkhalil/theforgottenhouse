@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"height_chart"
+display_name = "Height Chart"
+description = "A paper ruler, pinned to the wall."
+collection_message = "You found the height chart!"
+clue_text = "'Walter, six years old today. 1942.' There is a mark for every birthday since. The top one is from this year."
+hint_text = "It is pinned to the wall beside the window."
+placeholder_style = 423

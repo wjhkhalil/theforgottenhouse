@@ -37,6 +37,7 @@ static var _list_closed: bool = false
 var _entries: Dictionary = {}
 var _compact: bool = false
 var _riddles: bool = false
+var _silhouette_grid: GridContainer = null
 
 var hint_cooldown_seconds: float = 3.0
 
@@ -57,12 +58,19 @@ func _ready() -> void :
 
 
 
-func setup(room_name: String, objects: Array[HiddenObject], use_riddles: bool = false) -> void :
+func setup(room_name: String, objects: Array[HiddenObject], use_riddles: bool = false, use_silhouettes: bool = false) -> void :
 	_room_label.text = room_name
 	for child in _objective_list.get_children():
 		child.queue_free()
 	_entries.clear()
 	_riddles = use_riddles
+	_silhouette_grid = null
+	if use_silhouettes:
+		_silhouette_grid = GridContainer.new()
+		_silhouette_grid.columns = 4
+		_silhouette_grid.add_theme_constant_override("h_separation", 5)
+		_silhouette_grid.add_theme_constant_override("v_separation", 5)
+		_objective_list.add_child(_silhouette_grid)
 	var required_count: = 0
 	for hidden_object in objects:
 		if hidden_object.data != null and hidden_object.data.is_required:
@@ -122,6 +130,8 @@ func mark_collected(object_id: StringName) -> void :
 	name_label.modulate = Color(1, 1, 1, 0.6)
 
 	name_label.text = (entry["data"] as HiddenObjectData).display_name
+	if _silhouette_grid != null:
+		icon.tooltip_text = name_label.text
 	var status_label: Label = entry["status_label"]
 	if status_label != null:
 		status_label.text = "Found!"
@@ -134,6 +144,28 @@ func get_entry_text(object_id: StringName) -> String:
 		return ""
 	return (_entries[object_id]["name_label"] as Label).text
 
+
+
+## Puts these objects at the end of the list, under a heading of their own. Returns the heading.
+func add_entry_group(title: String, object_ids: PackedStringArray) -> Label:
+	var heading: = Label.new()
+	heading.text = title
+	heading.add_theme_font_size_override("font_size", 14)
+	heading.add_theme_color_override("font_color", Color(0.95, 0.76, 0.48))
+	_objective_list.add_child(heading)
+	for object_id in object_ids:
+		if _entries.has(StringName(object_id)):
+			_objective_list.move_child(_entries[StringName(object_id)]["row"], -1)
+	_fit_objective_list.call_deferred()
+	return heading
+
+
+## Shows other words than the object's name, with or without its picture. Found objects keep their name.
+func set_entry_text(object_id: StringName, text: String, show_picture: bool) -> void :
+	if not _entries.has(object_id) or (_entries[object_id]["icon"] as ObjectIcon).is_collected:
+		return
+	(_entries[object_id]["name_label"] as Label).text = text
+	(_entries[object_id]["icon"] as ObjectIcon).hide_picture = not show_picture
 
 
 func set_hint_needs_ad(needs_ad: bool) -> void :
@@ -149,7 +181,25 @@ func set_gameplay_enabled(enabled: bool) -> void :
 	_hint_button.disabled = not enabled or _hint_cooling_down
 
 
+## One black shape in the grid. Its name appears as a tooltip once it is found.
+func _add_silhouette(object_data: HiddenObjectData) -> void :
+	var icon: = ObjectIcon.new()
+	icon.custom_minimum_size = Vector2(52, 52)
+	icon.object_data = object_data
+	icon.silhouette = true
+	icon.mouse_filter = Control.MOUSE_FILTER_PASS
+	var name_label: = Label.new()
+	name_label.text = "???"
+	name_label.hide()
+	icon.add_child(name_label)
+	_silhouette_grid.add_child(icon)
+	_entries[object_data.object_id] = {"icon": icon, "name_label": name_label, "status_label": null, "data": object_data}
+
+
 func _add_entry(object_data: HiddenObjectData) -> void :
+	if _silhouette_grid != null:
+		_add_silhouette(object_data)
+		return
 	var row: = HBoxContainer.new()
 	row.add_theme_constant_override("separation", 10)
 
@@ -194,6 +244,7 @@ func _add_entry(object_data: HiddenObjectData) -> void :
 
 	_objective_list.add_child(row)
 	_entries[object_data.object_id] = {
+		"row": row, 
 		"icon": icon, 
 		"name_label": name_label, 
 		"status_label": status_label, 

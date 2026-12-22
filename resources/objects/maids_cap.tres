@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"maids_cap"
+display_name = "Housemaid's Cap"
+description = "A frilled cap, starched long ago."
+collection_message = "You found the housemaid's cap!"
+clue_text = "The name tape says 'E. VANE'. Before Edith was a Crane, she scrubbed these floors."
+hint_text = "It hangs on the hooks by the back door."
+placeholder_style = 398

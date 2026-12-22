@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"insurance_claim"
+display_name = "Insurance Claim"
+description = "A claim form with a gold seal."
+collection_message = "You found the insurance claim!"
+clue_text = "'Crane's Mill, total loss by accident: 90,000 pounds.' It was paid in June 1985. So she was even paid for the fire."
+hint_text = "It is in the chest under the window."
+placeholder_style = 551
+starts_visible = false

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"stationmasters_log"
+display_name = "Stationmaster's Log"
+description = "A ledger with one page folded down."
+collection_message = "You found the stationmaster's log!"
+clue_text = "'2 a.m. Mrs Crane on the telephone again. Is it done? I said there was no sign of the train.'"
+hint_text = "It is in the stationmaster's desk drawer."
+placeholder_style = 392
+starts_visible = false

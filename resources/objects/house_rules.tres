@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"house_rules"
+display_name = "House Rules"
+description = "A printed card with one line added."
+collection_message = "You found the house rules!"
+clue_text = "Added in ink: 'Mrs Walter Crane may use the orangery from two until three, if we have no guests.'"
+hint_text = "It is in the drawer of the plant stand, at the far right."
+placeholder_style = 523
+starts_visible = false

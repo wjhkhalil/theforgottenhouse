@@ -1,141 +1,87 @@
-# House Four, Chapter One: Crane Halt — Chapter Script
+# House Four, Chapter One: Crane Halt
 
-Status: **writing done, not yet built.** Story outline: `docs/house_four_crane_house.md`.
-Date in the story: the night after Hollowmere, autumn 1952.
+Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Story outline: `docs/house_four_crane_house.md`. Set around 1991, the night after Hollowmere.
 
----
+The game reads its text from `resources/levels/crane_halt_level.tres` and `resources/objects/*.tres`.
 
-## Numbers (one step up from Ward Seven)
+## Numbers
 
-| | Ward Seven | **Crane Halt** |
+| | Ward Seven | Crane Halt |
 |---|---|---|
 | Objects | 23 | **24** |
-| Locked layers | 14 (12 containers, 2 code locks) | **15** (12 containers, 2 code locks, 1 key lock) |
-| Room size | two screens wide | **two screens wide** (a long platform) |
+| Locked layers | 19 | **20** (13 containers: 5 need a key, 2 need a code) |
 | Hint wait | 130 s | **135 s** |
-| Hint circle | 370 / 200 | **380 / 205** |
-| Code hints after | – | **10 and 13 wrong tries** (verify against Ward Seven's codes when building) |
+| Hint circle (radius / offset) | 370 / 200 | **380 / 205** |
+| Code hints after | 12 and 15 | **13 and 16** |
+| Room | 2024 wide | **2560 wide** |
 
-## The twist: the shunting train (`shunting_train.gd`)
+## The twist: `scripts/shunting_train.gd`
 
-A small goods engine shunts three open wagons up and down the siding, all the time.
-- **5 objects** ride in the wagons. They can only be clicked while their wagon is on screen and **stopped**. A click on a moving wagon does nothing: steam puffs and a short whistle play, but it is not counted as a miss.
-- One cycle: pull in (6 s), stop (8 s), pull out (6 s), out of sight (6–10 s, random).
-- The wagons stop in front of the waiting room, so the player sees the pattern from the first pass.
-- Inspector settings: wagon stop positions, timings, which objects ride in which wagon.
-- Phone: a drag while a wagon passes is still a look-around, never a click.
-- Notice on the first click at a moving wagon: **"Too Fast"** — *"Wait for the wagons to stop."*
+A goods engine shunts three wagons in and out: 6 s in, **8 s stopped**, 6 s out, 6 to 10 s away.
+Five objects ride in the wagons and can only be taken while they stand still. Clicking a moving one
+says "Too fast" and does not count as a wrong tap. Hints point at where the wagon will stop.
+Why it runs at night: the Cranes are clearing out the burnt mill before the police come.
 
-## Room texts
+## Texts
 
-**room_name:** `Crane Halt`
+**Intro:** Edith tore up eight tickets to the coast. Her real train was coming here, to a station on no timetable. The platform is two screens long: look left and right. A goods train shunts in and out, so wait for it to stop before you reach in. Find the 24 hidden objects.
 
-**intro_message:**
-> Edith tore up eight tickets to the coast: she meant to take the seven "some other way". The
-> railway's books show one special that night, from Hollowmere's goods siding to a stop on no
-> public timetable, with no town for it to serve. Rain on the gas lamps, a goods engine
-> shunting in the dark. The platform is two screens long: look left and right. Things ride in
-> the wagons, so wait for them to stop. Find the 24 hidden objects.
+**Hook:** High on the hill a motor car turns in at a pair of iron gates, and its headlamps go out. Behind the gates stands a great dark house with one window lit. Toby has not let go of the boot.
 
-**chapter_title:** `House Four - Chapter One Complete`
+**Letter, "Instructions to the Stationmaster":**
 
-**chapter_hook:**
-> On the hill above the halt, a motor car's headlamps sweep across the trees and stop at a pair
-> of iron gates. Beyond them, in a great dark house, one window is lit.
+Mr Pruitt,
+
+A special will stop at the halt tonight, at ten minutes to three. You will not be needed.
+
+My car will meet it. There are to be no porters, and the lamps at the far end are to be out. There will be eight passengers. None of them will require a return.
+
+Enter nothing in your book. If anyone should ask, there was no train.
+
+You have had a house on our land for thirty years, Mr Pruitt. I am sure you would like another thirty.
+
+*- Unsigned, on Crane House notepaper*
+
+**Journal, "Toby remembers":** We lived at 4 Mill Row. Mum was on the late shift, East Floor, and I took her supper up in a tin. I was on the stairs when I smelled the smoke. I ran for the fire door and it would not open. There was a chain on it. I told the doctor about the chain. I told him because he was a doctor.
 
 ## Locks
 
-| Lock | Type | Answer | Where the answer is |
-|---|---|---|---|
-| Stationmaster's office door | code | **0250** | the arrivals slate: *"Special from Hollowmere. Arr. 02.50. FOR THE FAMILY."* (0125 is already the Matron's Office code) |
-| Parcels safe | code | **1908** | the brass plaque: *"Crane Halt. Built for the Crane family, 1908."* |
-| Lost-property cage | key | the **cage key** | in the stationmaster's office |
+| Container | Needs |
+|---|---|
+| Ticket drawer | booking office key |
+| Trolley trunk | bale hook |
+| Lamp cupboard | gas lamp key |
+| Lever cabinet | signal box key |
+| Office door | code **0250** |
+| Parcels safe | code **1908** |
+| Property cage | cage key |
 
-**Code hints, office door:** 1st *"A special train was due here the night Ward 7 emptied. When did it arrive?"* · 2nd *"The slate by the waiting room door gives the time. Leave out the dot."*
-**Code hints, parcels safe:** 1st *"The safe is as old as the halt."* · 2nd *"Read the brass plaque on the station wall."*
+## Objects
 
-## Containers (12)
-
-1. Ticket window drawer
-2. Waiting room bench locker
-3. Fire bucket (under the sand)
-4. Porter's trolley trunk
-5. Lamp-room cupboard
-6. Signal-box lever cabinet
-7. Milk churn
-8. Stationmaster's office door (**code 0250**)
-9. Stationmaster's desk drawer (inside the office)
-10. Parcels safe (**code 1908**)
-11. Lost-property cage (**cage key**)
-12. Mail sack in wagon two (opens only while the wagon is stopped)
-
-## The 24 objects
-
-Each clue points somewhere: a later object, a lock, the letter or a later chapter (→).
-
-### Out on the platform (8)
-| # | Object | Description | Clue (shown on pickup) | Hint |
-|---|---|---|---|---|
-| 1 | **Special Train Pass** | A railway pass, damp. | *"'Special. Hollowmere goods siding to Crane Halt. Eight persons.' This was Edith's 'other way'."* → House Three's torn tickets | Caught in the edge of the platform, by the lamp post. |
-| 2 | **Brass Plaque Rubbing** | A pencil rubbing on thin paper. | *"'Crane Halt. Built for the Crane family, 1908.' A station for one family."* → safe code | Tucked behind the noticeboard. |
-| 3 | **Arrivals Slate** | A small chalk slate. | *"'Special from Hollowmere. Arr. 02.50. FOR THE FAMILY.' No other train is written on it."* → door code | Leaning by the waiting room door. |
-| 4 | **Gas Lamp Key** | An iron key with a T handle. | *"For turning lamps on and off. Someone put out every lamp at the far end last night."* → letter (lamps out) | Hanging on a hook on the lamp post. |
-| 5 | **Car Tyre Print** | A plaster cast of a tyre track. | *"A heavy motor car waited in the lane. Its tracks go up the hill road."* → the hook | In the mud past the gate, at the right end. |
-| 6 | **Porter's Cap** | A cap with a faded badge. | *"'Crane Halt'. There's no porter here now. The cap has been on the peg a long time."* → no porters | On the bench in the waiting room. |
-| 7 | **Rain-Soaked Glove** | A woman's black kid glove. | *"Good leather and a monogram: L.C. Not a glove anyone loses on purpose."* → Lavinia | Beside a puddle under the canopy. |
-| 8 | **Pocket Watch Chain** | A broken gold chain. | *"The watch is gone. The fob is a little crane bird in gold."* → the family | Under the edge of the porter's trolley. |
-
-### Riding in the wagons (5, only while stopped)
-| # | Object | Description | Clue | Hint |
-|---|---|---|---|---|
-| 9 | **Mill Badge** | A tin badge on a pin. | *"'Crane's Mill, East Floor, No. 112.' Toby goes very quiet. 'That's mine.'"* → mill, ch 4 | In the first wagon, among the coal. |
-| 10 | **Bale Hook** | A rusted mill hook. | *"The kind the mill workers carried. Someone has filed off the owner's mark."* | In the first wagon, by the side boards. |
-| 11 | **Coffin Plate** | A small brass plate, blank. | *"New, never engraved. There were seven more like it in the wagon's empty crate."* → the vault, ch 8 | In the second wagon. |
-| 12 | **Mail Sack Tag** | A canvas label. | *"'To be called for: The House.' Not a name. Just The House."* | In the second wagon, on the mail sack. |
-| 13 | **Pair of Blankets** | Grey blankets, folded tight. | *"Hollowmere's laundry mark. They were sent on ahead, for eight people."* → House Three | In the third wagon. |
-
-### Locked away (11)
-| # | Object | Found in | Description | Clue |
-|---|---|---|---|---|
-| 14 | **Lamp Wick Box** | lamp-room cupboard | A tin of new wicks. | *"Bought new, and never used. Whoever put the lamps out last night meant to light them again tonight."* |
-| 15 | **Signal Card** | signal-box lever cabinet | A card of signal orders. | *"'Special to stop at Crane Halt. All signals clear. No entry in the book.'"* |
-| 16 | **Sand-Covered Key Tag** | fire bucket | A wooden tag, no key. | *"'Office.' Someone took the key and left the tag. The office door has a lock with numbers too."* → office door |
-| 17 | **Milk Ticket** | milk churn | A dairy delivery ticket. | *"'Crane House. Extra milk, 8 persons, from Saturday.'"* → eight |
-| 18 | **Thermos Flask** | porter's trolley trunk | Still a little warm. | *"Sweet tea, laced with something bitter. The smell is the same as in the dispensary at Hollowmere."* → Vane's laudanum, ch 6 |
-| 19 | **Ticket Stubs** | ticket window drawer | Seven return halves. | *"Seven tickets back to Hollowmere, never handed out. No one was meant to go back."* |
-| 20 | **Stationmaster's Log** | desk drawer (office) | A ledger, open. | *"Last night: 'Special ordered by the House. Car to meet. Lamps out. Mrs Crane by telephone.'"* → the telephone, ch 7 |
-| 21 | **Cage Key** | office, on the wall board | A small iron key. | *"Labelled 'Lost Property'."* → the cage |
-| 22 | **Wedding Photograph** | parcels safe | Half a photograph, cut. | *"A groom outside a church: Walter Crane. The bride has been cut away."* → ch 2 |
-| 23 | **Visiting Card** | parcels safe | A cream card. | *"'Mrs Augustus Crane, Crane House.' Written on the back: 'Edith. The car will be there. L.'"* → Lavinia |
-| 24 | **Child's Shoe** | lost-property cage | A worn small boot. | *"Mill children wore boots like this. A label: 'Found at the Mill, 1946. Not claimed.'"* → the fire, ch 4 |
-
-## Toby's memory (journal entry, unlocked on finish)
-
-> I worked at Crane's Mill from when I was twelve. On the east floor you could hear the trains
-> stop at the halt below. We used to say the trains were for the family and the stairs were
-> for us. The night of the fire, I heard the whistle, and then I heard the doors.
-
-## Final letter
-
-**final_letter_title:** `Instructions to the Stationmaster`
-
-**final_letter_text:**
-> Mr Pruitt,
->
-> A special will stop at the halt tonight at a little before three. You will not be needed.
->
-> The car will meet the carriage. There are to be no porters, and the lamps at the far end are
-> to be out. There will be eight passengers. None will need a return.
->
-> Enter nothing in your book. If anyone asks, there was no train.
->
-> You have had a house on our land for thirty years, Mr Pruitt. I trust you will want another
-> thirty.
-
-**final_letter_signature:** *(none: written on Crane House notepaper, unsigned)*
-
-## Before building: checks
-
-- [x] House Three: the eight tickets were to the coast and torn up (`eight_tickets.tres`); Crane Halt is the "other way". Matches.
-- [ ] Check the new numbers pass `tests/gameplay_test.gd` against Ward Seven.
-- [x] 0250 and 1908 are not used by any lock in Houses One to Three.
+| Object | Where | Clue |
+|---|---|---|
+| Special Train Pass | platform | 'SPECIAL. Hollowmere goods siding to Crane Halt. Eight persons.' So this was Edith's 'some other way'. |
+| Plaque Rubbing | platform | 'Crane Halt. Built for the Crane family, 1908.' A whole railway station for one family. |
+| Arrivals Slate | platform | 'Special from Hollowmere, due 02.50. FOR THE FAMILY.' Nothing else is written on it. |
+| Lamplighter's Key | platform | It works the lamps and the lamp room too. Someone put out every lamp at the far end last night. |
+| Muddy Tyre Track | platform | A heavy motor car waited here for hours, then went back up the hill without its passengers. |
+| Black Kid Glove | platform | Two letters are stitched inside the cuff: 'L.C.' She came down here herself, in the rain, to wait. |
+| Mill Badge | wagon 1 | 'CRANE'S MILL. East Floor. J. HALE.' Toby holds it for a long time. 'That's my mum's.' |
+| Bale Hook | wagon 1 | From the mill, and black with soot. Good for prising things open. Somebody is clearing out the ruins, by night. |
+| Blank Coffin Plate | wagon 2 | No name on it yet. The seven were given theirs six years ago. So who is the eighth one for? |
+| Mail Sack Tag | wagon 2 | 'To be called for by THE HOUSE.' No name and no street. Nobody here needs to ask which house. |
+| Folded Blankets | wagon 3 | Hollowmere's laundry mark, and a number on every one, from 1 to 7. They were sent on ahead. |
+| Booking Office Key | Bench locker | Tagged 'Ticket Window'. No ticket has been sold here in years, but the key is shiny with use. |
+| Signal Box Key | Sand bucket | The tag says 'Signal Box'. Nobody drops a key into a fire bucket and smooths the sand by accident. |
+| Return Halves | Ticket drawer | Seven return halves to Hollowmere, all stamped 'NOT REQUIRED'. |
+| Thermos Flask | Trolley trunk | Sweet tea, with something bitter under the sugar. Toby knows the smell: it is Dr Vane's draught. |
+| Box of Lamp Wicks | Lamp cupboard | Not one of them used. The lamps at the far end did not fail. They were put out. |
+| Signal Orders | Lever cabinet | 'Special to have a clear road all the way. Make no entry in the book.' The order came from the house. |
+| Dairy Ticket | Milk churn | 'Crane House. Usual order.' No extra milk and no extra bread. Eight guests, and nobody told the kitchen. |
+| Lost Property Key | Office door | The block says 'Lost Property'. Underneath, someone has scratched: 'Forgive me. Pruitt.' |
+| Stationmaster's Log | Desk drawer | '2 a.m. Mrs Crane on the telephone again. Is it done? I said there was no sign of the train.' |
+| Cut Wedding Photograph | Parcels safe | 'Walter Crane, 1961.' The groom is smiling at someone. The scissors have taken her away. |
+| Child's Boot | Property cage | 'Found on the mill stairs, April 1985. Not claimed.' Toby puts his foot beside it. 'I was nine,' he says. |
+| Watch Chain | Clock case | The fob is a crane with one leg raised. The family put its bird on everything it owned. |
+| Lavinia's Card | Parcel hamper | 'Mrs Augustus Crane, Crane House.' On the back: 'Edith. The car will meet you. Bring them all. L.' |

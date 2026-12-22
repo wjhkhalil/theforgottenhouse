@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"mill_cutting"
+display_name = "Mill Fire Cutting"
+description = "A page cut from the local paper."
+collection_message = "You found the mill fire cutting!"
+clue_text = "'ELEVEN DEAD AT CRANE'S MILL. Seven survivors too ill to speak, nursed at the family's expense. Inquest to open on 3 May.' Walter was shown seven death certificates. He was never shown this."
+hint_text = "It is in the card table. Take off the sheet first."
+placeholder_style = 460
+starts_visible = false

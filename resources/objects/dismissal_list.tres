@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"dismissal_list"
+display_name = "Dismissal List"
+description = "A list with a line through every name."
+collection_message = "You found the dismissal list!"
+clue_text = "The butler, the nurse, two footmen, the gardener: all who were awake that night. 'Penny' is crossed out twice, then: 'No. She can cook.'"
+hint_text = "It is in the paper rack, near the bedroom door."
+placeholder_style = 554
+starts_visible = false

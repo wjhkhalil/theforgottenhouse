@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"picnic_photograph"
+display_name = "Picnic Photograph"
+description = "A sunny photograph of a crowd."
+collection_message = "You found the picnic photograph!"
+clue_text = "'Mill families' picnic, 1979.' Walter is sitting on the grass with a little boy on his knee. Toby looks at it. 'That's me,' he says."
+hint_text = "It is in the picnic hamper, to the right of the fountain."
+placeholder_style = 520
+starts_visible = false

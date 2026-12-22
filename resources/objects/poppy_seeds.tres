@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"poppy_seeds"
+display_name = "Poppy Seeds"
+description = "A paper packet that rattles."
+collection_message = "You found the poppy seeds!"
+clue_text = "'White poppy, for R.V.' So Dr Vane's draught began in here, among the oranges."
+hint_text = "They are in the cabinet of small drawers. The key is on green string."
+placeholder_style = 528
+starts_visible = false

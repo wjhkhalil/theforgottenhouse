@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"cheque_stubs"
+display_name = "Cheque Stubs"
+description = "A thick block of stubs on a string."
+collection_message = "You found the cheque stubs!"
+clue_text = "Twenty-four stubs, one for every quarter since the fire. She has not missed a single one."
+hint_text = "They are in the waste paper basket."
+placeholder_style = 495
+starts_visible = false

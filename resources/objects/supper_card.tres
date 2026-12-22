@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"supper_card"
+display_name = "Scorched Supper Card"
+description = "A card, burnt along one edge."
+collection_message = "You found the scorched supper card!"
+clue_text = "'Mr Walter. Tray to the nursery. His cup at 21.45, every night, without fail. L.C.'"
+hint_text = "It is in the warming oven of the range."
+placeholder_style = 412
+starts_visible = false

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"family_bible"
+display_name = "Family Bible"
+description = "A huge Bible with a brass clasp."
+collection_message = "You found the family bible!"
+clue_text = "On the first page: 'Lavinia, born 1907.' On the last: seven names, under Deaths, in pencil. Pencil rubs out."
+hint_text = "It is on the writing desk."
+placeholder_style = 535

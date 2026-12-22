@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"field_glasses"
+display_name = "Field Glasses"
+description = "Heavy black glasses on a strap."
+collection_message = "You found the field glasses!"
+clue_text = "They are pointed at the ruins of the mill. She has had that view for six years, and she has never drawn the curtain."
+hint_text = "They are on the window sill."
+placeholder_style = 536

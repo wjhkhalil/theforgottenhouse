@@ -53,6 +53,9 @@ var is_collected: bool = false
 
 var hint_anchor: Node2D = null
 
+## True for things that move about: hints always point at hint_anchor, not at the object.
+var hint_at_anchor: bool = false
+
 var _is_hovered: bool = false
 
 var _effect_progress: float = -1.0
@@ -127,7 +130,7 @@ func set_reachable(reachable: bool) -> void :
 
 
 func get_hint_position() -> Vector2:
-	if not visible and hint_anchor != null:
+	if hint_anchor != null and (hint_at_anchor or not visible):
 		return hint_anchor.global_position
 	return global_position
 

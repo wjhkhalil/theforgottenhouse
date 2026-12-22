@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"signal_box_key"
+display_name = "Signal Box Key"
+description = "An iron key, gritty with sand."
+collection_message = "You found the signal box key!"
+clue_text = "The tag says 'Signal Box'. Nobody drops a key into a fire bucket and smooths the sand by accident."
+hint_text = "It is in the red fire bucket."
+placeholder_style = 388
+starts_visible = false

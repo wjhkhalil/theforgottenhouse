@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"watch_chain"
+display_name = "Watch Chain"
+description = "A gold chain with no watch on it."
+collection_message = "You found the watch chain!"
+clue_text = "The fob is a crane with one leg raised. The family put its bird on everything it owned."
+hint_text = "It is caught inside the case of the station clock."
+placeholder_style = 380
+starts_visible = false

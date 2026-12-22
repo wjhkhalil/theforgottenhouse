@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"witness_form"
+display_name = "Witness Form"
+description = "A police form, already filled in."
+collection_message = "You found the witness form!"
+clue_text = "'I, Walter Crane, was there.' It took him six years to write five words, and he has pressed hard on every one."
+hint_text = "It is in the lamp cupboard. The key is in the candle box."
+placeholder_style = 587
+starts_visible = false

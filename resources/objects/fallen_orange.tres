@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"fallen_orange"
+display_name = "Fallen Orange"
+description = "A small, real orange."
+collection_message = "You found the fallen orange!"
+clue_text = "Lavinia counts them every morning. Toby puts it in his pocket. 'Let her count that,' he says."
+hint_text = "It has rolled across the floor, in front of the orange tree."
+placeholder_style = 505

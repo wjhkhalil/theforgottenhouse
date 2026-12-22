@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"tyre_cast"
+display_name = "Muddy Tyre Track"
+description = "One clean tread mark, pressed in clay."
+collection_message = "You found the muddy tyre track!"
+clue_text = "A heavy motor car waited here for hours, then went back up the hill without its passengers."
+hint_text = "Look on the ground near the gate, at the far right."
+placeholder_style = 377

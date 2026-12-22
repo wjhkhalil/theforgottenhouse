@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"embroidery_scissors"
+display_name = "Embroidery Scissors"
+description = "Tiny gilt scissors, very sharp."
+collection_message = "You found the embroidery scissors!"
+clue_text = "A sliver of photograph is caught in the hinge: a scrap of white veil."
+hint_text = "They are in the drawer of the long table."
+placeholder_style = 413
+starts_visible = false

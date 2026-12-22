@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"kid_glove"
+display_name = "Black Kid Glove"
+description = "A lady's glove, very fine, very old."
+collection_message = "You found the black kid glove!"
+clue_text = "Two letters are stitched inside the cuff: 'L.C.' She came down here herself, in the rain, to wait."
+hint_text = "It lies beside a puddle, outside the stationmaster's office."
+placeholder_style = 378

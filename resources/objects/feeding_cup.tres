@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"feeding_cup"
+display_name = "Invalid's Cup"
+description = "A china cup with a spout."
+collection_message = "You found the invalid's cup!"
+clue_text = "'Mr Walter' is painted on the base. There is a bitter crust inside. They give him what they gave the seven."
+hint_text = "It is on the long table."
+placeholder_style = 403

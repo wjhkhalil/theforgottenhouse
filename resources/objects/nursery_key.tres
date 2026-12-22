@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"nursery_key"
+display_name = "Nursery Key"
+description = "A brass key with a heart-shaped handle."
+collection_message = "You found the nursery key!"
+clue_text = "The nursery locks from the outside."
+hint_text = "It is in the key cupboard. It opens at the hour of Walter's cup."
+placeholder_style = 421
+starts_visible = false

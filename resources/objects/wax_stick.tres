@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"wax_stick"
+display_name = "Stick of Sealing Wax"
+description = "Grey wax, burnt down to a stub."
+collection_message = "You found the stick of sealing wax!"
+clue_text = "She has sealed a great many letters in this room. Not one of them asked for an answer."
+hint_text = "It is on the big desk, at the right-hand end."
+placeholder_style = 478

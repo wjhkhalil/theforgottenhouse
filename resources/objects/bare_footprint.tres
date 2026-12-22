@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"bare_footprint"
+display_name = "Bare Footprint"
+description = "A print in the dust, as clear as ink."
+collection_message = "You found the bare footprint!"
+clue_text = "A grown man, no shoes. He keeps close to the wall, where the boards don't creak. He has walked here at night before."
+hint_text = "It is on the floor near the small door, at the far left."
+placeholder_style = 448

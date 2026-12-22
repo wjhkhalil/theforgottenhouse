@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"winnies_wages"
+display_name = "Winnie's Wages"
+description = "A small brown pay packet."
+collection_message = "You found Winnie's Wages!"
+clue_text = "'W. Dace. Friday 12 April.' It has never been opened. They had stopped her ten pence for being late back from dinner."
+hint_text = "It is in the coffin marked Winifred Dace."
+placeholder_style = 579
+starts_visible = false

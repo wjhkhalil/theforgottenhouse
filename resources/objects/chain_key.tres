@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"chain_key"
+display_name = "The Chain Key"
+description = "A plain steel key on a gold chain."
+collection_message = "You found the the chain key!"
+clue_text = "It fits the padlock that was never opened. For six years she has worn it to dinner."
+hint_text = "It is in the jewel case. The key to it is very small."
+placeholder_style = 555
+starts_visible = false

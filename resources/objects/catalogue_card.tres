@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"catalogue_card"
+display_name = "Catalogue Card"
+description = "A card with a hole at the bottom."
+collection_message = "You found the catalogue card!"
+clue_text = "'The Cranes: Two Hundred Years. Case 2, shelf 7, book 19.' Someone has underlined every number."
+hint_text = "It is in the cabinet of small card drawers."
+placeholder_style = 498
+starts_visible = false

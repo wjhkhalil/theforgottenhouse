@@ -21,6 +21,8 @@ extends Resource
 
 
 @export var objective_riddles: bool = false
+## The object list shows only black shapes, no names, until an object is found.
+@export var objective_silhouettes: bool = false
 
 @export_group("Tutorial")
 
@@ -51,3 +53,10 @@ extends Resource
 @export var final_letter_title: String = "A Letter Left Behind"
 @export_multiline var final_letter_text: String = ""
 @export var final_letter_signature: String = ""
+## The letter appears in cipher first, set to this letter, then turns into plain words ("" = never).
+@export var final_letter_cipher: String = ""
+
+@export_group("Journal Memory")
+## A short memory added to the journal's clues when the chapter is finished ("" = none).
+@export var journal_memory_title: String = ""
+@export_multiline var journal_memory_text: String = ""

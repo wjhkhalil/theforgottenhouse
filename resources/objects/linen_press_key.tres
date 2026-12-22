@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"linen_press_key"
+display_name = "Linen Press Key"
+description = "A brass key on a blue ribbon."
+collection_message = "You found the linen press key!"
+clue_text = "Blue ribbon is for the linen press. A cook has no reason to hide it in the flour."
+hint_text = "It is in the flour bin."
+placeholder_style = 408
+starts_visible = false

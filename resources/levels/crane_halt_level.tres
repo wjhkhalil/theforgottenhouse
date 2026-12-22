@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chapter_id = &"crane_halt"
+room_name = "Crane Halt"
+intro_message = "Edith tore up eight tickets to the coast. Her real train was coming here, to a station on no timetable. The platform is two screens long: look left and right. A goods train shunts in and out, so wait for it to stop before you reach in. Find the 24 hidden objects."
+hint_cooldown_seconds = 135.0
+hint_area_radius = 380.0
+hint_area_offset = 205.0
+chapter_title = "House Four - Chapter One Complete"
+chapter_hook = "High on the hill a motor car turns in at a pair of iron gates, and its headlamps go out. Behind the gates stands a great dark house with one window lit. Toby has not let go of the boot."
+final_letter_title = "Instructions to the Stationmaster"
+final_letter_text = "Mr Pruitt,
+
+A special will stop at the halt tonight, at ten minutes to three. You will not be needed.
+
+My car will meet it. There are to be no porters, and the lamps at the far end are to be out. There will be eight passengers. None of them will require a return.
+
+Enter nothing in your book. If anyone should ask, there was no train.
+
+You have had a house on our land for thirty years, Mr Pruitt. I am sure you would like another thirty."
+final_letter_signature = "- Unsigned, on Crane House notepaper"
+journal_memory_title = "Toby remembers"
+journal_memory_text = "We lived at 4 Mill Row. Mum was on the late shift, East Floor, and I took her supper up in a tin. I was on the stairs when I smelled the smoke. I ran for the fire door and it would not open. There was a chain on it. I told the doctor about the chain. I told him because he was a doctor."

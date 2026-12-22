@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"burial_register"
+display_name = "Burial Register"
+description = "A long book with a clasp."
+collection_message = "You found the burial register!"
+clue_text = "'Seven received, 19 April 1985. Not opened, by order.' Even the priest had asked. He signed for them all the same."
+hint_text = "It is in the steel cupboard in the wall. The mason's marks will open it."
+placeholder_style = 583
+starts_visible = false

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"napkin_ring"
+display_name = "Napkin Ring"
+description = "A silver ring, hammered out of shape."
+collection_message = "You found the napkin ring!"
+clue_text = "You can still feel the letters: 'EDITH'. Walter had it made for her. Someone took a hammer to it."
+hint_text = "It is in the laundry basket."
+placeholder_style = 414
+starts_visible = false

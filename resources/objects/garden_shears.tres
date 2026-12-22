@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"garden_shears"
+display_name = "Garden Shears"
+description = "Long shears, rusty but for one place."
+collection_message = "You found the garden shears!"
+clue_text = "There is one bright new notch in the blade. Somebody has tried to cut through a chain with them, down at the vault."
+hint_text = "Its shadow has two points and two handles. It is on the floor, to the left of the orange tree."
+placeholder_style = 507

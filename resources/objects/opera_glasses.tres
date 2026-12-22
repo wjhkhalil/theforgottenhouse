@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"opera_glasses"
+display_name = "Opera Glasses"
+description = "Little pearl binoculars."
+collection_message = "You found the opera glasses!"
+clue_text = "Look at Lavinia's portrait through them. The painter has given her a gold chain, and on it hangs a plain steel key."
+hint_text = "They are under the first dust sheet on the carpet."
+placeholder_style = 453

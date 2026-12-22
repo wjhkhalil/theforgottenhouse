@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"catalogue_key"
+display_name = "Catalogue Key"
+description = "A thin key with a paper tag."
+collection_message = "You found the catalogue key!"
+clue_text = "The tag says 'Index'. Every book in this room has a number, and so has everything else in this house."
+hint_text = "It is in the cigar box, on top of the card drawers."
+placeholder_style = 484
+starts_visible = false

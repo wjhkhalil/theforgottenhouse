@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"sheet_music"
+display_name = "Sheet Music"
+description = "A song, copied out by hand."
+collection_message = "You found the sheet music!"
+clue_text = "'For Walter, from E.' She has written over the last line: 'When I may sit at the table, I shall play this for you.'"
+hint_text = "It is in the piano stool."
+placeholder_style = 465
+starts_visible = false

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"wedding_glass"
+display_name = "Wedding Glass"
+description = "A tall glass with a gold rim."
+collection_message = "You found the wedding glass!"
+clue_text = "'E. & W.' There were two of them. This one was used. Lavinia sent the other back to the shop."
+hint_text = "Its shadow has a thin stem. It is on the floor, below the iron table."
+placeholder_style = 511

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chapter_id = &"servants_hall"
+room_name = "The Servants' Hall"
+intro_message = "Mrs Penny, the cook, opens the back door before you can knock. 'Take what you need,' she whispers. 'Only be quick.' Tonight your list has no names, only shadows. Find the 25 things that match them, and leave the rest of the kitchen alone."
+hint_cooldown_seconds = 140.0
+hint_area_radius = 390.0
+hint_area_offset = 210.0
+objective_silhouettes = true
+chapter_title = "House Four - Chapter Two Complete"
+chapter_hook = "Far above, a bell that should not ring gives one dull knock. Mrs Penny looks at the ceiling. 'That's the nursery,' she says. 'He's awake.'"
+final_letter_title = "From the Cook's Drawer"
+final_letter_text = "To whoever comes in by my door,
+
+In 1961 Mr Walter brought Edith up those front steps as his wife. Madam looked her over and said, 'She may sit at my table when she has earned it.' Then she went in to dinner.
+
+Edith spent thirty years trying to earn that chair. I think it is why she did what she did.
+
+I am no better. In April 1985 they brought seven people into my kitchen, all smoke and blankets, and sat them on the long bench. I gave them hot milk. The doctor handed me something to put in it.
+
+I put it in.
+
+One of them was a little boy. He said thank you."
+final_letter_signature = "- Dorcas Penny, cook"
+journal_memory_title = "Toby remembers"
+journal_memory_text = "They didn't take us to a hospital after the fire. They took us to a big kitchen, and we sat in a row on a bench. A lady gave me hot milk in a blue cup. I told her about the chain, and she cried. Then I was very sleepy. When I woke up I was Seven."

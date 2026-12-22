@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"wilted_wreath"
+display_name = "Wilted Wreath"
+description = "A wreath gone brown and thin."
+collection_message = "You found the wilted wreath!"
+clue_text = "One of the eleven that were charged to the mill. They were never sent to the families. They were brought here, out of the way."
+hint_text = "It is on the wall, above the smallest coffin."
+placeholder_style = 566

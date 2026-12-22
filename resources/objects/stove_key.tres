@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"stove_key"
+display_name = "Stove Key"
+description = "A square iron key."
+collection_message = "You found the stove key!"
+clue_text = "It opens the stove. It was at the bottom of a flower pot, which is not where you keep a stove key."
+hint_text = "It is in the green flower pot on the bench."
+placeholder_style = 515
+starts_visible = false

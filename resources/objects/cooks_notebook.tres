@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"cooks_notebook"
+display_name = "Cook's Notebook"
+description = "A greasy notebook, held shut by a band."
+collection_message = "You found the cook's notebook!"
+clue_text = "'April 1985. Mr Walter came in at midnight, black with soot, his hands all burnt. Madam says I dreamed it.'"
+hint_text = "It is under the loose hearthstone. You need something to lift it."
+placeholder_style = 418
+starts_visible = false

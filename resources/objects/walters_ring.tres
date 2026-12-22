@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"walters_ring"
+display_name = "Walter's Ring"
+description = "A plain gold ring, green with age."
+collection_message = "You found Walter's Ring!"
+clue_text = "'E. & W. 1961.' His mother took it off his finger while he slept. He has been looking for it ever since."
+hint_text = "It is in the fountain. Let the water out first."
+placeholder_style = 526
+starts_visible = false

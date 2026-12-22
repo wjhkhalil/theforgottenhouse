@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"hush_money"
+display_name = "Roll of Banknotes"
+description = "Old notes, tied with red tape."
+collection_message = "You found the roll of banknotes!"
+clue_text = "'With thanks for your discretion. L.C.' It is dated April 1985. Not one note has been spent."
+hint_text = "It is in the bread crock on the table."
+placeholder_style = 411
+starts_visible = false

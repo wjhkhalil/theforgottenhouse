@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"walking_stick"
+display_name = "Silver-Topped Stick"
+description = "A black cane with a silver crane's head."
+collection_message = "You found the silver-topped stick!"
+clue_text = "It is wet. The lady of the house came in by the servants' door tonight, so that nobody would see her."
+hint_text = "It leans by the back door."
+placeholder_style = 406

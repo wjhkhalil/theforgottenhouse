@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"flag_pin"
+display_name = "Flag Pin"
+description = "A pin with a small black flag."
+collection_message = "You found the flag pin!"
+clue_text = "It was stuck in the wall map, at Hollowmere. There is not one other pin on the whole map."
+hint_text = "It is stuck in the big map on the wall."
+placeholder_style = 477

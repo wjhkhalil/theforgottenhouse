@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"telephone_card"
+display_name = "Telephone Card"
+description = "A little card in a brass frame."
+collection_message = "You found the telephone card!"
+clue_text = "'Hollowmere, 4170. Ring until she answers.' So the voice on the matron's telephone came from this room."
+hint_text = "It is on the wall, next to the telephone."
+placeholder_style = 537

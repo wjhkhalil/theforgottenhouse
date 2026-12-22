@@ -1,0 +1,369 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/crane_halt_art.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/shunting_train.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/rainfall.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/room_camera.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="7"]
+[ext_resource type="Resource" path="res://resources/levels/crane_halt_level.tres" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="13"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="16"]
+[ext_resource type="Resource" path="res://resources/objects/special_train_pass.tres" id="17"]
+[ext_resource type="Resource" path="res://resources/objects/plaque_rubbing.tres" id="18"]
+[ext_resource type="Resource" path="res://resources/objects/arrivals_slate.tres" id="19"]
+[ext_resource type="Resource" path="res://resources/objects/gas_lamp_key.tres" id="20"]
+[ext_resource type="Resource" path="res://resources/objects/tyre_cast.tres" id="21"]
+[ext_resource type="Resource" path="res://resources/objects/kid_glove.tres" id="22"]
+[ext_resource type="Resource" path="res://resources/objects/mill_badge.tres" id="23"]
+[ext_resource type="Resource" path="res://resources/objects/bale_hook.tres" id="24"]
+[ext_resource type="Resource" path="res://resources/objects/coffin_plate.tres" id="25"]
+[ext_resource type="Resource" path="res://resources/objects/mail_sack_tag.tres" id="26"]
+[ext_resource type="Resource" path="res://resources/objects/folded_blankets.tres" id="27"]
+[ext_resource type="Resource" path="res://resources/objects/booking_office_key.tres" id="28"]
+[ext_resource type="Resource" path="res://resources/objects/signal_box_key.tres" id="29"]
+[ext_resource type="Resource" path="res://resources/objects/ticket_stubs.tres" id="30"]
+[ext_resource type="Resource" path="res://resources/objects/thermos_flask.tres" id="31"]
+[ext_resource type="Resource" path="res://resources/objects/wick_box.tres" id="32"]
+[ext_resource type="Resource" path="res://resources/objects/signal_card.tres" id="33"]
+[ext_resource type="Resource" path="res://resources/objects/milk_ticket.tres" id="34"]
+[ext_resource type="Resource" path="res://resources/objects/cage_key.tres" id="35"]
+[ext_resource type="Resource" path="res://resources/objects/stationmasters_log.tres" id="36"]
+[ext_resource type="Resource" path="res://resources/objects/wedding_photograph.tres" id="37"]
+[ext_resource type="Resource" path="res://resources/objects/childs_boot.tres" id="38"]
+[ext_resource type="Resource" path="res://resources/objects/watch_chain.tres" id="39"]
+[ext_resource type="Resource" path="res://resources/objects/crane_card.tres" id="40"]
+
+[node name="CraneHalt" type="Node2D" node_paths=PackedStringArray("keypad_lock", "room_camera")]
+script = ExtResource("1")
+level_data = ExtResource("8")
+keypad_lock = NodePath("KeypadLock")
+room_camera = NodePath("RoomCamera")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("2")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("3")
+room_size = Vector2(2560, 720)
+
+[node name="ShuntingTrain" type="Node2D" parent="."]
+script = ExtResource("4")
+cargo = [NodePath("../HiddenObjects/MillBadge"), NodePath("../HiddenObjects/BaleHook"), NodePath("../HiddenObjects/CoffinPlate"), NodePath("../HiddenObjects/MailSackTag"), NodePath("../HiddenObjects/FoldedBlankets")]
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="SpecialTrainPass" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1780, 540)
+rotation = 0.12
+data = ExtResource("17")
+
+[node name="PlaqueRubbing" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(532, 296)
+rotation = 0.1
+data = ExtResource("18")
+
+[node name="ArrivalsSlate" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(712, 418)
+rotation = 0.08
+data = ExtResource("19")
+
+[node name="GasLampKey" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(350, 344)
+rotation = 0.2
+data = ExtResource("20")
+
+[node name="TyreCast" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(2205, 524)
+data = ExtResource("21")
+
+[node name="KidGlove" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1345, 526)
+rotation = -0.3
+data = ExtResource("22")
+
+[node name="MillBadge" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1002, 578)
+rotation = 0.15
+data = ExtResource("23")
+
+[node name="BaleHook" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1112, 576)
+rotation = -0.2
+data = ExtResource("24")
+
+[node name="CoffinPlate" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1278, 578)
+rotation = -0.1
+data = ExtResource("25")
+
+[node name="MailSackTag" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1386, 576)
+rotation = 0.2
+data = ExtResource("26")
+
+[node name="FoldedBlankets" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1600, 574)
+data = ExtResource("27")
+
+[node name="BenchLocker" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
+position = Vector2(450, 424)
+container_id = &"bench_locker"
+contents = NodePath("../BookingOfficeKey")
+open_title = "You lift the bench seat..."
+open_message = "Old timetables, a dead umbrella, and a key on a string."
+style = 0
+tint = Color(0.36, 0.25, 0.17, 1)
+size = Vector2(150, 46)
+
+[node name="BookingOfficeKey" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(450, 424)
+data = ExtResource("28")
+
+[node name="SandBucket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
+position = Vector2(880, 426)
+container_id = &"sand_bucket"
+contents = NodePath("../SignalBoxKey")
+open_title = "You dig through the sand..."
+open_message = "Something hard, down at the bottom."
+style = 6
+tint = Color(0.55, 0.12, 0.1, 1)
+size = Vector2(46, 50)
+
+[node name="SignalBoxKey" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(880, 428)
+data = ExtResource("29")
+
+[node name="TicketDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
+position = Vector2(970, 374)
+container_id = &"ticket_drawer"
+contents = NodePath("../TicketStubs")
+open_title = "The booking office key turns..."
+open_message = "The drawer slides out. No money, only tickets."
+required_object = NodePath("../BookingOfficeKey")
+locked_title = "The ticket drawer is locked."
+locked_message = "A small brass lock under the ticket window. The clerk must have kept the key close by, somewhere to sit."
+style = 4
+tint = Color(0.42, 0.27, 0.16, 1)
+size = Vector2(96, 30)
+
+[node name="TicketStubs" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(970, 374)
+rotation = 0.05
+data = ExtResource("30")
+
+[node name="TrolleyTrunk" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
+position = Vector2(600, 494)
+container_id = &"trolley_trunk"
+contents = NodePath("../ThermosFlask")
+open_title = "You lever the hasp with the bale hook..."
+open_message = "It gives with a crack. A travelling rug, eight tin cups and a flask."
+required_object = NodePath("../BaleHook")
+locked_title = "The trunk is strapped and nailed."
+locked_message = "The lid is nailed down. You need something strong to prise it open. There may be a tool in the wagons."
+style = 0
+tint = Color(0.36, 0.25, 0.17, 1)
+size = Vector2(116, 62)
+
+[node name="ThermosFlask" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(600, 494)
+rotation = 0.3
+data = ExtResource("31")
+
+[node name="LampCupboard" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
+position = Vector2(215, 328)
+container_id = &"lamp_cupboard"
+contents = NodePath("../WickBox")
+open_title = "The lamplighter's key turns..."
+open_message = "Shelves of glass chimneys, and one tin that was never opened."
+required_object = NodePath("../GasLampKey")
+locked_title = "The lamp room cupboard is locked."
+locked_message = "It has a square iron keyhole. The lamplighter would have carried a key like that."
+style = 3
+tint = Color(0.2, 0.3, 0.26, 1)
+size = Vector2(92, 124)
+
+[node name="WickBox" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(215, 330)
+data = ExtResource("32")
+
+[node name="LeverCabinet" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
+position = Vector2(1960, 288)
+container_id = &"lever_cabinet"
+contents = NodePath("../SignalCard")
+open_title = "The signal box key turns, grating with sand..."
+open_message = "A row of levers, all pulled to CLEAR, and a card clipped to the last one."
+required_object = NodePath("../SignalBoxKey")
+locked_title = "The lever cabinet is locked."
+locked_message = "The signals are all set to clear and locked that way. Someone has hidden the key."
+style = 3
+tint = Color(0.36, 0.24, 0.16, 1)
+size = Vector2(84, 92)
+
+[node name="SignalCard" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1960, 288)
+data = ExtResource("33")
+
+[node name="MilkChurn" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
+position = Vector2(2140, 426)
+container_id = &"milk_churn"
+contents = NodePath("../MilkTicket")
+open_title = "You twist off the lid..."
+open_message = "Empty and dry. A ticket is stuck inside the lid."
+style = 6
+tint = Color(0.5, 0.53, 0.56, 1)
+size = Vector2(50, 72)
+
+[node name="MilkTicket" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(2140, 428)
+data = ExtResource("34")
+
+[node name="OfficeDoor" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
+position = Vector2(1220, 344)
+container_id = &"office_door"
+contents = NodePath("../CageKey")
+open_title = "The lock clicks round to 0250..."
+open_message = "A cold stove, a neat desk, and a board of keys with one still on it."
+required_code = "0250"
+code_title = "The Stationmaster's Office"
+code_prompt = "A brass lock with four wheels. On a card, in shaky writing: 'Set to the last train I shall ever meet.'"
+code_hint_first = "Wrong. One special train was due here from Hollowmere. When?"
+code_hint_second = "The slate by the waiting room says: due 02.50. The code is 0250."
+code_hint_first_after = 13
+code_hint_second_after = 16
+style = 3
+tint = Color(0.17, 0.25, 0.22, 1)
+size = Vector2(98, 190)
+
+[node name="CageKey" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1220, 352)
+rotation = 0.1
+data = ExtResource("35")
+
+[node name="DeskDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
+position = Vector2(1420, 398)
+container_id = &"desk_drawer"
+contents = NodePath("../StationmastersLog")
+open_title = "You reach in through the window..."
+open_message = "The desk drawer slides open. A ledger, and a pen snapped in half."
+style = 4
+tint = Color(0.42, 0.27, 0.16, 1)
+size = Vector2(92, 30)
+
+[node name="StationmastersLog" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1420, 398)
+data = ExtResource("36")
+
+[node name="ParcelsSafe" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
+position = Vector2(1090, 410)
+container_id = &"parcels_safe"
+contents = NodePath("../WeddingPhotograph")
+open_title = "The dial clicks round to 1908..."
+open_message = "Nobody posted this. Somebody could not bear to burn it."
+required_code = "1908"
+code_title = "The Parcels Safe"
+code_prompt = "A small green safe. The maker's plate says: 'Fitted new, the year the station opened.'"
+code_hint_first = "Wrong. The safe is exactly as old as the station. Something here must give the year."
+code_hint_second = "The plaque rubbing says: 'Built for the Crane family, 1908.' The code is 1908."
+code_hint_first_after = 13
+code_hint_second_after = 16
+style = 5
+tint = Color(0.2, 0.26, 0.24, 1)
+size = Vector2(64, 62)
+
+[node name="WeddingPhotograph" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1090, 412)
+data = ExtResource("37")
+
+[node name="PropertyCage" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
+position = Vector2(1660, 382)
+container_id = &"property_cage"
+contents = NodePath("../ChildsBoot")
+open_title = "The cage door squeals open..."
+open_message = "Six years of dust, and one small thing on the bottom shelf."
+required_object = NodePath("../CageKey")
+locked_title = "The lost property cage is locked."
+locked_message = "A tall iron cage, labelled 'Lost Property'. The key will be with the stationmaster."
+style = 3
+tint = Color(0.28, 0.31, 0.34, 1)
+size = Vector2(116, 126)
+
+[node name="ChildsBoot" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1660, 398)
+data = ExtResource("38")
+
+[node name="ClockCase" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
+position = Vector2(760, 220)
+container_id = &"clock_case"
+contents = NodePath("../WatchChain")
+open_title = "You open the clock case..."
+open_message = "The hands stopped at ten to three. Something has jammed the pendulum."
+style = 3
+tint = Color(0.34, 0.22, 0.14, 1)
+size = Vector2(54, 92)
+
+[node name="WatchChain" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(760, 222)
+data = ExtResource("39")
+
+[node name="ParcelHamper" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
+position = Vector2(1480, 496)
+container_id = &"parcel_hamper"
+contents = NodePath("../CraneCard")
+open_title = "You lift the wicker lid..."
+open_message = "Straw, a bottle of good brandy, and a card tucked under the ribbon."
+style = 6
+tint = Color(0.55, 0.42, 0.26, 1)
+size = Vector2(108, 64)
+
+[node name="CraneCard" parent="HiddenObjects" instance=ExtResource("9")]
+position = Vector2(1480, 498)
+rotation = -0.1
+data = ExtResource("40")
+
+[node name="RoomForeground" type="Node2D" parent="."]
+z_index = 2
+script = ExtResource("3")
+layer = 1
+room_size = Vector2(2560, 720)
+
+[node name="Rainfall" type="Node2D" parent="."]
+z_index = 2
+script = ExtResource("5")
+room_size = Vector2(2560, 720)
+
+[node name="RoomCamera" type="Camera2D" parent="."]
+script = ExtResource("6")
+room_size = Vector2(2560, 720)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+z_index = 3
+script = ExtResource("7")
+
+[node name="HUD" parent="." instance=ExtResource("11")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("12")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("13")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("14")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("15")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." instance=ExtResource("16")]

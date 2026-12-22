@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"guidebook"
+display_name = "Gallery Guidebook"
+description = "A thin booklet for visitors."
+collection_message = "You found the gallery guidebook!"
+clue_text = "'Crane's Mill was opened by Josiah Crane in 1874. The Gallery is closed until further notice.' It has been closed since the fire."
+hint_text = "It is on the second window sill."
+placeholder_style = 451

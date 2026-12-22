@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"button_hook"
+display_name = "Button Hook"
+description = "A steel hook with a bone handle."
+collection_message = "You found the button hook!"
+clue_text = "For small tight things: boots, gloves, and stitches that somebody has sewn up in a hurry."
+hint_text = "It is on the toy shelf."
+placeholder_style = 426

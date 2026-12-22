@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"ivory_knife"
+display_name = "Ivory Knife"
+description = "A thin, blunt-looking knife."
+collection_message = "You found the ivory knife!"
+clue_text = "For cutting the pages of books, and stitches. Something in this room has been sewn up more than once."
+hint_text = "It is in the work basket."
+placeholder_style = 549
+starts_visible = false

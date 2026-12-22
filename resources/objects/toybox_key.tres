@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"toybox_key"
+display_name = "Toy Box Key"
+description = "A key painted bright red."
+collection_message = "You found the toy box key!"
+clue_text = "The paint is new on the handle and worn off the teeth. He opens that box often."
+hint_text = "The clockwork duck is carrying it. Catch the duck first."
+placeholder_style = 428

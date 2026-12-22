@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"servants_bell"
+display_name = "Nursery Bell"
+description = "A brass bell from the servants' board."
+collection_message = "You found the nursery bell!"
+clue_text = "Its label says 'NURSERY'. No child has lived here for fifty years, but the clapper is wrapped in cloth, to keep it quiet."
+hint_text = "It has been taken down and left on the desk."
+placeholder_style = 399

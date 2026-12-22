@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"custody_telegram"
+display_name = "Crumpled Telegram"
+description = "A telegram, screwed up into a ball."
+collection_message = "You found the crumpled telegram!"
+clue_text = "'EDITH CRANE IN CUSTODY STOP ALL SEVEN SAFE STOP.' It came at breakfast. She has told nobody in the house."
+hint_text = "It is on the carpet, near the wardrobe."
+placeholder_style = 534

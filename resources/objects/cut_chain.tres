@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"cut_chain"
+display_name = "Cut Chain"
+description = "A loop of chain, still padlocked."
+collection_message = "You found the cut chain!"
+clue_text = "The padlock never opened. One link has been sawn through, from the outside. This is how the seven got out."
+hint_text = "It is in the strongbox. It opens at the minute Walter left the mill."
+placeholder_style = 447
+starts_visible = false

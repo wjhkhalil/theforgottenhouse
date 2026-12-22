@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"silver_handbell"
+display_name = "Silver Handbell"
+description = "A small bell with a crane on the handle."
+collection_message = "You found the silver handbell!"
+clue_text = "One ring of this, and the whole house used to stand up. Walter has stuffed a sock inside it."
+hint_text = "It is on the lamp table, at the far left."
+placeholder_style = 532

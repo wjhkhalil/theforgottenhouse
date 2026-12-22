@@ -77,7 +77,7 @@ func _ready() -> void :
 
 	var objects: = _find_hidden_objects()
 	_containers = _find_containers()
-	hud.setup(_chapter_name(), objects, level_data.objective_riddles)
+	hud.setup(_chapter_name(), objects, level_data.objective_riddles, level_data.objective_silhouettes)
 
 	game_manager.object_collected.connect(_on_object_collected)
 	game_manager.progress_changed.connect(hud.update_progress)
@@ -502,6 +502,7 @@ func _on_room_completed() -> void :
 	_result["wrong_taps"] = game_manager.wrong_taps
 	_result["best_time"] = SaveManager.get_result(_chapter_id()).get("best_time", game_manager.elapsed_seconds)
 	SaveManager.remember_chapter_letter(_chapter_id(), level_data)
+	SaveManager.record_clue(_chapter_id(), level_data.journal_memory_title, level_data.journal_memory_text)
 	SaveManager.complete_chapter(_chapter_id())
 	_set_searching_enabled(false)
 	hint_highlight.hide_area()
@@ -534,7 +535,7 @@ func _reveal_final_letter() -> void :
 	if letter_popup.is_open():
 		return
 	game_manager.final_letter_revealed = true
-	letter_popup.open(level_data.final_letter_title, level_data.final_letter_text, level_data.final_letter_signature)
+	letter_popup.open(level_data.final_letter_title, level_data.final_letter_text, level_data.final_letter_signature, level_data.final_letter_cipher)
 
 
 

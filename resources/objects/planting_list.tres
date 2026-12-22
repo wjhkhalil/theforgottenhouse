@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"planting_list"
+display_name = "Planting List"
+description = "A list in green pencil."
+collection_message = "You found the planting list!"
+clue_text = "'Fig 7. Lime none. Orange 4. Lemon 2.' He was a careful man. He wrote everything down, and hid most of it."
+hint_text = "It is in the seed box, on the bench at the left."
+placeholder_style = 514
+starts_visible = false

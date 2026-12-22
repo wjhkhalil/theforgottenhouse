@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"poor_box_key"
+display_name = "Poor Box Key"
+description = "A thin brass key."
+collection_message = "You found the poor box key!"
+clue_text = "Lavinia had it hidden, in case anyone gave money to the wrong poor."
+hint_text = "It is inside the kneeler, at the far right."
+placeholder_style = 591
+starts_visible = false

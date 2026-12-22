@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"relief_slip"
+display_name = "Relief Fund Slip"
+description = "A bank slip with a red stamp."
+collection_message = "You found the relief fund slip!"
+clue_text = "'Mill Families' Relief Fund, 412 pounds.' It was all paid into one account: 'House repairs.'"
+hint_text = "It is in the red collection box."
+placeholder_style = 467
+starts_visible = false

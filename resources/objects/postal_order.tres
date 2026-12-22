@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"postal_order"
+display_name = "Postal Order"
+description = "A small green money order."
+collection_message = "You found the postal order!"
+clue_text = "'For Toby's keep, two pounds. J. Hale.' His mother sent one every month. Lavinia cashed them all."
+hint_text = "It is in the coal box, by the fire."
+placeholder_style = 496
+starts_visible = false

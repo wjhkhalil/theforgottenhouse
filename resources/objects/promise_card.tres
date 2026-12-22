@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"promise_card"
+display_name = "Lavinia's Promise"
+description = "A thick white card."
+collection_message = "You found Lavinia's Promise!"
+clue_text = "'My dear Edith. Bring me all seven, and you shall have your place. L.' It came with white lilies. Nobody had ever sent her flowers."
+hint_text = "It is in Edith's vanity box. It opens with the year she came upstairs."
+placeholder_style = 530
+starts_visible = false

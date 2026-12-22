@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"cupids_arrow"
+display_name = "Cupid's Arrow"
+description = "A stone arrow, snapped in half."
+collection_message = "You found the cupid's arrow!"
+clue_text = "It broke off the statue in the fountain. He is still aiming at the chair where Edith used to sit."
+hint_text = "Its shadow has feathers at one end. It is on the floor, by the stove."
+placeholder_style = 512

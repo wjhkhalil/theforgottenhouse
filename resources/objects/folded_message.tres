@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"folded_message"
+display_name = "Folded Message"
+description = "A page torn from a picture book."
+collection_message = "You found the folded message!"
+clue_text = "'Edith. Whatever she has promised you, do not get on that train. W.' It never left this room."
+hint_text = "The clockwork engine is carrying it. Catch the engine first."
+placeholder_style = 432

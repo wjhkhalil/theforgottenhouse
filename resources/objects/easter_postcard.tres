@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"easter_postcard"
+display_name = "Easter Postcard"
+description = "A postcard with a yellow chick."
+collection_message = "You found the easter postcard!"
+clue_text = "'Having a lovely Easter at Auntie's on Mill Row. On Friday she's taking me to see the big machines. Home Sunday! Love, Ivy.' It never reached Sheffield."
+hint_text = "It is under the seat of the red sofa. Take off the sheet first."
+placeholder_style = 463
+starts_visible = false

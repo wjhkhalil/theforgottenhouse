@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"masons_tally"
+display_name = "Mason's Tally"
+description = "Marks scratched into the stone."
+collection_message = "You found the mason's tally!"
+clue_text = "'Places cut. Right wall 9. Floor 3. Left wall 14.' There has always been plenty of room for Cranes."
+hint_text = "It is on the wall, above the eighth coffin."
+placeholder_style = 567

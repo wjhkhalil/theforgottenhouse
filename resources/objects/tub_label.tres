@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"tub_label"
+display_name = "Tub Label"
+description = "A wooden label on a spike."
+collection_message = "You found the tub label!"
+clue_text = "'Edith's oranges. DO NOT DIG.' It is in the gardener's writing. Walter has dug up every tub but this one: he could not read it in the dark."
+hint_text = "It is on the floor, by the big orange tree."
+placeholder_style = 503

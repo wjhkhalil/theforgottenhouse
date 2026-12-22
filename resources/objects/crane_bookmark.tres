@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"crane_bookmark"
+display_name = "Silk Bookmark"
+description = "A grey ribbon with a crane sewn on it."
+collection_message = "You found the silk bookmark!"
+clue_text = "It was marking a page in a medical book: 'With enough laudanum, a patient may appear to be dead.'"
+hint_text = "It is hanging out of a book, low down on the left bookcase."
+placeholder_style = 479

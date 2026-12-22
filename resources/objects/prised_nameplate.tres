@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"prised_nameplate"
+display_name = "Prised Nameplate"
+description = "A small gilt plate with bent corners."
+collection_message = "You found the prised nameplate!"
+clue_text = "'EDITH, WIFE OF WALTER.' There is a pale patch on the wall where her portrait used to hang."
+hint_text = "It has been kicked away along the floor, near the red sofa."
+placeholder_style = 450

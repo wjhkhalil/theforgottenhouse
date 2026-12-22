@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chapter_id = &"library"
+room_name = "The Library"
+intro_message = "Every bell in the house is ringing. Walter has just left: the green lamps are still warm. Your list is in Lavinia's cipher. Find the Cipher Wheel first, then turn it until a page makes sense. Its rim tells you which three letters to try. Find the 28 hidden objects."
+hint_cooldown_seconds = 155.0
+hint_area_radius = 420.0
+hint_area_offset = 225.0
+chapter_title = "House Four - Chapter Five Complete"
+chapter_hook = "The curtain at the end stirs. Behind it a glass door stands open, and the air smells of wet earth and oranges. Then all the bells stop, at once. That is worse. Beyond the door one low lamp is burning, and on the glass wall a shadow lifts its hand."
+final_letter_title = "The Last Entry"
+final_letter_text = "Twenty-four quarters, paid in full.
+
+The police have R.V. He will talk. Men like that always do, once nobody is paying them.
+
+So the keeping is over. E. will bring the seven to me tonight, by the special.
+
+The vault is dry. It has been ready for six years, and the names are already on the plates.
+
+E. asked me who the eighth place was for. I told her that it was hers. I said it was high time she came home to the family.
+
+She was so happy that she cried.
+
+I did not tell her which place I meant."
+final_letter_signature = "- L.C."
+final_letter_cipher = "L"
+journal_memory_title = "Toby remembers"
+journal_memory_text = "Four times a year we got a proper dinner. Meat, and a pudding. Dr Vane came round first and counted us out loud, one to seven, and wrote it down. Sam said it must be somebody's birthday. It wasn't. It was the day the money came. He had to count us to get paid."

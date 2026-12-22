@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"marble_hand"
+display_name = "Marble Hand"
+description = "A white hand, one finger pointing."
+collection_message = "You found the marble hand!"
+clue_text = "It has been snapped off a statue. Old Josiah was pointing at something, and somebody did not like it."
+hint_text = "It is under a dust sheet, to the right of the statue."
+placeholder_style = 455

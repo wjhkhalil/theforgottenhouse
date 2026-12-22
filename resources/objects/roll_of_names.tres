@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"roll_of_names"
+display_name = "Roll of Names"
+description = "A page in careful handwriting."
+collection_message = "You found the roll of names!"
+clue_text = "Toby has written out the seven names in his best hand. He has left room above them for eleven more."
+hint_text = "It is on the floor, to the left of the smallest coffin."
+placeholder_style = 565

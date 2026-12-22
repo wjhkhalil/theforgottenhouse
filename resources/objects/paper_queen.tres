@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"paper_queen"
+display_name = "Paper Queen"
+description = "A puppet from the toy theatre."
+collection_message = "You found the paper queen!"
+clue_text = "She has Lavinia's face, cut from a photograph. Her strings run down to a little paper boy."
+hint_text = "It is in the toy theatre. The drummer has the winding key."
+placeholder_style = 444
+starts_visible = false

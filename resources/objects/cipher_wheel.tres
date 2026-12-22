@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"cipher_wheel"
+display_name = "Cipher Wheel"
+description = "Two brass rings, each with the whole alphabet."
+collection_message = "You found the cipher wheel!"
+clue_text = "Engraved round the rim: 'First the family. Then the son. Last of all, myself.' Three pages, and one letter to set for each."
+hint_text = "It is on the big desk, in the light of the green lamp."
+placeholder_style = 475

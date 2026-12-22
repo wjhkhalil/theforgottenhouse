@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"milk_ticket"
+display_name = "Dairy Ticket"
+description = "A delivery ticket, damp at the edges."
+collection_message = "You found the dairy ticket!"
+clue_text = "'Crane House. Usual order.' No extra milk and no extra bread. Eight guests, and nobody told the kitchen."
+hint_text = "It is in the milk churn."
+placeholder_style = 389
+starts_visible = false

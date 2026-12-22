@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"table_napkin"
+display_name = "Folded Napkin"
+description = "Fresh white linen, with an E on it."
+collection_message = "You found the folded napkin!"
+clue_text = "So Lavinia kept her promise to Edith, in her own way. She did lay a place for her."
+hint_text = "It is in the eighth coffin. The key is in a flower urn."
+placeholder_style = 581
+starts_visible = false

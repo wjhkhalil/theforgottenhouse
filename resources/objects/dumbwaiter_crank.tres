@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"dumbwaiter_crank"
+display_name = "Lift Handle"
+description = "An iron handle with a wooden grip."
+collection_message = "You found the lift handle!"
+clue_text = "It winds the little food lift. The lift goes to one room only: the nursery."
+hint_text = "It is in the cupboard under the plates. You need the butler's keys."
+placeholder_style = 416
+starts_visible = false

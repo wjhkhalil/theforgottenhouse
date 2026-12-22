@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+chapter_id = &"long_gallery"
+room_name = "The Long Gallery"
+intro_message = "Bare footprints lead into the dark. Under the eyes of eight dead Cranes, everything is covered in dust sheets. Click a sheet to pull it off, then wait for the dust to settle. Pull off too many at once and you will not see a thing. Find the 27 hidden objects."
+hint_cooldown_seconds = 150.0
+hint_area_radius = 410.0
+hint_area_offset = 220.0
+chapter_title = "House Four - Chapter Four Complete"
+chapter_hook = "At the far end a door stands ajar, with green light behind it, and somebody is whispering numbers. Then the clock strikes twelve. Upstairs a door opens. For a moment there is no sound at all. Then every bell in the house begins to ring."
+final_letter_title = "Behind the Frame"
+final_letter_text = "My dear Lavinia,
+
+It went just as you wished. The jury was out for nine minutes.
+
+Dr Vane was excellent. He told them that the seven are far too ill to be questioned. Nobody asked to see them.
+
+There was one awkward moment. A Mrs Hale stood up at the back, and said there had been a chain on that door all winter. I told her that grief plays tricks on us. She said, 'Then what is my boy's excuse for being ill?' I had her helped outside.
+
+I have marked photograph 14 'not shown'. Do keep it somewhere safer than my office.
+
+You will never hear of this again."
+final_letter_signature = "- Hugh Ferrars, Coroner"
+journal_memory_title = "Toby remembers"
+journal_memory_text = "Mum wasn't on the East Floor that night. They had sent her down to the packing room, and nobody told me. When I got outside I saw her right across the yard. She was shouting my name. I waved. The nurse said, 'You'll see her tomorrow.' I kept on asking if it was tomorrow yet."

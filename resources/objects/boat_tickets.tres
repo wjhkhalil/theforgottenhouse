@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"boat_tickets"
+display_name = "Two Boat Tickets"
+description = "Two tickets, never torn."
+collection_message = "You found the two boat tickets!"
+clue_text = "'Two to Halifax, June 1965. Mr and Mrs W. Crane.' She stood on the quay until dark. The next year she went to Hollowmere."
+hint_text = "They are under the grate in the floor. You need a hook to lift it."
+placeholder_style = 527
+starts_visible = false

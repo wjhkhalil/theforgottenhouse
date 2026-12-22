@@ -24,6 +24,7 @@ const HOUSES: Array[Dictionary] = [
 	{"id": "ashworth_manor", "title": "House One: Ashworth Manor", "finished": true}, 
 	{"id": "blackwater_boathouse", "title": "House Two: The Blackwater Boathouse", "finished": true}, 
 	{"id": "hollowmere_sanatorium", "title": "House Three: Hollowmere Sanatorium", "finished": true}, 
+	{"id": "crane_house", "title": "House Four: Crane House", "finished": true}, 
 ]
 
 const CHAPTERS: Array[Dictionary] = [
@@ -52,6 +53,14 @@ const CHAPTERS: Array[Dictionary] = [
 	{"id": "dispensary", "house": "hollowmere_sanatorium", "title": "Chapter Five: The Dispensary", "scene": "res://scenes/dispensary.tscn"}, 
 	{"id": "matrons_office", "house": "hollowmere_sanatorium", "title": "Chapter Six: The Matron's Office", "scene": "res://scenes/matrons_office.tscn"}, 
 	{"id": "ward_seven", "house": "hollowmere_sanatorium", "title": "Chapter Seven: Ward Seven", "scene": "res://scenes/ward_seven.tscn"}, 
+	{"id": "crane_halt", "house": "crane_house", "title": "Chapter One: Crane Halt", "scene": "res://scenes/crane_halt.tscn"}, 
+	{"id": "servants_hall", "house": "crane_house", "title": "Chapter Two: The Servants' Hall", "scene": "res://scenes/servants_hall.tscn"}, 
+	{"id": "nursery", "house": "crane_house", "title": "Chapter Three: The Nursery", "scene": "res://scenes/nursery.tscn"}, 
+	{"id": "long_gallery", "house": "crane_house", "title": "Chapter Four: The Long Gallery", "scene": "res://scenes/long_gallery.tscn"}, 
+	{"id": "library", "house": "crane_house", "title": "Chapter Five: The Library", "scene": "res://scenes/library.tscn"}, 
+	{"id": "orangery", "house": "crane_house", "title": "Chapter Six: The Orangery", "scene": "res://scenes/orangery.tscn"}, 
+	{"id": "lavinias_rooms", "house": "crane_house", "title": "Chapter Seven: Lavinia's Rooms", "scene": "res://scenes/lavinias_rooms.tscn"}, 
+	{"id": "crane_vault", "house": "crane_house", "title": "Chapter Eight: The Crane Vault", "scene": "res://scenes/crane_vault.tscn"}, 
 ]
 
 

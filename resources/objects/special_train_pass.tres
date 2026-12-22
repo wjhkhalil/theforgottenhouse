@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"special_train_pass"
+display_name = "Special Train Pass"
+description = "A railway pass, soft with rain."
+collection_message = "You found the special train pass!"
+clue_text = "'SPECIAL. Hollowmere goods siding to Crane Halt. Eight persons.' So this was Edith's 'some other way'."
+hint_text = "It has blown against the foot of the third lamp post."
+placeholder_style = 373

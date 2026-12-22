@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"call_slips"
+display_name = "Call Slips"
+description = "A pad of small pink slips."
+collection_message = "You found the call slips!"
+clue_text = "'Hollowmere, 01.40: no reply. Hollowmere, 02.10: somebody picked it up, and breathed.' That was you."
+hint_text = "They are in the telephone cupboard. It opens with the number she rings most."
+placeholder_style = 560
+starts_visible = false

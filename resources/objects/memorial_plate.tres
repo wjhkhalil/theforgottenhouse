@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"memorial_plate"
+display_name = "Memorial Plate"
+description = "A bronze plate with a crane on it."
+collection_message = "You found the memorial plate!"
+clue_text = "'In memory of the eleven.' There are no names. A note is stuck to the back: 'Names are extra.'"
+hint_text = "It is behind the chained grille. You need the long cutters."
+placeholder_style = 585
+starts_visible = false

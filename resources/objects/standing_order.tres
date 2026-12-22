@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"standing_order"
+display_name = "Standing Order"
+description = "A bank form with a firm signature."
+collection_message = "You found the standing order!"
+clue_text = "'To R.V., Hollowmere, for keeping: 150 pounds, every quarter, until I say stop. L. Crane.' So this is where the money came from."
+hint_text = "It is in the drawer of the big desk."
+placeholder_style = 494
+starts_visible = false

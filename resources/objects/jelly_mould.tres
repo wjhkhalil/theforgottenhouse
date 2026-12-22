@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"jelly_mould"
+display_name = "Copper Jelly Mould"
+description = "A copper mould with a bird on top."
+collection_message = "You found the copper jelly mould!"
+clue_text = "The Crane bird again. Even the puddings in this house had to show who they belonged to."
+hint_text = "It stands on the shelf above the range."
+placeholder_style = 397

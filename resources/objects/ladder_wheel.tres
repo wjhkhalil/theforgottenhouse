@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"ladder_wheel"
+display_name = "Ladder Wheel"
+description = "A brass wheel with a rubber rim."
+collection_message = "You found the ladder wheel!"
+clue_text = "Without it the library ladder will not roll. Somebody did not want the top shelf to be reached."
+hint_text = "It is in the urn on the mantelpiece."
+placeholder_style = 488
+starts_visible = false

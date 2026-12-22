@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+object_id = &"page_of_workings"
+display_name = "Page of Workings"
+description = "A page covered in pencilled letters."
+collection_message = "You found the page of workings!"
+clue_text = "'A to B? A to C? A to D?' Walter was guessing in the dark. He got one page right, and pressed so hard that his pencil broke."
+hint_text = "It is on the floor, in front of the desk."
+placeholder_style = 485
