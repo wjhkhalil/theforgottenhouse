@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/prised_nameplate_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the prised nameplate!"
 clue_text = "'EDITH, WIFE OF WALTER.' There is a pale patch on the wall where her portrait used to hang."
 hint_text = "It has been kicked away along the floor, near the red sofa."
 placeholder_style = 450
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

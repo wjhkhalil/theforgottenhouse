@@ -135,7 +135,11 @@ func _ready() -> void :
 		_show_keypad()
 	else:
 		_start_searching()
-	AudioManager.play_music()
+	AudioManager.enter_room(level_data.room_sound, level_data.sounds)
+
+
+func _exit_tree() -> void :
+	AudioManager.leave_room(level_data.room_sound)
 
 
 func _process(_delta: float) -> void :
@@ -383,7 +387,8 @@ func _on_object_collected(object_data: HiddenObjectData) -> void :
 func _on_container_opened(container: OpenableContainer) -> void :
 	hint_highlight.hide_area()
 	notification_popup.show_message(container.open_title, container.open_message, 3.5)
-	AudioManager.play_sfx("open")
+	var heavy: = container.style in [OpenableContainer.ContainerStyle.COFFIN, OpenableContainer.ContainerStyle.TOMB]
+	AudioManager.play_sfx("coffin_open" if heavy else "open", "open")
 	Haptics.open()
 	_save_room_progress()
 

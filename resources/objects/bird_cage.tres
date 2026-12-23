@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/bird_cage_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the empty bird cage!"
 clue_text = "'Edith's finch. Let go in 1961.' On the day she came to live upstairs, she opened the cage."
 hint_text = "Its shadow has bars. It is on the floor, to the right of the orange tree."
 placeholder_style = 508
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

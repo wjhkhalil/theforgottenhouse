@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/wooden_crane_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "It came down with the empty plates. Under the wing, in a grown man'
 hint_text = "It is in the food lift. You need the handle."
 placeholder_style = 419
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,6 +1,19 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
 [ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/room_orangery.wav" id="room_sound"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/collect.wav" id="s_collect"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/hint.wav" id="s_hint"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/open.wav" id="s_open"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/unlock.wav" id="s_unlock"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/wrong.wav" id="s_wrong"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/miss.wav" id="s_miss"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/click.wav" id="s_click"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/keypress.wav" id="s_keypress"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/paper.wav" id="s_paper"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/complete.wav" id="s_complete"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/lamp_roll.wav" id="s_lamp_roll"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/walter_comes.wav" id="s_walter_comes"]
 
 [resource]
 script = ExtResource("1")
@@ -30,3 +43,19 @@ Come to the halt. Stand where I can see you."
 final_letter_signature = "- Edith"
 journal_memory_title = "Toby remembers"
 journal_memory_text = "Sam used to do shadow animals on the ward wall, when the night lamp was low. A dog, a swan, a rabbit for Winnie. One night he did a man with his arms held out. He said, 'Who's that, then?' and nobody knew. I did. I just couldn't think where I'd seen him."
+room_sound = ExtResource("room_sound")
+sounds = {
+"collect": ExtResource("s_collect"),
+"hint": ExtResource("s_hint"),
+"open": ExtResource("s_open"),
+"unlock": ExtResource("s_unlock"),
+"wrong": ExtResource("s_wrong"),
+"miss": ExtResource("s_miss"),
+"click": ExtResource("s_click"),
+"keypress": ExtResource("s_keypress"),
+"paper": ExtResource("s_paper"),
+"complete": ExtResource("s_complete"),
+"lamp_roll": ExtResource("s_lamp_roll"),
+"walter_comes": ExtResource("s_walter_comes"),
+"pause": ExtResource("s_click")
+}

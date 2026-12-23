@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/vault_candle_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the row of candle stubs!"
 clue_text = "Walter was let out one day a year, to light them. He has never missed an April. He thought that they were in here."
 hint_text = "They are on the floor, by the eighth coffin."
 placeholder_style = 569
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/jam_jar_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the jam jar!"
 clue_text = "'Mill Row brambles, 1984.' Toby picked them. 'We used to bring them up to the kitchen door,' he says."
 hint_text = "It is on the top shelf, near the back door."
 placeholder_style = 407
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

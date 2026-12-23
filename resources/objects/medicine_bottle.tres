@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/medicine_bottle_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "'Mr W. Crane. One spoonful at 21.45. R. Vane.' It is still nearly f
 hint_text = "It is under the cushion of the wicker chair."
 placeholder_style = 519
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

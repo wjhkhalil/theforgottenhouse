@@ -1,6 +1,10 @@
 # House Four, Chapter Two: The Servants' Hall
 
-Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Status: **playable, with final artwork and sound.**
+
+The full-size pictures are in `art_source/house_four/servants_hall/`. To change one, replace it there and run
+`python3 tools/install_servants_hall_art.py`.
+
 Story outline: `docs/house_four_crane_house.md`. The same night as Crane Halt.
 
 The game reads its text from `resources/levels/servants_hall_level.tres` and `resources/objects/*.tres`.

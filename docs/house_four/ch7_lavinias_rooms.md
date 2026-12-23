@@ -1,6 +1,10 @@
 # House Four, Chapter Seven: Lavinia's Rooms
 
-Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Status: **playable, with final artwork and sound.**
+
+The full-size pictures are in `art_source/house_four/lavinias_rooms/`. To change one, replace it there and run
+`python3 -B tools/install_lavinias_rooms_art.py`. The wall safe is the one from the Library.
+
 Story outline: `docs/house_four_crane_house.md`. The same night, about half past twelve.
 
 The game reads its text from `resources/levels/lavinias_rooms_level.tres` and `resources/objects/*.tres`.

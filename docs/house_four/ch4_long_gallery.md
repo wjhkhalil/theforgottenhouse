@@ -1,6 +1,9 @@
 # House Four, Chapter Four: The Long Gallery
 
-Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Status: **playable, with final artwork and sound.**
+
+The full-size pictures are in `art_source/house_four/long_gallery/`. To change one, replace it there and run
+`python3 tools/join_long_gallery.py` (background only) and `python3 tools/install_long_gallery_art.py`.
 Story outline: `docs/house_four_crane_house.md`. The same night, just before midnight.
 
 The game reads its text from `resources/levels/long_gallery_level.tres` and `resources/objects/*.tres`.

@@ -1,6 +1,10 @@
 # House Four, Chapter Five: The Library
 
-Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Status: **playable, with final artwork and sound.**
+
+The full-size pictures are in `art_source/house_four/library/`. To change one, replace it there and run
+`python3 -B tools/install_library_art.py`.
+
 Story outline: `docs/house_four_crane_house.md`. The same night, just after midnight.
 
 The game reads its text from `resources/levels/library_level.tres` and `resources/objects/*.tres`.

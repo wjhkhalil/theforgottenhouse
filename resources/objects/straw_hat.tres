@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/straw_hat_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the straw hat!"
 clue_text = "The band says 'Head Gardener'. He was sent away the week after the fire. He left his hat, and a few other things, for someone to find."
 hint_text = "Its shadow is wide and flat. It is on the floor, below the seed drawers."
 placeholder_style = 513
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

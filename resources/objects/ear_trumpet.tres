@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/ear_trumpet_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the ear trumpet!"
 clue_text = "So Lavinia is deaf in one ear. The strap is worn on the left side. It may be worth remembering."
 hint_text = "It is on the mantelpiece, over the fire."
 placeholder_style = 480
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

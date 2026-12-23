@@ -1,6 +1,8 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/walking_stick_v1.png" id="tex"]
+[ext_resource type="Texture2D" path="res://assets/objects/walking_stick_icon_v1.png" id="icon"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +13,5 @@ collection_message = "You found the silver-topped stick!"
 clue_text = "It is wet. The lady of the house came in by the servants' door tonight, so that nobody would see her."
 hint_text = "It leans by the back door."
 placeholder_style = 406
+texture = ExtResource("tex")
+icon_texture = ExtResource("icon")

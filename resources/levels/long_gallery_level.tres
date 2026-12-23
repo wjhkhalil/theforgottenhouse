@@ -1,6 +1,18 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
 [ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/room_long_gallery.wav" id="room_sound"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/collect.wav" id="s_collect"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/hint.wav" id="s_hint"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/open.wav" id="s_open"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/unlock.wav" id="s_unlock"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/wrong.wav" id="s_wrong"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/miss.wav" id="s_miss"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/click.wav" id="s_click"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/keypress.wav" id="s_keypress"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/paper.wav" id="s_paper"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/complete.wav" id="s_complete"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/sheet.wav" id="s_sheet"]
 
 [resource]
 script = ExtResource("1")
@@ -27,3 +39,18 @@ You will never hear of this again."
 final_letter_signature = "- Hugh Ferrars, Coroner"
 journal_memory_title = "Toby remembers"
 journal_memory_text = "Mum wasn't on the East Floor that night. They had sent her down to the packing room, and nobody told me. When I got outside I saw her right across the yard. She was shouting my name. I waved. The nurse said, 'You'll see her tomorrow.' I kept on asking if it was tomorrow yet."
+room_sound = ExtResource("room_sound")
+sounds = {
+"collect": ExtResource("s_collect"),
+"hint": ExtResource("s_hint"),
+"open": ExtResource("s_open"),
+"unlock": ExtResource("s_unlock"),
+"wrong": ExtResource("s_wrong"),
+"miss": ExtResource("s_miss"),
+"click": ExtResource("s_click"),
+"keypress": ExtResource("s_keypress"),
+"paper": ExtResource("s_paper"),
+"complete": ExtResource("s_complete"),
+"sheet": ExtResource("s_sheet"),
+"pause": ExtResource("s_click")
+}

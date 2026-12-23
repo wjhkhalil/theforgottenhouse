@@ -340,6 +340,10 @@ The game runs silently without audio files. Built-in generated tones are used as
 * **Music:** put `assets/audio/music/ambient.ogg` in place. It starts automatically on the
   menu and in the room. To make it loop, select the file, open the **Import** tab,
   tick **Loop**, then click **Reimport**.
+* **House Four** has its own sounds in `assets/audio/house_four/`, made by `tools/make_house_four_sounds.py`.
+  Each room names its background (**Room Sound**) and effects (**Sounds**) in its `resources/levels/*_level.tres`.
+  To use a recording instead, put your file there in the same format and name, or choose another file in the level.
+  Test: `godot --headless --path . res://tests/house_four_sound_test.tscn`
 * **New sounds:** call `AudioManager.play_sfx("my_sound")` and add `my_sound.ogg` to `assets/audio/sfx/`.
 
 ---

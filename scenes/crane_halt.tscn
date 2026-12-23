@@ -40,6 +40,36 @@
 [ext_resource type="Resource" path="res://resources/objects/childs_boot.tres" id="38"]
 [ext_resource type="Resource" path="res://resources/objects/watch_chain.tres" id="39"]
 [ext_resource type="Resource" path="res://resources/objects/crane_card.tres" id="40"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_wagon_back_v1.png" id="art_crane_halt_wagon_back"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_wagon_front_v1.png" id="art_crane_halt_wagon_front"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_engine_v1.png" id="art_crane_halt_engine"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_bench_locker_closed_v1.png" id="art_crane_halt_bench_locker_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_bench_locker_open_v1.png" id="art_crane_halt_bench_locker_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_sand_bucket_closed_v1.png" id="art_crane_halt_sand_bucket_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_sand_bucket_open_v1.png" id="art_crane_halt_sand_bucket_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_ticket_drawer_closed_v1.png" id="art_crane_halt_ticket_drawer_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_ticket_drawer_open_v1.png" id="art_crane_halt_ticket_drawer_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_trolley_trunk_closed_v1.png" id="art_crane_halt_trolley_trunk_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_trolley_trunk_open_v1.png" id="art_crane_halt_trolley_trunk_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_lamp_cupboard_closed_v1.png" id="art_crane_halt_lamp_cupboard_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_lamp_cupboard_open_v1.png" id="art_crane_halt_lamp_cupboard_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_lever_cabinet_closed_v1.png" id="art_crane_halt_lever_cabinet_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_lever_cabinet_open_v1.png" id="art_crane_halt_lever_cabinet_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_milk_churn_closed_v1.png" id="art_crane_halt_milk_churn_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_milk_churn_open_v1.png" id="art_crane_halt_milk_churn_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_office_door_closed_v1.png" id="art_crane_halt_office_door_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_office_door_open_v1.png" id="art_crane_halt_office_door_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_desk_drawer_closed_v1.png" id="art_crane_halt_desk_drawer_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_desk_drawer_open_v1.png" id="art_crane_halt_desk_drawer_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_parcels_safe_closed_v1.png" id="art_crane_halt_parcels_safe_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_parcels_safe_open_v1.png" id="art_crane_halt_parcels_safe_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_property_cage_closed_v1.png" id="art_crane_halt_property_cage_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_property_cage_open_v1.png" id="art_crane_halt_property_cage_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_clock_case_closed_v1.png" id="art_crane_halt_clock_case_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_clock_case_open_v1.png" id="art_crane_halt_clock_case_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_parcel_hamper_closed_v1.png" id="art_crane_halt_parcel_hamper_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_halt_parcel_hamper_open_v1.png" id="art_crane_halt_parcel_hamper_open"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/crane_halt_background_v1.png" id="art_background"]
 
 [node name="CraneHalt" type="Node2D" node_paths=PackedStringArray("keypad_lock", "room_camera")]
 script = ExtResource("1")
@@ -54,97 +84,137 @@ script = ExtResource("2")
 [node name="RoomBackground" type="Node2D" parent="."]
 script = ExtResource("3")
 room_size = Vector2(2560, 720)
+replacement_texture = ExtResource("art_background")
 
 [node name="ShuntingTrain" type="Node2D" parent="."]
 script = ExtResource("4")
 cargo = [NodePath("../HiddenObjects/MillBadge"), NodePath("../HiddenObjects/BaleHook"), NodePath("../HiddenObjects/CoffinPlate"), NodePath("../HiddenObjects/MailSackTag"), NodePath("../HiddenObjects/FoldedBlankets")]
+wagon_size = Vector2(270, 63)
+rail_y = 662.0
+wagon_back_texture = ExtResource("art_crane_halt_wagon_back")
+wagon_front_texture = ExtResource("art_crane_halt_wagon_front")
+engine_texture = ExtResource("art_crane_halt_engine")
 
 [node name="HiddenObjects" type="Node2D" parent="."]
 unique_name_in_owner = true
 
 [node name="SpecialTrainPass" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1780, 540)
+position = Vector2(1700, 487)
 rotation = 0.12
 data = ExtResource("17")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PlaqueRubbing" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(532, 296)
+position = Vector2(526, 272)
 rotation = 0.1
 data = ExtResource("18")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ArrivalsSlate" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(712, 418)
-rotation = 0.08
+position = Vector2(752, 424)
+rotation = 0.05
 data = ExtResource("19")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="GasLampKey" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(350, 344)
-rotation = 0.2
+position = Vector2(356, 330)
+rotation = 0.1
 data = ExtResource("20")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="TyreCast" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(2205, 524)
+position = Vector2(2190, 482)
 data = ExtResource("21")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="KidGlove" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1345, 526)
-rotation = -0.3
+position = Vector2(1330, 494)
+rotation = -0.2
 data = ExtResource("22")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.12, 1.12, 1.18, 1)
 
 [node name="MillBadge" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1002, 578)
+position = Vector2(1002, 557)
 rotation = 0.15
 data = ExtResource("23")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="BaleHook" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1112, 576)
+position = Vector2(1112, 555)
 rotation = -0.2
 data = ExtResource("24")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.5, 1.5, 1.55, 1)
 
 [node name="CoffinPlate" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1278, 578)
+position = Vector2(1278, 557)
 rotation = -0.1
 data = ExtResource("25")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="MailSackTag" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1386, 576)
+position = Vector2(1386, 556)
 rotation = 0.2
 data = ExtResource("26")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="FoldedBlankets" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1600, 574)
+position = Vector2(1600, 556)
 data = ExtResource("27")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="BenchLocker" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
-position = Vector2(450, 424)
+position = Vector2(450, 421.8)
 container_id = &"bench_locker"
 contents = NodePath("../BookingOfficeKey")
 open_title = "You lift the bench seat..."
 open_message = "Old timetables, a dead umbrella, and a key on a string."
 style = 0
 tint = Color(0.36, 0.25, 0.17, 1)
-size = Vector2(150, 46)
+size = Vector2(430, 126)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_bench_locker_closed")
+open_texture = ExtResource("art_crane_halt_bench_locker_open")
 
 [node name="BookingOfficeKey" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(450, 424)
+position = Vector2(450, 410)
 data = ExtResource("28")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="SandBucket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
-position = Vector2(880, 426)
+position = Vector2(880, 423)
 container_id = &"sand_bucket"
 contents = NodePath("../SignalBoxKey")
 open_title = "You dig through the sand..."
 open_message = "Something hard, down at the bottom."
 style = 6
 tint = Color(0.55, 0.12, 0.1, 1)
-size = Vector2(46, 50)
+size = Vector2(159, 155)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_sand_bucket_closed")
+open_texture = ExtResource("art_crane_halt_sand_bucket_open")
 
 [node name="SignalBoxKey" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(880, 428)
+position = Vector2(880, 397)
 data = ExtResource("29")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="TicketDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
-position = Vector2(970, 374)
+position = Vector2(955, 352.1)
 container_id = &"ticket_drawer"
 contents = NodePath("../TicketStubs")
 open_title = "The booking office key turns..."
@@ -154,15 +224,20 @@ locked_title = "The ticket drawer is locked."
 locked_message = "A small brass lock under the ticket window. The clerk must have kept the key close by, somewhere to sit."
 style = 4
 tint = Color(0.42, 0.27, 0.16, 1)
-size = Vector2(96, 30)
+size = Vector2(250, 70)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_ticket_drawer_closed")
+open_texture = ExtResource("art_crane_halt_ticket_drawer_open")
 
 [node name="TicketStubs" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(970, 374)
+position = Vector2(955, 347)
 rotation = 0.05
 data = ExtResource("30")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="TrolleyTrunk" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
-position = Vector2(600, 494)
+position = Vector2(588, 461.6)
 container_id = &"trolley_trunk"
 contents = NodePath("../ThermosFlask")
 open_title = "You lever the hasp with the bale hook..."
@@ -172,15 +247,20 @@ locked_title = "The trunk is strapped and nailed."
 locked_message = "The lid is nailed down. You need something strong to prise it open. There may be a tool in the wagons."
 style = 0
 tint = Color(0.36, 0.25, 0.17, 1)
-size = Vector2(116, 62)
+size = Vector2(345, 152)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_trolley_trunk_closed")
+open_texture = ExtResource("art_crane_halt_trolley_trunk_open")
 
 [node name="ThermosFlask" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(600, 494)
+position = Vector2(588, 448)
 rotation = 0.3
 data = ExtResource("31")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="LampCupboard" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
-position = Vector2(215, 328)
+position = Vector2(220, 327)
 container_id = &"lamp_cupboard"
 contents = NodePath("../WickBox")
 open_title = "The lamplighter's key turns..."
@@ -190,14 +270,19 @@ locked_title = "The lamp room cupboard is locked."
 locked_message = "It has a square iron keyhole. The lamplighter would have carried a key like that."
 style = 3
 tint = Color(0.2, 0.3, 0.26, 1)
-size = Vector2(92, 124)
+size = Vector2(227, 365)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_lamp_cupboard_closed")
+open_texture = ExtResource("art_crane_halt_lamp_cupboard_open")
 
 [node name="WickBox" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(215, 330)
+position = Vector2(220, 327)
 data = ExtResource("32")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="LeverCabinet" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
-position = Vector2(1960, 288)
+position = Vector2(1952, 254)
 container_id = &"lever_cabinet"
 contents = NodePath("../SignalCard")
 open_title = "The signal box key turns, grating with sand..."
@@ -207,28 +292,38 @@ locked_title = "The lever cabinet is locked."
 locked_message = "The signals are all set to clear and locked that way. Someone has hidden the key."
 style = 3
 tint = Color(0.36, 0.24, 0.16, 1)
-size = Vector2(84, 92)
+size = Vector2(208, 210)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_lever_cabinet_closed")
+open_texture = ExtResource("art_crane_halt_lever_cabinet_open")
 
 [node name="SignalCard" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1960, 288)
+position = Vector2(1952, 254)
 data = ExtResource("33")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="MilkChurn" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
-position = Vector2(2140, 426)
+position = Vector2(2140, 408)
 container_id = &"milk_churn"
 contents = NodePath("../MilkTicket")
 open_title = "You twist off the lid..."
 open_message = "Empty and dry. A ticket is stuck inside the lid."
 style = 6
 tint = Color(0.5, 0.53, 0.56, 1)
-size = Vector2(50, 72)
+size = Vector2(128, 235)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_milk_churn_closed")
+open_texture = ExtResource("art_crane_halt_milk_churn_open")
 
 [node name="MilkTicket" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(2140, 428)
+position = Vector2(2140, 372)
 data = ExtResource("34")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="OfficeDoor" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
-position = Vector2(1220, 344)
+position = Vector2(1221, 319)
 container_id = &"office_door"
 contents = NodePath("../CageKey")
 open_title = "The lock clicks round to 0250..."
@@ -242,26 +337,36 @@ code_hint_first_after = 13
 code_hint_second_after = 16
 style = 3
 tint = Color(0.17, 0.25, 0.22, 1)
-size = Vector2(98, 190)
+size = Vector2(230, 575)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_office_door_closed")
+open_texture = ExtResource("art_crane_halt_office_door_open")
 
 [node name="CageKey" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1220, 352)
+position = Vector2(1231, 319)
 rotation = 0.1
 data = ExtResource("35")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="DeskDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
-position = Vector2(1420, 398)
+position = Vector2(1420, 352.2)
 container_id = &"desk_drawer"
 contents = NodePath("../StationmastersLog")
 open_title = "You reach in through the window..."
 open_message = "The desk drawer slides open. A ledger, and a pen snapped in half."
 style = 4
 tint = Color(0.42, 0.27, 0.16, 1)
-size = Vector2(92, 30)
+size = Vector2(250, 69)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_desk_drawer_closed")
+open_texture = ExtResource("art_crane_halt_desk_drawer_open")
 
 [node name="StationmastersLog" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1420, 398)
+position = Vector2(1420, 347)
 data = ExtResource("36")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ParcelsSafe" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
 position = Vector2(1090, 410)
@@ -278,14 +383,19 @@ code_hint_first_after = 13
 code_hint_second_after = 16
 style = 5
 tint = Color(0.2, 0.26, 0.24, 1)
-size = Vector2(64, 62)
+size = Vector2(194, 200)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_parcels_safe_closed")
+open_texture = ExtResource("art_crane_halt_parcels_safe_open")
 
 [node name="WeddingPhotograph" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1090, 412)
+position = Vector2(1085, 410)
 data = ExtResource("37")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PropertyCage" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("10")]
-position = Vector2(1660, 382)
+position = Vector2(1667, 385)
 container_id = &"property_cage"
 contents = NodePath("../ChildsBoot")
 open_title = "The cage door squeals open..."
@@ -295,46 +405,62 @@ locked_title = "The lost property cage is locked."
 locked_message = "A tall iron cage, labelled 'Lost Property'. The key will be with the stationmaster."
 style = 3
 tint = Color(0.28, 0.31, 0.34, 1)
-size = Vector2(116, 126)
+size = Vector2(320, 315)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_property_cage_closed")
+open_texture = ExtResource("art_crane_halt_property_cage_open")
 
 [node name="ChildsBoot" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1660, 398)
+position = Vector2(1667, 413)
 data = ExtResource("38")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ClockCase" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
-position = Vector2(760, 220)
+position = Vector2(772, 257)
 container_id = &"clock_case"
 contents = NodePath("../WatchChain")
 open_title = "You open the clock case..."
 open_message = "The hands stopped at ten to three. Something has jammed the pendulum."
 style = 3
 tint = Color(0.34, 0.22, 0.14, 1)
-size = Vector2(54, 92)
+size = Vector2(137, 365)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_clock_case_closed")
+open_texture = ExtResource("art_crane_halt_clock_case_open")
 
 [node name="WatchChain" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(760, 222)
+position = Vector2(771, 279)
 data = ExtResource("39")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ParcelHamper" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("10")]
-position = Vector2(1480, 496)
+position = Vector2(1480, 466.7)
 container_id = &"parcel_hamper"
 contents = NodePath("../CraneCard")
 open_title = "You lift the wicker lid..."
 open_message = "Straw, a bottle of good brandy, and a card tucked under the ribbon."
 style = 6
 tint = Color(0.55, 0.42, 0.26, 1)
-size = Vector2(108, 64)
+size = Vector2(305, 166)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_halt_parcel_hamper_closed")
+open_texture = ExtResource("art_crane_halt_parcel_hamper_open")
 
 [node name="CraneCard" parent="HiddenObjects" instance=ExtResource("9")]
-position = Vector2(1480, 498)
+position = Vector2(1480, 453)
 rotation = -0.1
 data = ExtResource("40")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="RoomForeground" type="Node2D" parent="."]
 z_index = 2
 script = ExtResource("3")
 layer = 1
 room_size = Vector2(2560, 720)
+visible = false
 
 [node name="Rainfall" type="Node2D" parent="."]
 z_index = 2

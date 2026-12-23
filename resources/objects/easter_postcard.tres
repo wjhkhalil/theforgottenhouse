@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_postcard_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "'Having a lovely Easter at Auntie's on Mill Row. On Friday she's ta
 hint_text = "It is under the seat of the red sofa. Take off the sheet first."
 placeholder_style = 463
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

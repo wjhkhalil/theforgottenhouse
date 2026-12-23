@@ -20,12 +20,12 @@ const CLUTTER: Array[Array] = [
 	[HiddenObjectData.PlaceholderStyle.FLAT_IRON, 850, 214],
 	[HiddenObjectData.PlaceholderStyle.PEWTER_CUP, 798, 214],
 	[HiddenObjectData.PlaceholderStyle.HURRICANE_LAMP, 1345, 328],
-	[HiddenObjectData.PlaceholderStyle.TEACUP, 640, 528],
-	[HiddenObjectData.PlaceholderStyle.WASHBOARD, 485, 412],
-	[HiddenObjectData.PlaceholderStyle.MEASURING_GLASS, 1010, 518],
-	[HiddenObjectData.PlaceholderStyle.PESTLE, 1170, 522],
-	[HiddenObjectData.PlaceholderStyle.SPANNER, 370, 520],
-	[HiddenObjectData.PlaceholderStyle.CARBOLIC_SOAP, 1400, 520],
+	[HiddenObjectData.PlaceholderStyle.TEACUP, 630, 478],
+	[HiddenObjectData.PlaceholderStyle.WASHBOARD, 483, 396],
+	[HiddenObjectData.PlaceholderStyle.MEASURING_GLASS, 1007, 470],
+	[HiddenObjectData.PlaceholderStyle.PESTLE, 1161, 484],
+	[HiddenObjectData.PlaceholderStyle.SPANNER, 355, 484],
+	[HiddenObjectData.PlaceholderStyle.CARBOLIC_SOAP, 1402, 482],
 ]
 
 

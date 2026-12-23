@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/family_history_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found The Crane History!"
 clue_text = "'The Cranes: Two Hundred Years.' It stops in the spring of 1985. Under the last line someone has written: 'And then?'"
 hint_text = "It is lying on its side in the right-hand bookcase."
 placeholder_style = 482
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

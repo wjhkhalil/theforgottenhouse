@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/toybox_key_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the toy box key!"
 clue_text = "The paint is new on the handle and worn off the teeth. He opens that box often."
 hint_text = "The clockwork duck is carrying it. Catch the duck first."
 placeholder_style = 428
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

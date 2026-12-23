@@ -45,6 +45,45 @@
 [ext_resource type="Resource" path="res://resources/objects/committal_paper.tres" id="43"]
 [ext_resource type="Resource" path="res://resources/objects/call_slips.tres" id="44"]
 [ext_resource type="Resource" path="res://resources/objects/safety_report.tres" id="45"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_lamp_table_closed_v1.png" id="art_lavinias_rooms_lamp_table_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_lamp_table_open_v1.png" id="art_lavinias_rooms_lamp_table_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_powder_box_closed_v1.png" id="art_lavinias_rooms_powder_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_powder_box_open_v1.png" id="art_lavinias_rooms_powder_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_wardrobe_closed_v1.png" id="art_lavinias_rooms_wardrobe_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_wardrobe_open_v1.png" id="art_lavinias_rooms_wardrobe_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_hat_box_closed_v1.png" id="art_lavinias_rooms_hat_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_hat_box_open_v1.png" id="art_lavinias_rooms_hat_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_letter_tray_closed_v1.png" id="art_lavinias_rooms_letter_tray_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_letter_tray_open_v1.png" id="art_lavinias_rooms_letter_tray_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_writing_desk_closed_v1.png" id="art_lavinias_rooms_writing_desk_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_writing_desk_open_v1.png" id="art_lavinias_rooms_writing_desk_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_work_basket_closed_v1.png" id="art_lavinias_rooms_work_basket_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_work_basket_open_v1.png" id="art_lavinias_rooms_work_basket_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_footstool_closed_v1.png" id="art_lavinias_rooms_footstool_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_footstool_open_v1.png" id="art_lavinias_rooms_footstool_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_window_chest_closed_v1.png" id="art_lavinias_rooms_window_chest_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_window_chest_open_v1.png" id="art_lavinias_rooms_window_chest_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_grey_urn_closed_v1.png" id="art_lavinias_rooms_grey_urn_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_grey_urn_open_v1.png" id="art_lavinias_rooms_grey_urn_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_tea_caddy_closed_v1.png" id="art_lavinias_rooms_tea_caddy_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_tea_caddy_open_v1.png" id="art_lavinias_rooms_tea_caddy_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_paper_rack_closed_v1.png" id="art_lavinias_rooms_paper_rack_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_paper_rack_open_v1.png" id="art_lavinias_rooms_paper_rack_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_jewel_case_closed_v1.png" id="art_lavinias_rooms_jewel_case_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_jewel_case_open_v1.png" id="art_lavinias_rooms_jewel_case_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_bureau_closed_v1.png" id="art_lavinias_rooms_bureau_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_bureau_open_v1.png" id="art_lavinias_rooms_bureau_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_dressing_table_closed_v1.png" id="art_lavinias_rooms_dressing_table_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_dressing_table_open_v1.png" id="art_lavinias_rooms_dressing_table_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_prayer_stool_closed_v1.png" id="art_lavinias_rooms_prayer_stool_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_prayer_stool_open_v1.png" id="art_lavinias_rooms_prayer_stool_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_mirror_closed_v1.png" id="art_lavinias_rooms_mirror_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_mirror_open_v1.png" id="art_lavinias_rooms_mirror_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_telephone_cupboard_closed_v1.png" id="art_lavinias_rooms_telephone_cupboard_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/lavinias_rooms_telephone_cupboard_open_v1.png" id="art_lavinias_rooms_telephone_cupboard_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/library_wall_safe_closed_v1.png" id="art_library_wall_safe_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/library_wall_safe_open_v1.png" id="art_library_wall_safe_open"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/lavinias_rooms_background_v1.png" id="art_background"]
 
 [node name="LaviniasRooms" type="Node2D" node_paths=PackedStringArray("keypad_lock", "room_camera")]
 script = ExtResource("2")
@@ -59,224 +98,318 @@ script = ExtResource("3")
 [node name="RoomBackground" type="Node2D" parent="."]
 script = ExtResource("4")
 room_size = Vector2(2560, 720)
+replacement_texture = ExtResource("art_background")
 
 [node name="HiddenObjects" type="Node2D" parent="."]
 unique_name_in_owner = true
 
 [node name="SilverHandbell" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(166, 428)
+position = Vector2(158, 428)
 data = ExtResource("16")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="MourningBrooch" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(272, 404)
+position = Vector2(288, 409)
 data = ExtResource("17")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="CustodyTelegram" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(690, 596)
+position = Vector2(690, 594)
 data = ExtResource("18")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="FamilyBible" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(930, 396)
+position = Vector2(934, 407)
 data = ExtResource("19")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="FieldGlasses" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1290, 398)
+position = Vector2(1284, 401)
 data = ExtResource("20")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="TelephoneCard" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1346, 330)
+position = Vector2(1398, 318)
 data = ExtResource("21")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="PlaceCard" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1714, 278)
+position = Vector2(1730, 292)
 data = ExtResource("22")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="WhiteLily" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1842, 262)
+position = Vector2(1886, 271)
 data = ExtResource("23")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="SilkSlippers" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(1790, 588)
 data = ExtResource("24")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="MilkGlass" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2016, 416)
+position = Vector2(2080, 418)
 data = ExtResource("25")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="TravellingCase" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2130, 574)
+position = Vector2(2150, 578)
 data = ExtResource("26")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="LampTable" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(190, 474)
+position = Vector2(191, 474.3)
 container_id = &"lamp_table"
 contents = NodePath("../WaltersDrawing")
 open_title = "You ease the drawer open..."
 open_message = "It runs very smoothly. It is opened every day."
 style = 4
 tint = Color(0.4, 0.27, 0.2, 1)
-size = Vector2(104, 42)
+size = Vector2(210, 65)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_lamp_table_closed")
+open_texture = ExtResource("art_lavinias_rooms_lamp_table_open")
 
 [node name="WaltersDrawing" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(190, 474)
+position = Vector2(191, 470)
 data = ExtResource("27")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PowderBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(336, 398)
+position = Vector2(340, 404)
 container_id = &"powder_box"
 contents = NodePath("../JewelCaseKey")
 open_title = "You lift the lid of the powder box..."
 open_message = "A soft white cloud, and a glint of metal."
 style = 2
 tint = Color(0.72, 0.6, 0.62, 1)
-size = Vector2(56, 40)
+size = Vector2(152, 105)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_powder_box_closed")
+open_texture = ExtResource("art_lavinias_rooms_powder_box_open")
 
 [node name="JewelCaseKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(336, 398)
+position = Vector2(335, 400)
 data = ExtResource("28")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Wardrobe" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(560, 326)
+position = Vector2(560, 364)
 container_id = &"wardrobe"
 contents = NodePath("../FuneralVeil")
 open_title = "The wardrobe door swings open..."
 open_message = "Forty grey dresses, all the same, and one black box."
 style = 3
 tint = Color(0.34, 0.22, 0.17, 1)
-size = Vector2(136, 284)
+size = Vector2(364, 780)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_wardrobe_closed")
+open_texture = ExtResource("art_lavinias_rooms_wardrobe_open")
 
 [node name="FuneralVeil" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(560, 326)
+position = Vector2(560, 354)
 data = ExtResource("29")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="HatBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(696, 446)
+position = Vector2(695, 453)
 container_id = &"hat_box"
 contents = NodePath("../MirrorCatch")
 open_title = "You lift the lid of the hat box..."
 open_message = "No hat."
 style = 2
 tint = Color(0.5, 0.52, 0.6, 1)
-size = Vector2(92, 48)
+size = Vector2(235, 115)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_hat_box_closed")
+open_texture = ExtResource("art_lavinias_rooms_hat_box_open")
 
 [node name="MirrorCatch" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(696, 446)
+position = Vector2(689, 445)
 data = ExtResource("30")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="LetterTray" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(846, 398)
+position = Vector2(846, 414.1)
 container_id = &"letter_tray"
 contents = NodePath("../ChauffeursNote")
 open_title = "You look through the letter tray..."
 open_message = "Bills, bills, and one that isn't."
 style = 7
 tint = Color(0.3, 0.2, 0.16, 1)
-size = Vector2(76, 34)
+size = Vector2(200, 65)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_letter_tray_closed")
+open_texture = ExtResource("art_lavinias_rooms_letter_tray_open")
 
 [node name="ChauffeursNote" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(846, 398)
+position = Vector2(846, 410)
 data = ExtResource("31")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="WritingDesk" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(884, 444)
+position = Vector2(884, 446)
 container_id = &"writing_desk"
 contents = NodePath("../EngraversReply")
 open_title = "You slide the desk drawer open..."
 open_message = "One envelope, stamped and ready."
 style = 4
 tint = Color(0.38, 0.24, 0.17, 1)
-size = Vector2(150, 40)
+size = Vector2(330, 85)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_writing_desk_closed")
+open_texture = ExtResource("art_lavinias_rooms_writing_desk_open")
 
 [node name="EngraversReply" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(884, 444)
+position = Vector2(884, 440)
 data = ExtResource("32")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="WorkBasket" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(800, 566)
+position = Vector2(800, 571.9)
 container_id = &"work_basket"
 contents = NodePath("../IvoryKnife")
 open_title = "You look in the work basket..."
 open_message = "Black thread, and more black thread."
 style = 6
 tint = Color(0.5, 0.4, 0.28, 1)
-size = Vector2(72, 62)
+size = Vector2(210, 151)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_work_basket_closed")
+open_texture = ExtResource("art_lavinias_rooms_work_basket_open")
 
 [node name="IvoryKnife" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(800, 566)
+position = Vector2(800, 570)
 data = ExtResource("33")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Footstool" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1130, 582)
+position = Vector2(1130, 584.9)
 container_id = &"footstool"
 contents = NodePath("../DressingTableKey")
 open_title = "You lift the top off the footstool..."
 open_message = "A hiding place for somebody who can't bend very far."
 style = 19
 tint = Color(0.44, 0.36, 0.46, 1)
-size = Vector2(96, 52)
+size = Vector2(265, 125)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_footstool_closed")
+open_texture = ExtResource("art_lavinias_rooms_footstool_open")
 
 [node name="DressingTableKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1130, 582)
+position = Vector2(1120, 577)
 data = ExtResource("34")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="WindowChest" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1240, 454)
+position = Vector2(1240, 496)
 container_id = &"window_chest"
 contents = NodePath("../InsuranceClaim")
 open_title = "You lift the lid of the chest..."
 open_message = "Blankets on top. Paper all the way down."
 style = 0
 tint = Color(0.36, 0.25, 0.2, 1)
-size = Vector2(160, 64)
+size = Vector2(430, 135)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_window_chest_closed")
+open_texture = ExtResource("art_lavinias_rooms_window_chest_open")
 
 [node name="InsuranceClaim" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1240, 454)
+position = Vector2(1240, 486)
 data = ExtResource("35")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="GreyUrn" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1650, 258)
+position = Vector2(1664, 262)
 container_id = &"grey_urn"
 contents = NodePath("../ParlourBureauKey")
 open_title = "You tip up the urn..."
 open_message = "'Augustus' is painted on the foot. He would not mind."
 style = 11
 tint = Color(0.5, 0.52, 0.55, 1)
-size = Vector2(48, 68)
+size = Vector2(82, 210)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_grey_urn_closed")
+open_texture = ExtResource("art_lavinias_rooms_grey_urn_open")
 
 [node name="ParlourBureauKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1650, 258)
+position = Vector2(1680, 286)
 data = ExtResource("36")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="TeaCaddy" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1944, 414)
+position = Vector2(2012, 422)
 container_id = &"tea_caddy"
 contents = NodePath("../IronmongersBill")
 open_title = "You open the tea caddy..."
 open_message = "She has kept the receipt. She keeps every receipt."
 style = 1
 tint = Color(0.3, 0.36, 0.33, 1)
-size = Vector2(70, 38)
+size = Vector2(185, 85)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_tea_caddy_closed")
+open_texture = ExtResource("art_lavinias_rooms_tea_caddy_open")
 
 [node name="IronmongersBill" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1944, 414)
+position = Vector2(2012, 416)
 data = ExtResource("37")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PaperRack" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(2120, 448)
+position = Vector2(2164, 499.8)
 container_id = &"paper_rack"
 contents = NodePath("../DismissalList")
 open_title = "You look through the paper rack..."
 open_message = "Old menus, old maps, and one old list."
 style = 7
 tint = Color(0.4, 0.28, 0.2, 1)
-size = Vector2(88, 60)
+size = Vector2(210, 116)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_paper_rack_closed")
+open_texture = ExtResource("art_lavinias_rooms_paper_rack_open")
 
 [node name="DismissalList" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2120, 448)
+position = Vector2(2164, 492)
 data = ExtResource("38")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="JewelCase" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(442, 394)
+position = Vector2(440, 409.1)
 container_id = &"jewel_case"
 contents = NodePath("../ChainKey")
 open_title = "The jewel case opens..."
@@ -286,14 +419,19 @@ locked_title = "The jewel case is locked."
 locked_message = "It has the smallest keyhole you have ever seen."
 style = 1
 tint = Color(0.45, 0.14, 0.18, 1)
-size = Vector2(80, 40)
+size = Vector2(200, 80)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_jewel_case_closed")
+open_texture = ExtResource("art_lavinias_rooms_jewel_case_open")
 
 [node name="ChainKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(442, 394)
+position = Vector2(440, 407)
 data = ExtResource("39")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Bureau" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1060, 388)
+position = Vector2(1046, 423)
 container_id = &"bureau"
 contents = NodePath("../VaultKey")
 open_title = "The bureau opens without a sound..."
@@ -303,14 +441,19 @@ locked_title = "The bureau is locked."
 locked_message = "Rattling it is not a good idea."
 style = 3
 tint = Color(0.33, 0.21, 0.15, 1)
-size = Vector2(136, 164)
+size = Vector2(295, 490)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_bureau_closed")
+open_texture = ExtResource("art_lavinias_rooms_bureau_open")
 
 [node name="VaultKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1060, 388)
+position = Vector2(1046, 423)
 data = ExtResource("40")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="DressingTable" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(360, 452)
+position = Vector2(368, 447.7)
 container_id = &"dressing_table"
 contents = NodePath("../FalsePassport")
 open_title = "The middle drawer opens..."
@@ -320,14 +463,19 @@ locked_title = "The middle drawer is locked."
 locked_message = "The lock is brand new."
 style = 4
 tint = Color(0.46, 0.33, 0.26, 1)
-size = Vector2(170, 46)
+size = Vector2(380, 86)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_dressing_table_closed")
+open_texture = ExtResource("art_lavinias_rooms_dressing_table_open")
 
 [node name="FalsePassport" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(360, 452)
+position = Vector2(368, 442)
 data = ExtResource("41")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PrayerStool" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1580, 456)
+position = Vector2(1596, 501.5)
 container_id = &"prayer_stool"
 contents = NodePath("../MrsHalesLetters")
 open_title = "You cut the stitches, one by one..."
@@ -337,11 +485,16 @@ locked_title = "The cushion has been sewn shut."
 locked_message = "It crackles when you press it. You need something to cut the stitches."
 style = 19
 tint = Color(0.36, 0.18, 0.2, 1)
-size = Vector2(104, 58)
+size = Vector2(250, 122)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_prayer_stool_closed")
+open_texture = ExtResource("art_lavinias_rooms_prayer_stool_open")
 
 [node name="MrsHalesLetters" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1580, 456)
+position = Vector2(1596, 498)
 data = ExtResource("42")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Mirror" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
 position = Vector2(360, 250)
@@ -354,14 +507,19 @@ locked_title = "The mirror is screwed to the wall."
 locked_message = "It has hinges on one side, but its catch is missing."
 style = 24
 tint = Color(0.62, 0.48, 0.28, 1)
-size = Vector2(118, 158)
+size = Vector2(296, 430)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_mirror_closed")
+open_texture = ExtResource("art_lavinias_rooms_mirror_open")
 
 [node name="CommittalPaper" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(360, 250)
+position = Vector2(368, 254)
 data = ExtResource("43")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="TelephoneCupboard" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1430, 446)
+position = Vector2(1474, 479.7)
 container_id = &"telephone_cupboard"
 contents = NodePath("../CallSlips")
 open_title = "The cupboard clicks open at 4170..."
@@ -375,14 +533,19 @@ code_hint_first_after = 19
 code_hint_second_after = 22
 style = 3
 tint = Color(0.32, 0.21, 0.16, 1)
-size = Vector2(110, 76)
+size = Vector2(325, 196)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_lavinias_rooms_telephone_cupboard_closed")
+open_texture = ExtResource("art_lavinias_rooms_telephone_cupboard_open")
 
 [node name="CallSlips" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1430, 446)
+position = Vector2(1474, 482)
 data = ExtResource("44")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="WallSafe" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1430, 214)
+position = Vector2(1462, 212)
 container_id = &"wall_safe"
 contents = NodePath("../SafetyReport")
 open_title = "The safe opens at 1907..."
@@ -396,19 +559,26 @@ code_hint_first_after = 19
 code_hint_second_after = 22
 style = 5
 tint = Color(0.3, 0.3, 0.33, 1)
-size = Vector2(86, 86)
+size = Vector2(220, 221)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_library_wall_safe_closed")
+open_texture = ExtResource("art_library_wall_safe_open")
 
 [node name="SafetyReport" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1430, 214)
+position = Vector2(1448, 212)
 data = ExtResource("45")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="NoiseMeter" type="Node2D" parent="."]
 script = ExtResource("1")
+door_rect = Rect2(2232, 194, 128, 323)
 
 [node name="RoomForeground" type="Node2D" parent="."]
 script = ExtResource("4")
 layer = 1
 room_size = Vector2(2560, 720)
+visible = false
 
 [node name="RoomCamera" type="Camera2D" parent="."]
 script = ExtResource("5")

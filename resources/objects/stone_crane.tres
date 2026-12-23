@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/stone_crane_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the stone crane!"
 clue_text = "A crane on watch holds a stone in its foot. If it falls asleep, the stone drops and wakes it. This one dropped its stone long ago."
 hint_text = "It is on the floor, to the right of the stone tomb."
 placeholder_style = 570
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

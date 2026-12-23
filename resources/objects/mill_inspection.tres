@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/mill_inspection_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the inspector's card!"
 clue_text = "'East floor: 38 workers, 30 windows, 2 doors.' On the back: 'Both doors found open.' He was shown them on a Sunday."
 hint_text = "It is pinned to the wall, at the far right."
 placeholder_style = 572
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

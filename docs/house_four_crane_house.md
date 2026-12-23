@@ -1,6 +1,6 @@
 # House Four: Crane House — Story Outline (draft for review)
 
-Status: **All 8 chapters are playable with stand-in art. Final art, sound and a play-through on a real phone are still needed.** Target: May 2027 major update. 8 chapters.
+Status: **All 8 chapters are playable with final art and sound. A play-through on a real phone is still needed.** Target: May 2027 major update. 8 chapters.
 House id (planned): `crane_house`, title `"House Four: Crane House"`.
 
 ---
@@ -136,7 +136,7 @@ drying rail, steam valves, look-alikes, x-ray screen, wall mirror, midnight cloc
 - [ ] Every mechanic has Inspector settings, works on a phone (tap, drag, pinch), and can show a `notice(...)`.
 - [ ] Difficulty starts one step above **Ward Seven** (hint wait 130 s, radius 370 / offset 200)
       and passes the existing difficulty test for every chapter.
-- [ ] Final art and sound for every chapter, no placeholder drawings.
+- [x] Final art and sound for every chapter, no placeholder drawings.
 - [ ] Each chapter is fully played on desktop and phone before the next one starts.
 
 ## 6. Decisions

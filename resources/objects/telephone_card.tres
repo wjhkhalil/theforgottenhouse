@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/telephone_card_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the telephone card!"
 clue_text = "'Hollowmere, 4170. Ring until she answers.' So the voice on the matron's telephone came from this room."
 hint_text = "It is on the wall, next to the telephone."
 placeholder_style = 537
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

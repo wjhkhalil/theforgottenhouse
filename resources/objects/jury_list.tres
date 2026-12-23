@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/jury_list_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "Nine of the twelve rent their homes from the Cranes. The foreman wa
 hint_text = "It is in the back of the picture that is covered with brown paper."
 placeholder_style = 469
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

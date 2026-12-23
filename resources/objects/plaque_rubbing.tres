@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/plaque_rubbing_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the plaque rubbing!"
 clue_text = "'Crane Halt. Built for the Crane family, 1908.' A whole railway station for one family."
 hint_text = "A corner of it sticks out from behind the noticeboard."
 placeholder_style = 374
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

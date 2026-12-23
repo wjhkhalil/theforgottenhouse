@@ -1,6 +1,18 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
 [ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/room_nursery.wav" id="room_sound"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/collect.wav" id="s_collect"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/hint.wav" id="s_hint"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/open.wav" id="s_open"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/unlock.wav" id="s_unlock"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/wrong.wav" id="s_wrong"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/miss.wav" id="s_miss"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/click.wav" id="s_click"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/keypress.wav" id="s_keypress"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/paper.wav" id="s_paper"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/complete.wav" id="s_complete"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/toy_catch.wav" id="s_toy_catch"]
 
 [resource]
 script = ExtResource("1")
@@ -29,3 +41,18 @@ The dead do not take trains."
 final_letter_signature = "- Walter"
 journal_memory_title = "Toby remembers"
 journal_memory_text = "I got one thing wrong. I said nobody came. But I could hear a saw on the other side of the door. It went on for ages. Then the door opened, and a man put his arms right through the fire and got hold of me. His sleeves were burning. I never saw his face. I always thought I had dreamed him."
+room_sound = ExtResource("room_sound")
+sounds = {
+"collect": ExtResource("s_collect"),
+"hint": ExtResource("s_hint"),
+"open": ExtResource("s_open"),
+"unlock": ExtResource("s_unlock"),
+"wrong": ExtResource("s_wrong"),
+"miss": ExtResource("s_miss"),
+"click": ExtResource("s_click"),
+"keypress": ExtResource("s_keypress"),
+"paper": ExtResource("s_paper"),
+"complete": ExtResource("s_complete"),
+"toy_catch": ExtResource("s_toy_catch"),
+"pause": ExtResource("s_click")
+}

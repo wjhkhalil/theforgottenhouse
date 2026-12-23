@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/alphabet_blocks_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the alphabet blocks!"
 clue_text = "They are turned to face the drive: H, E, L, P. In six years, nobody who looked up ever said a word."
 hint_text = "They stand on the window sill."
 placeholder_style = 422
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -26,6 +26,7 @@ signal notice(title: String, message: String, wrong_sound: bool)
 @export var notice_cooldown: float = 2.0
 ## Final art for the lamp, standing on the rail. Leave empty to use the drawing.
 @export var lamp_texture: Texture2D
+@export var lamp_texture_scale: float = 1.0
 
 const SHADER := "shader_type canvas_item;\nuniform float strength = 0.8;\nvoid fragment() {\n\tCOLOR = vec4(0.01, 0.03, 0.03, step(0.5, COLOR.a) * strength);\n}\n"
 const DARK := Color(0.2, 0.24, 0.27)
@@ -56,7 +57,7 @@ func _ready() -> void:
 		var shadow := Node2D.new()
 		shadow.material = ShaderMaterial.new()
 		(shadow.material as ShaderMaterial).shader = shader
-		shadow.draw.connect(_draw_shadow.bind(shadow, item.data))
+		shadow.draw.connect(_draw_shadow.bind(shadow, item))
 		add_child(shadow)
 		_shadows.append(shadow)
 		_dark_areas.append(_make_area(item.position, PlaceholderArt.get_style_size(item.data.placeholder_style) + Vector2(16, 16), _on_dark_clicked))
@@ -87,6 +88,7 @@ func fade_out() -> void:
 	_active = false
 	var camera := get_viewport().get_camera_2d()
 	_visitor_x = camera.get_screen_center_position().x - 120.0 if camera != null else lamp_x
+	AudioManager.play_sfx("walter_comes")
 	create_tween().tween_property(self, "_visitor", 1.0, 4.5)
 
 
@@ -128,11 +130,13 @@ func _update_light() -> void:
 		(shadow.material as ShaderMaterial).set_shader_parameter("strength", 0.82 * (1.0 - smoothstep(shadow_reach * 0.55, shadow_reach, away)))
 
 
-func _draw_shadow(shadow: Node2D, data: HiddenObjectData) -> void:
-	if data.texture != null:
-		shadow.draw_texture(data.texture, -data.texture.get_size() / 2.0)
+func _draw_shadow(shadow: Node2D, item: HiddenObject) -> void:
+	var texture := item.data.texture
+	if texture != null:
+		var size := texture.get_size() * item.texture_scale
+		shadow.draw_texture_rect(texture, Rect2(-size / 2.0, size), false)
 	else:
-		PlaceholderArt.draw_object(shadow, data.placeholder_style)
+		PlaceholderArt.draw_object(shadow, item.data.placeholder_style)
 
 
 func _make_area(center: Vector2, size: Vector2, callback: Callable) -> Area2D:
@@ -156,7 +160,7 @@ func _is_click(event: InputEvent) -> bool:
 func _on_rail_clicked(_viewport: Node, event: InputEvent, _shape: int) -> void:
 	if _is_click(event):
 		send_lamp((get_canvas_transform().affine_inverse() * (event as InputEventMouse).position).x)
-		AudioManager.play_sfx("click")
+		AudioManager.play_sfx("lamp_roll", "click")
 
 
 func _on_dark_clicked(_viewport: Node, event: InputEvent, _shape: int) -> void:
@@ -175,7 +179,8 @@ func _draw() -> void:
 	for ring in range(9):
 		draw_circle(lamp + Vector2(0, -26), (30.0 + ring * 22.0) * flicker, Color(1.0, 0.76, 0.36, 0.045))
 	if lamp_texture != null:
-		draw_texture(lamp_texture, lamp - Vector2(lamp_texture.get_width() / 2.0, lamp_texture.get_height() - 12.0))
+		var size := lamp_texture.get_size() * lamp_texture_scale
+		draw_texture_rect(lamp_texture, Rect2(lamp - Vector2(size.x / 2.0, size.y - 12.0), size), false)
 	else:
 		draw_rect(Rect2(lamp.x - 20, lamp.y + 2, 40, 8), Color(0.2, 0.2, 0.22))
 		draw_rect(Rect2(lamp.x - 13, lamp.y - 36, 26, 38), Color(1.0, 0.82, 0.42))

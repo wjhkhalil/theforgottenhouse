@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/folded_blankets_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the folded blankets!"
 clue_text = "Hollowmere's laundry mark, and a number on every one, from 1 to 7. They were sent on ahead."
 hint_text = "They are in the last wagon. Wait for the train to stop."
 placeholder_style = 385
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

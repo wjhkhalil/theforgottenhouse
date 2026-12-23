@@ -1,6 +1,19 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
 [ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/room_crane_halt.wav" id="room_sound"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/collect.wav" id="s_collect"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/hint.wav" id="s_hint"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/open.wav" id="s_open"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/unlock.wav" id="s_unlock"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/wrong.wav" id="s_wrong"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/miss.wav" id="s_miss"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/click.wav" id="s_click"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/keypress.wav" id="s_keypress"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/paper.wav" id="s_paper"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/complete.wav" id="s_complete"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/train_arrive.wav" id="s_train_arrive"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/train_leave.wav" id="s_train_leave"]
 
 [resource]
 script = ExtResource("1")
@@ -25,3 +38,19 @@ You have had a house on our land for thirty years, Mr Pruitt. I am sure you woul
 final_letter_signature = "- Unsigned, on Crane House notepaper"
 journal_memory_title = "Toby remembers"
 journal_memory_text = "We lived at 4 Mill Row. Mum was on the late shift, East Floor, and I took her supper up in a tin. I was on the stairs when I smelled the smoke. I ran for the fire door and it would not open. There was a chain on it. I told the doctor about the chain. I told him because he was a doctor."
+room_sound = ExtResource("room_sound")
+sounds = {
+"collect": ExtResource("s_collect"),
+"hint": ExtResource("s_hint"),
+"open": ExtResource("s_open"),
+"unlock": ExtResource("s_unlock"),
+"wrong": ExtResource("s_wrong"),
+"miss": ExtResource("s_miss"),
+"click": ExtResource("s_click"),
+"keypress": ExtResource("s_keypress"),
+"paper": ExtResource("s_paper"),
+"complete": ExtResource("s_complete"),
+"train_arrive": ExtResource("s_train_arrive"),
+"train_leave": ExtResource("s_train_leave"),
+"pause": ExtResource("s_click")
+}

@@ -1,6 +1,18 @@
 [gd_resource type="Resource" script_class="LevelData" format=3]
 
 [ext_resource type="Script" uid="uid://hoq73n2l1ktk" path="res://scripts/level_data.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/room_library.wav" id="room_sound"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/collect.wav" id="s_collect"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/hint.wav" id="s_hint"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/open.wav" id="s_open"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/unlock.wav" id="s_unlock"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/wrong.wav" id="s_wrong"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/miss.wav" id="s_miss"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/click.wav" id="s_click"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/keypress.wav" id="s_keypress"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/paper.wav" id="s_paper"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/complete.wav" id="s_complete"]
+[ext_resource type="AudioStream" path="res://assets/audio/house_four/dial_tick.wav" id="s_dial_tick"]
 
 [resource]
 script = ExtResource("1")
@@ -30,3 +42,18 @@ final_letter_signature = "- L.C."
 final_letter_cipher = "L"
 journal_memory_title = "Toby remembers"
 journal_memory_text = "Four times a year we got a proper dinner. Meat, and a pudding. Dr Vane came round first and counted us out loud, one to seven, and wrote it down. Sam said it must be somebody's birthday. It wasn't. It was the day the money came. He had to count us to get paid."
+room_sound = ExtResource("room_sound")
+sounds = {
+"collect": ExtResource("s_collect"),
+"hint": ExtResource("s_hint"),
+"open": ExtResource("s_open"),
+"unlock": ExtResource("s_unlock"),
+"wrong": ExtResource("s_wrong"),
+"miss": ExtResource("s_miss"),
+"click": ExtResource("s_click"),
+"keypress": ExtResource("s_keypress"),
+"paper": ExtResource("s_paper"),
+"complete": ExtResource("s_complete"),
+"dial_tick": ExtResource("s_dial_tick"),
+"pause": ExtResource("s_click")
+}

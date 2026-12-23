@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/time_card_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "'W. Crane. Friday 12 April 1985. Out: 22.40.' The night of the fire
 hint_text = "It is in the money box. It opens with the year Walter was born."
 placeholder_style = 439
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

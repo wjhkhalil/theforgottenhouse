@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/maids_cap_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the housemaid's cap!"
 clue_text = "The name tape says 'E. VANE'. Before Edith was a Crane, she scrubbed these floors."
 hint_text = "It hangs on the hooks by the back door."
 placeholder_style = 398
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/cut_chain_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "The padlock never opened. One link has been sawn through, from the 
 hint_text = "It is in the strongbox. It opens at the minute Walter left the mill."
 placeholder_style = 447
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

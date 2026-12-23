@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/wardrobe_key_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the wardrobe key!"
 clue_text = "Walter is fifty-five. They still lock up his clothes, so that he can't dress to go out."
 hint_text = "The clockwork mouse is carrying it. Catch the mouse first."
 placeholder_style = 427
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

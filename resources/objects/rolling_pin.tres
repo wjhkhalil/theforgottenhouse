@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/rolling_pin_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the rolling pin!"
 clue_text = "There is no flour on it. Mrs Penny keeps it beside her at night. She is afraid of someone in this house."
 hint_text = "It is on the long table."
 placeholder_style = 401
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

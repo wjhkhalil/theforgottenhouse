@@ -1,6 +1,8 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/kitchen_poker_v1.png" id="tex"]
+[ext_resource type="Texture2D" path="res://assets/objects/kitchen_poker_icon_v1.png" id="icon"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +13,5 @@ collection_message = "You found the kitchen poker!"
 clue_text = "Its hooked end is scratched bright. It has been lifting stone, not coal."
 hint_text = "It leans beside the range."
 placeholder_style = 404
+texture = ExtResource("tex")
+icon_texture = ExtResource("icon")

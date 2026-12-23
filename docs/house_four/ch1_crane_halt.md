@@ -1,6 +1,9 @@
 # House Four, Chapter One: Crane Halt
 
-Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Status: **playable, with final artwork and sound.**
+
+The full-size pictures are in `art_source/house_four/crane_halt/`. To change one, replace it there and run
+`python3 tools/install_crane_halt_art.py`.
 Story outline: `docs/house_four_crane_house.md`. Set around 1991, the night after Hollowmere.
 
 The game reads its text from `resources/levels/crane_halt_level.tres` and `resources/objects/*.tres`.

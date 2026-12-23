@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/gardeners_note_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "'April 1985. I carried seven coffins down to the vault. I have carr
 hint_text = "It is in the box with the painted fruit. The planting list will open it."
 placeholder_style = 531
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

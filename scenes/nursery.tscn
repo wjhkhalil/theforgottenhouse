@@ -41,6 +41,43 @@
 [ext_resource type="Resource" path="res://resources/objects/managers_keys.tres" id="39"]
 [ext_resource type="Resource" path="res://resources/objects/check_card.tres" id="40"]
 [ext_resource type="Resource" path="res://resources/objects/cut_chain.tres" id="41"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_window_seat_closed_v1.png" id="art_nursery_window_seat_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_window_seat_open_v1.png" id="art_nursery_window_seat_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_bedcovers_closed_v1.png" id="art_nursery_bedcovers_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_bedcovers_open_v1.png" id="art_nursery_bedcovers_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_bedside_drawer_closed_v1.png" id="art_nursery_bedside_drawer_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_bedside_drawer_open_v1.png" id="art_nursery_bedside_drawer_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_wardrobe_closed_v1.png" id="art_nursery_wardrobe_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_wardrobe_open_v1.png" id="art_nursery_wardrobe_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_noahs_ark_closed_v1.png" id="art_nursery_noahs_ark_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_noahs_ark_open_v1.png" id="art_nursery_noahs_ark_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_button_tin_closed_v1.png" id="art_nursery_button_tin_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_button_tin_open_v1.png" id="art_nursery_button_tin_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_money_box_closed_v1.png" id="art_nursery_money_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_money_box_open_v1.png" id="art_nursery_money_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_drum_closed_v1.png" id="art_nursery_toy_drum_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_drum_open_v1.png" id="art_nursery_toy_drum_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_box_closed_v1.png" id="art_nursery_toy_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_box_open_v1.png" id="art_nursery_toy_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_dolls_house_closed_v1.png" id="art_nursery_dolls_house_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_dolls_house_open_v1.png" id="art_nursery_dolls_house_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_school_desk_closed_v1.png" id="art_nursery_school_desk_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_school_desk_open_v1.png" id="art_nursery_school_desk_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_theatre_closed_v1.png" id="art_nursery_toy_theatre_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_theatre_open_v1.png" id="art_nursery_toy_theatre_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_rocking_horse_closed_v1.png" id="art_nursery_rocking_horse_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_rocking_horse_open_v1.png" id="art_nursery_rocking_horse_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_dolls_pram_closed_v1.png" id="art_nursery_dolls_pram_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_dolls_pram_open_v1.png" id="art_nursery_dolls_pram_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_strongbox_closed_v1.png" id="art_nursery_strongbox_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_strongbox_open_v1.png" id="art_nursery_strongbox_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_mouse_v1.png" id="art_nursery_toy_mouse"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_duck_v1.png" id="art_nursery_toy_duck"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_elephant_v1.png" id="art_nursery_toy_elephant"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_drummer_v1.png" id="art_nursery_toy_drummer"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_clown_v1.png" id="art_nursery_toy_clown"]
+[ext_resource type="Texture2D" path="res://assets/objects/nursery_toy_engine_v1.png" id="art_nursery_toy_engine"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/nursery_background_v1.png" id="art_background"]
 
 [node name="Nursery" type="Node2D" node_paths=PackedStringArray("keypad_lock", "room_camera")]
 script = ExtResource("2")
@@ -55,6 +92,7 @@ script = ExtResource("3")
 [node name="RoomBackground" type="Node2D" parent="."]
 script = ExtResource("4")
 room_size = Vector2(1900, 720)
+replacement_texture = ExtResource("art_background")
 
 [node name="ClockworkToys" type="Node2D" parent="."]
 script = ExtResource("1")
@@ -62,100 +100,145 @@ kinds = PackedStringArray("mouse", "duck", "elephant", "drummer", "clown", "engi
 path_starts = PackedVector2Array(150, 545, 740, 545, 250, 608, 1010, 608, 420, 672, 1110, 672)
 path_ends = PackedVector2Array(610, 545, 1250, 545, 880, 608, 1560, 608, 980, 672, 1590, 672)
 speeds = PackedFloat32Array(88, 62, 46, 58, 76, 96)
-cargo_heights = PackedFloat32Array(37, 41, 56, 74, 68, 60)
+cargo_heights = PackedFloat32Array(46, 50, 77, 103, 98, 72)
 cargo = [NodePath("../HiddenObjects/WardrobeKey"), NodePath("../HiddenObjects/ToyboxKey"), NodePath("../HiddenObjects/ManagersBadge"), NodePath("../HiddenObjects/ClockworkKey"), NodePath("../HiddenObjects/WindowCatch"), NodePath("../HiddenObjects/FoldedMessage")]
+textures = Array[Texture2D]([ExtResource("art_nursery_toy_mouse"), ExtResource("art_nursery_toy_duck"), ExtResource("art_nursery_toy_elephant"), ExtResource("art_nursery_toy_drummer"), ExtResource("art_nursery_toy_clown"), ExtResource("art_nursery_toy_engine")])
+texture_scale = 0.4
+cargo_shifts = PackedFloat32Array(-5, -20, -11, -4, 3, -25)
 
 [node name="HiddenObjects" type="Node2D" parent="."]
 unique_name_in_owner = true
 
 [node name="AlphabetBlocks" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(230, 331)
+position = Vector2(230, 324)
 data = ExtResource("16")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="HeightChart" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(394, 262)
+position = Vector2(402, 238)
 data = ExtResource("17")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="DeadFern" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(738, 342)
+position = Vector2(733, 330)
 data = ExtResource("18")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="KiteString" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1078, 314)
+position = Vector2(1085, 274)
 data = ExtResource("19")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="ButtonHook" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1150, 316)
+position = Vector2(1156, 286)
 data = ExtResource("20")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="WardrobeKey" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(300, 498)
 data = ExtResource("21")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ToyboxKey" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(980, 498)
 data = ExtResource("22")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ManagersBadge" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(560, 556)
 data = ExtResource("23")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ClockworkKey" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(1290, 556)
 data = ExtResource("24")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="WindowCatch" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(700, 618)
 data = ExtResource("25")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="FoldedMessage" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(1360, 618)
 data = ExtResource("26")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="WindowSeat" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(230, 430)
+position = Vector2(230, 435.3)
 container_id = &"window_seat"
 contents = NodePath("../SchoolTies")
 open_title = "You lift the window seat..."
 open_message = "Jigsaws with missing pieces, and something long and striped."
 style = 0
 tint = Color(0.36, 0.25, 0.17, 1)
-size = Vector2(196, 58)
+size = Vector2(510, 154)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_window_seat_closed")
+open_texture = ExtResource("art_nursery_window_seat_open")
 
 [node name="SchoolTies" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(230, 430)
+position = Vector2(230, 422)
 data = ExtResource("27")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Bedcovers" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(490, 368)
+position = Vector2(550, 399.8)
 container_id = &"bedcovers"
 contents = NodePath("../StuffedNightcap")
 open_title = "You turn back the covers..."
 open_message = "It is not Walter. It is a very good likeness."
 style = 7
 tint = Color(0.66, 0.68, 0.72, 1)
-size = Vector2(96, 46)
+size = Vector2(670, 321)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_bedcovers_closed")
+open_texture = ExtResource("art_nursery_bedcovers_open")
 
 [node name="StuffedNightcap" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(490, 366)
+position = Vector2(550, 406)
 data = ExtResource("28")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="BedsideDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(738, 406)
+position = Vector2(733, 386.7)
 container_id = &"bedside_drawer"
 contents = NodePath("../AnniversaryCard")
 open_title = "You pull the drawer open..."
 open_message = "A bundle of cards, all in the same writing. The newest is on top."
 style = 4
 tint = Color(0.42, 0.29, 0.19, 1)
-size = Vector2(76, 32)
+size = Vector2(175, 72)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_bedside_drawer_closed")
+open_texture = ExtResource("art_nursery_bedside_drawer_open")
 
 [node name="AnniversaryCard" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(738, 406)
+position = Vector2(733, 383)
 data = ExtResource("29")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Wardrobe" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(870, 336)
+position = Vector2(878, 334)
 container_id = &"wardrobe"
 contents = NodePath("../BurntCoat")
 open_title = "The black key turns..."
@@ -165,42 +248,57 @@ locked_title = "The wardrobe is locked."
 locked_message = "There is a black iron keyhole. Something small and quick is running about with a black iron key."
 style = 3
 tint = Color(0.4, 0.42, 0.46, 1)
-size = Vector2(124, 214)
+size = Vector2(301, 590)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_wardrobe_closed")
+open_texture = ExtResource("art_nursery_wardrobe_open")
 
 [node name="BurntCoat" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(870, 340)
+position = Vector2(878, 338)
 data = ExtResource("30")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="NoahsArk" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(985, 212)
+position = Vector2(1010, 183.4)
 container_id = &"noahs_ark"
 contents = NodePath("../ArkAnimals")
 open_title = "You lift the roof off the ark..."
 open_message = "Most of the animals are gone. Seven have been kept, and tied together."
 style = 7
 tint = Color(0.55, 0.33, 0.2, 1)
-size = Vector2(98, 54)
+size = Vector2(260, 128)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_noahs_ark_closed")
+open_texture = ExtResource("art_nursery_noahs_ark_open")
 
 [node name="ArkAnimals" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(985, 214)
+position = Vector2(1010, 175)
 data = ExtResource("31")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ButtonTin" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1078, 222)
+position = Vector2(1099, 193.9)
 container_id = &"button_tin"
 contents = NodePath("../TinyLatchkey")
 open_title = "You tip up the button tin..."
 open_message = "Buttons, buttons, and one thing that is not a button."
 style = 7
 tint = Color(0.3, 0.42, 0.5, 1)
-size = Vector2(50, 36)
+size = Vector2(135, 76)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_button_tin_closed")
+open_texture = ExtResource("art_nursery_button_tin_open")
 
 [node name="TinyLatchkey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1078, 222)
+position = Vector2(1099, 187)
 data = ExtResource("32")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="MoneyBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1160, 212)
+position = Vector2(1172, 180)
 container_id = &"money_box"
 contents = NodePath("../TimeCard")
 open_title = "The dial clicks round to 1936..."
@@ -214,28 +312,38 @@ code_hint_first_after = 15
 code_hint_second_after = 18
 style = 5
 tint = Color(0.5, 0.22, 0.2, 1)
-size = Vector2(54, 54)
+size = Vector2(137, 145)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_money_box_closed")
+open_texture = ExtResource("art_nursery_money_box_open")
 
 [node name="TimeCard" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1160, 214)
+position = Vector2(1165, 180)
 data = ExtResource("33")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ToyDrum" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(995, 302)
+position = Vector2(1000, 270.8)
 container_id = &"toy_drum"
 contents = NodePath("../CottonGloves")
 open_title = "You lift the skin off the drum..."
 open_message = "It has been hollow for a long time, and useful for longer."
 style = 7
 tint = Color(0.6, 0.2, 0.18, 1)
-size = Vector2(66, 48)
+size = Vector2(170, 111)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_toy_drum_closed")
+open_texture = ExtResource("art_nursery_toy_drum_open")
 
 [node name="CottonGloves" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(995, 302)
+position = Vector2(1000, 258)
 data = ExtResource("34")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ToyBox" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1000, 424)
+position = Vector2(1000, 436.4)
 container_id = &"toy_box"
 contents = NodePath("../ToyMill")
 open_title = "The red key turns..."
@@ -245,14 +353,19 @@ locked_title = "The toy box is locked."
 locked_message = "A red padlock. Something is waddling about the room with a red key."
 style = 0
 tint = Color(0.36, 0.25, 0.17, 1)
-size = Vector2(140, 72)
+size = Vector2(355, 168)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_toy_box_closed")
+open_texture = ExtResource("art_nursery_toy_box_open")
 
 [node name="ToyMill" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1000, 424)
+position = Vector2(1000, 422)
 data = ExtResource("35")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="DollsHouse" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1155, 414)
+position = Vector2(1152, 406)
 container_id = &"dolls_house"
 contents = NodePath("../FloorPlan")
 open_title = "The whole front swings open..."
@@ -262,28 +375,38 @@ locked_title = "The doll's house is locked."
 locked_message = "It has a real lock on its front door. The key must be the size of a fingernail."
 style = 3
 tint = Color(0.62, 0.5, 0.42, 1)
-size = Vector2(104, 92)
+size = Vector2(305, 300)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_dolls_house_closed")
+open_texture = ExtResource("art_nursery_dolls_house_open")
 
 [node name="FloorPlan" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1155, 416)
+position = Vector2(1152, 424)
 data = ExtResource("36")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="SchoolDesk" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1302, 412)
+position = Vector2(1300, 372.8)
 container_id = &"school_desk"
 contents = NodePath("../Copybook")
 open_title = "You lift the lid of the desk..."
 open_message = "Ink, a ruler, and a pile of copybooks. All of them are full."
 style = 4
 tint = Color(0.45, 0.3, 0.18, 1)
-size = Vector2(112, 40)
+size = Vector2(320, 101)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_school_desk_closed")
+open_texture = ExtResource("art_nursery_school_desk_open")
 
 [node name="Copybook" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1302, 412)
+position = Vector2(1300, 366)
 data = ExtResource("37")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ToyTheatre" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1302, 264)
+position = Vector2(1302, 265.4)
 container_id = &"toy_theatre"
 contents = NodePath("../PaperQueen")
 open_title = "You wind it up, and the curtain rises..."
@@ -293,14 +416,19 @@ locked_title = "The toy theatre will not open."
 locked_message = "The curtain works by clockwork, and there is no key in it. The drummer seems to have picked one up."
 style = 3
 tint = Color(0.5, 0.16, 0.17, 1)
-size = Vector2(136, 116)
+size = Vector2(360, 283)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_toy_theatre_closed")
+open_texture = ExtResource("art_nursery_toy_theatre_open")
 
 [node name="PaperQueen" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1302, 266)
+position = Vector2(1302, 273)
 data = ExtResource("38")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="RockingHorse" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1458, 372)
+position = Vector2(1470, 348)
 container_id = &"rocking_horse"
 contents = NodePath("../ManagersKeys")
 open_title = "You pick the stitches open..."
@@ -310,28 +438,38 @@ locked_title = "The saddle has been sewn shut."
 locked_message = "Something clinks inside when the horse rocks. The stitches are much too tight for fingers."
 style = 7
 tint = Color(0.5, 0.3, 0.18, 1)
-size = Vector2(84, 46)
+size = Vector2(230, 120)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_rocking_horse_closed")
+open_texture = ExtResource("art_nursery_rocking_horse_open")
 
 [node name="ManagersKeys" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1458, 372)
+position = Vector2(1470, 357)
 data = ExtResource("39")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="DollsPram" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1590, 420)
+position = Vector2(1608, 392.7)
 container_id = &"dolls_pram"
 contents = NodePath("../CheckCard")
 open_title = "You turn down the pram's blanket..."
 open_message = "There is no doll. Somebody has left a card here, to be close at hand."
 style = 6
 tint = Color(0.32, 0.36, 0.46, 1)
-size = Vector2(88, 58)
+size = Vector2(225, 172)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_dolls_pram_closed")
+open_texture = ExtResource("art_nursery_dolls_pram_open")
 
 [node name="CheckCard" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1590, 420)
+position = Vector2(1608, 383)
 data = ExtResource("40")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Strongbox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1588, 298)
+position = Vector2(1611, 264)
 container_id = &"strongbox"
 contents = NodePath("../CutChain")
 open_title = "The dial clicks round to 2240..."
@@ -345,16 +483,22 @@ code_hint_first_after = 15
 code_hint_second_after = 18
 style = 5
 tint = Color(0.22, 0.25, 0.27, 1)
-size = Vector2(76, 58)
+size = Vector2(190, 155)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_nursery_strongbox_closed")
+open_texture = ExtResource("art_nursery_strongbox_open")
 
 [node name="CutChain" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1588, 300)
+position = Vector2(1604, 269)
 data = ExtResource("41")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="RoomForeground" type="Node2D" parent="."]
 script = ExtResource("4")
 layer = 1
 room_size = Vector2(1900, 720)
+visible = false
 
 [node name="RoomCamera" type="Camera2D" parent="."]
 script = ExtResource("5")

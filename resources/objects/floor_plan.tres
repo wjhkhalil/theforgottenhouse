@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/floor_plan_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "The doll's house is this house. Behind the nursery cupboard there i
 hint_text = "It is in the doll's house. Its key is as small as it is."
 placeholder_style = 442
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

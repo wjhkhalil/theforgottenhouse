@@ -1,6 +1,10 @@
 # House Four, Chapter Eight: The Crane Vault
 
-Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Status: **playable, with final artwork and sound.**
+
+The full-size pictures are in `art_source/house_four/crane_vault/`. To add or change one, put it there and run
+`python3 -B tools/install_crane_vault_art.py`.
+
 Story outline: `docs/house_four_crane_house.md`. The same night, ten to three in the morning.
 
 The game reads its text from `resources/levels/crane_vault_level.tres` and `resources/objects/*.tres`.

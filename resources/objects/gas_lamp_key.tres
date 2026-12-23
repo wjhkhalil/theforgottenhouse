@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/gas_lamp_key_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the lamplighter's key!"
 clue_text = "It works the lamps and the lamp room too. Someone put out every lamp at the far end last night."
 hint_text = "It hangs from the first lamp post."
 placeholder_style = 376
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

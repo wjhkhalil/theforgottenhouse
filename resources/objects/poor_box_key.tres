@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/poor_box_key_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "Lavinia had it hidden, in case anyone gave money to the wrong poor.
 hint_text = "It is inside the kneeler, at the far right."
 placeholder_style = 591
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

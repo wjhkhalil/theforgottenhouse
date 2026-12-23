@@ -22,7 +22,7 @@ func get_number() -> int:
 
 func turn(steps: int) -> void:
 	_dial.number = posmod(_dial.number + steps, NUMBERS)
-	AudioManager.play_sfx("keypress")
+	AudioManager.play_sfx("dial_tick", "keypress")
 	_update_display()
 
 
@@ -31,7 +31,7 @@ func set_number() -> void:
 	if _entered.length() >= _code.length():
 		return
 	_entered += "%02d" % _dial.number
-	AudioManager.play_sfx("click")
+	AudioManager.play_sfx("dial_set", "click")
 	_update_display()
 	if _entered.length() >= _code.length():
 		submit()

@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/booking_office_key_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "Tagged 'Ticket Window'. No ticket has been sold here in years, but 
 hint_text = "It is in the locker under the waiting room bench."
 placeholder_style = 379
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

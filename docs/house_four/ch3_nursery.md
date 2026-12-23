@@ -1,6 +1,6 @@
 # House Four, Chapter Three: The Nursery
 
-Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Status: **playable, with final artwork and sound.**
 Story outline: `docs/house_four_crane_house.md`. The same night, shortly before midnight.
 
 The game reads its text from `resources/levels/nursery_level.tres` and `resources/objects/*.tres`.

@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/servants_bell_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the nursery bell!"
 clue_text = "Its label says 'NURSERY'. No child has lived here for fifty years, but the clapper is wrapped in cloth, to keep it quiet."
 hint_text = "It has been taken down and left on the desk."
 placeholder_style = 399
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

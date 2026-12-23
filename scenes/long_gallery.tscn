@@ -42,6 +42,44 @@
 [ext_resource type="Resource" path="res://resources/objects/dark_lantern.tres" id="40"]
 [ext_resource type="Resource" path="res://resources/objects/builders_drawing.tres" id="41"]
 [ext_resource type="Resource" path="res://resources/objects/inquest_report.tres" id="42"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_umbrella_stand_closed_v1.png" id="art_long_gallery_umbrella_stand_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_umbrella_stand_open_v1.png" id="art_long_gallery_umbrella_stand_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_card_table_closed_v1.png" id="art_long_gallery_card_table_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_card_table_open_v1.png" id="art_long_gallery_card_table_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_blue_vase_closed_v1.png" id="art_long_gallery_blue_vase_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_blue_vase_open_v1.png" id="art_long_gallery_blue_vase_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_helmet_closed_v1.png" id="art_long_gallery_helmet_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_helmet_open_v1.png" id="art_long_gallery_helmet_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_red_sofa_closed_v1.png" id="art_long_gallery_red_sofa_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_red_sofa_open_v1.png" id="art_long_gallery_red_sofa_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_plinth_closed_v1.png" id="art_long_gallery_plinth_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_plinth_open_v1.png" id="art_long_gallery_plinth_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_piano_stool_closed_v1.png" id="art_long_gallery_piano_stool_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_piano_stool_open_v1.png" id="art_long_gallery_piano_stool_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_writing_box_closed_v1.png" id="art_long_gallery_writing_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_writing_box_open_v1.png" id="art_long_gallery_writing_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_collection_box_closed_v1.png" id="art_long_gallery_collection_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_collection_box_open_v1.png" id="art_long_gallery_collection_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_high_picture_closed_v1.png" id="art_long_gallery_high_picture_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_high_picture_open_v1.png" id="art_long_gallery_high_picture_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_papered_picture_closed_v1.png" id="art_long_gallery_papered_picture_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_papered_picture_open_v1.png" id="art_long_gallery_papered_picture_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_glass_case_closed_v1.png" id="art_long_gallery_glass_case_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_glass_case_open_v1.png" id="art_long_gallery_glass_case_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_curio_cabinet_closed_v1.png" id="art_long_gallery_curio_cabinet_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_curio_cabinet_open_v1.png" id="art_long_gallery_curio_cabinet_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_statue_base_closed_v1.png" id="art_long_gallery_statue_base_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_statue_base_open_v1.png" id="art_long_gallery_statue_base_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_iron_chest_closed_v1.png" id="art_long_gallery_iron_chest_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_iron_chest_open_v1.png" id="art_long_gallery_iron_chest_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_black_box_closed_v1.png" id="art_long_gallery_black_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_black_box_open_v1.png" id="art_long_gallery_black_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_sheet_table_v1.png" id="art_long_gallery_sheet_table"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_sheet_tall_v1.png" id="art_long_gallery_sheet_tall"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_sheet_sofa_v1.png" id="art_long_gallery_sheet_sofa"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_sheet_piano_v1.png" id="art_long_gallery_sheet_piano"]
+[ext_resource type="Texture2D" path="res://assets/objects/long_gallery_sheet_small_v1.png" id="art_long_gallery_sheet_small"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/long_gallery_background_v1.png" id="art_background"]
 
 [node name="LongGallery" type="Node2D" node_paths=PackedStringArray("keypad_lock", "room_camera")]
 script = ExtResource("2")
@@ -56,6 +94,7 @@ script = ExtResource("3")
 [node name="RoomBackground" type="Node2D" parent="."]
 script = ExtResource("4")
 room_size = Vector2(2560, 720)
+replacement_texture = ExtResource("art_background")
 
 [node name="HiddenObjects" type="Node2D" parent="."]
 unique_name_in_owner = true
@@ -64,181 +103,254 @@ unique_name_in_owner = true
 position = Vector2(182, 642)
 rotation = 0.2
 data = ExtResource("16")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="SpentMatch" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(985, 560)
 rotation = 0.3
 data = ExtResource("17")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PrisedNameplate" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(1262, 545)
 rotation = -0.15
 data = ExtResource("18")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Guidebook" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(760, 338)
+position = Vector2(742, 341)
 data = ExtResource("19")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="CraneFeather" parent="HiddenObjects" instance=ExtResource("8")]
 position = Vector2(1545, 510)
 rotation = 0.4
 data = ExtResource("20")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="OperaGlasses" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(330, 585)
+position = Vector2(293, 557)
 data = ExtResource("21")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="WreathRibbon" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(720, 600)
+position = Vector2(715, 565)
 data = ExtResource("22")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="MarbleHand" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1110, 612)
+position = Vector2(1113, 601)
 data = ExtResource("23")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="BlackArmband" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1420, 605)
+position = Vector2(1441, 574)
 data = ExtResource("24")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="PianoKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1650, 352)
-rotation = 0.1
+position = Vector2(1665, 349)
+rotation = 0.0
 data = ExtResource("25")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="LotLabel" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1890, 603)
+position = Vector2(1894, 574)
 data = ExtResource("26")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="UmbrellaStand" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(190, 410)
+position = Vector2(190, 416)
 container_id = &"umbrella_stand"
 contents = NodePath("../PicturePole")
 open_title = "You look among the umbrellas..."
 open_message = "Six umbrellas, and one thing much too long to be one."
 style = 6
 tint = Color(0.42, 0.3, 0.2, 1)
-size = Vector2(56, 84)
+size = Vector2(106, 325)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_umbrella_stand_closed")
+open_texture = ExtResource("art_long_gallery_umbrella_stand_open")
 
 [node name="PicturePole" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(190, 392)
+position = Vector2(190, 396)
 rotation = 0.05
 data = ExtResource("27")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CardTable" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(430, 452)
+position = Vector2(413, 431)
 container_id = &"card_table"
 contents = NodePath("../MillCutting")
 open_title = "You open the card table..."
 open_message = "Four packs of cards, and a page of newspaper underneath."
 style = 4
 tint = Color(0.36, 0.22, 0.16, 1)
-size = Vector2(104, 30)
+size = Vector2(265, 65)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_card_table_closed")
+open_texture = ExtResource("art_long_gallery_card_table_open")
 
 [node name="MillCutting" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(430, 452)
+position = Vector2(413, 428)
 data = ExtResource("28")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="BlueVase" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(690, 410)
+position = Vector2(700, 424)
 container_id = &"blue_vase"
 contents = NodePath("../DisplayKey")
 open_title = "You tip up the vase..."
 open_message = "Something rattles all the way down."
 style = 11
 tint = Color(0.24, 0.36, 0.6, 1)
-size = Vector2(66, 96)
+size = Vector2(159, 295)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_blue_vase_closed")
+open_texture = ExtResource("art_long_gallery_blue_vase_open")
 
 [node name="DisplayKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(690, 412)
+position = Vector2(711, 453)
 data = ExtResource("29")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Helmet" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(832, 268)
+position = Vector2(818, 261)
 container_id = &"helmet"
 contents = NodePath("../GlaziersKnife")
 open_title = "You lift the visor..."
 open_message = "No knight. Only a tool, wrapped in a rag."
 style = 13
 tint = Color(0.5, 0.53, 0.58, 1)
-size = Vector2(48, 50)
+size = Vector2(115, 165)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_helmet_closed")
+open_texture = ExtResource("art_long_gallery_helmet_open")
 
 [node name="GlaziersKnife" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(832, 268)
+position = Vector2(818, 261)
 rotation = 0.4
 data = ExtResource("30")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="RedSofa" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1190, 440)
+position = Vector2(1177, 452.3)
 container_id = &"red_sofa"
 contents = NodePath("../EasterPostcard")
 open_title = "You lift the sofa cushion..."
 open_message = "A hairpin, a sweet paper, and a postcard."
 style = 14
 tint = Color(0.5, 0.16, 0.18, 1)
-size = Vector2(200, 56)
+size = Vector2(537, 164)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_red_sofa_closed")
+open_texture = ExtResource("art_long_gallery_red_sofa_open")
 
 [node name="EasterPostcard" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1190, 438)
+position = Vector2(1177, 456)
 data = ExtResource("31")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Plinth" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1330, 440)
+position = Vector2(1342, 420)
 container_id = &"plinth"
 contents = NodePath("../CurioKey")
 open_title = "You open the back of the plinth..."
 open_message = "It is hollow. Most of the grand things in this house are."
 style = 3
 tint = Color(0.52, 0.5, 0.48, 1)
-size = Vector2(76, 92)
+size = Vector2(169, 315)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_plinth_closed")
+open_texture = ExtResource("art_long_gallery_plinth_open")
 
 [node name="CurioKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1330, 440)
+position = Vector2(1342, 428)
 data = ExtResource("32")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PianoStool" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1712, 526)
+position = Vector2(1712, 509.6)
 container_id = &"piano_stool"
 contents = NodePath("../SheetMusic")
 open_title = "You lift the lid of the stool..."
 open_message = "Every piece of music is torn in half, except for one."
 style = 7
 tint = Color(0.34, 0.21, 0.15, 1)
-size = Vector2(84, 46)
+size = Vector2(245, 112)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_piano_stool_closed")
+open_texture = ExtResource("art_long_gallery_piano_stool_open")
 
 [node name="SheetMusic" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1712, 528)
+position = Vector2(1712, 502)
 data = ExtResource("33")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="WritingBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1965, 382)
+position = Vector2(1962, 372.1)
 container_id = &"writing_box"
 contents = NodePath("../ThanksLetter")
 open_title = "You open the writing box..."
 open_message = "A bundle marked 'Not to be answered'."
 style = 7
 tint = Color(0.44, 0.28, 0.17, 1)
-size = Vector2(90, 44)
+size = Vector2(225, 95)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_writing_box_closed")
+open_texture = ExtResource("art_long_gallery_writing_box_open")
 
 [node name="ThanksLetter" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1965, 380)
+position = Vector2(1962, 368)
 data = ExtResource("34")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CollectionBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(2190, 398)
+position = Vector2(2193, 375)
 container_id = &"collection_box"
 contents = NodePath("../ReliefSlip")
 open_title = "You turn the collection box over..."
 open_message = "It says 'FOR THE MILL FAMILIES'. There is no money in it."
 style = 7
 tint = Color(0.6, 0.17, 0.15, 1)
-size = Vector2(56, 72)
+size = Vector2(127, 235)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_collection_box_closed")
+open_texture = ExtResource("art_long_gallery_collection_box_open")
 
 [node name="ReliefSlip" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2190, 398)
+position = Vector2(2193, 383)
 data = ExtResource("35")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="HighPicture" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(560, 190)
+position = Vector2(538, 186)
 container_id = &"high_picture"
 contents = NodePath("../DoorPhotograph")
 open_title = "You lift the picture down with the pole..."
@@ -248,14 +360,19 @@ locked_title = "The picture hangs too high."
 locked_message = "It is crooked, as if something were behind it. You need something long to lift it down."
 style = 10
 tint = Color(0.62, 0.47, 0.24, 1)
-size = Vector2(120, 144)
+size = Vector2(282, 380)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_high_picture_closed")
+open_texture = ExtResource("art_long_gallery_high_picture_open")
 
 [node name="DoorPhotograph" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(560, 190)
+position = Vector2(542, 186)
 data = ExtResource("36")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PaperedPicture" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1400, 200)
+position = Vector2(1416, 192)
 container_id = &"papered_picture"
 contents = NodePath("../JuryList")
 open_title = "You cut the brown paper away..."
@@ -265,14 +382,19 @@ locked_title = "The picture has been sealed."
 locked_message = "The back is covered in new brown paper, glued down tight. A thin blade would do it."
 style = 10
 tint = Color(0.46, 0.33, 0.2, 1)
-size = Vector2(112, 132)
+size = Vector2(254, 350)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_papered_picture_closed")
+open_texture = ExtResource("art_long_gallery_papered_picture_open")
 
 [node name="JuryList" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1400, 200)
+position = Vector2(1416, 192)
 data = ExtResource("37")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="GlassCase" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1470, 402)
+position = Vector2(1465, 423)
 container_id = &"glass_case"
 contents = NodePath("../SilverAxe")
 open_title = "The case swings open..."
@@ -282,14 +404,19 @@ locked_title = "The glass case is locked."
 locked_message = "A stuffed crane, and a silver thing that shines. The lock is small and rather grand."
 style = 12
 tint = Color(0.38, 0.5, 0.54, 1)
-size = Vector2(124, 116)
+size = Vector2(306, 305)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_glass_case_closed")
+open_texture = ExtResource("art_long_gallery_glass_case_open")
 
 [node name="SilverAxe" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1470, 402)
+position = Vector2(1487, 423)
 data = ExtResource("38")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CurioCabinet" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1830, 366)
+position = Vector2(1830, 402)
 container_id = &"curio_cabinet"
 contents = NodePath("../TapeReel")
 open_title = "The square key turns..."
@@ -299,14 +426,19 @@ locked_title = "The black cabinet is locked."
 locked_message = "A square keyhole. Something so heavy must be guarding something small."
 style = 3
 tint = Color(0.13, 0.12, 0.14, 1)
-size = Vector2(112, 154)
+size = Vector2(240, 400)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_curio_cabinet_closed")
+open_texture = ExtResource("art_long_gallery_curio_cabinet_open")
 
 [node name="TapeReel" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1830, 372)
+position = Vector2(1830, 406)
 data = ExtResource("39")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="StatueBase" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1005, 440)
+position = Vector2(981, 419.5)
 container_id = &"statue_base"
 contents = NodePath("../DarkLantern")
 open_title = "The marble hand clicks into place, pointing down..."
@@ -316,14 +448,19 @@ locked_title = "The statue has lost a hand."
 locked_message = "'JOSIAH CRANE, FOUNDER.' His right arm ends at the wrist, in a hole with a brass catch at the bottom of it."
 style = 3
 tint = Color(0.56, 0.55, 0.53, 1)
-size = Vector2(100, 92)
+size = Vector2(331, 318)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_statue_base_closed")
+open_texture = ExtResource("art_long_gallery_statue_base_open")
 
 [node name="DarkLantern" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1005, 440)
+position = Vector2(981, 418)
 data = ExtResource("40")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="IronChest" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(585, 446)
+position = Vector2(590, 453.2)
 container_id = &"iron_chest"
 contents = NodePath("../BuildersDrawing")
 open_title = "The lock clicks round to 1874..."
@@ -337,14 +474,19 @@ code_hint_first_after = 16
 code_hint_second_after = 19
 style = 0
 tint = Color(0.3, 0.25, 0.2, 1)
-size = Vector2(128, 68)
+size = Vector2(325, 159)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_iron_chest_closed")
+open_texture = ExtResource("art_long_gallery_iron_chest_open")
 
 [node name="BuildersDrawing" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(585, 446)
+position = Vector2(590, 447)
 data = ExtResource("41")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="BlackBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(2062, 382)
+position = Vector2(2068, 367.4)
 container_id = &"black_box"
 contents = NodePath("../InquestReport")
 open_title = "The lock clicks round to 0305..."
@@ -358,20 +500,27 @@ code_hint_first_after = 16
 code_hint_second_after = 19
 style = 5
 tint = Color(0.12, 0.12, 0.15, 1)
-size = Vector2(78, 48)
+size = Vector2(205, 118)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_long_gallery_black_box_closed")
+open_texture = ExtResource("art_long_gallery_black_box_open")
 
 [node name="InquestReport" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2062, 384)
+position = Vector2(2062, 369)
 data = ExtResource("42")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="DustSheets" type="Node2D" parent="."]
 script = ExtResource("1")
-sheets = [Rect2(350, 403, 160, 118), Rect2(932, 202, 146, 296), Rect2(1078, 376, 212, 120), Rect2(1542, 300, 216, 194), Rect2(1898, 336, 232, 112), Rect2(263, 538, 134, 120), Rect2(650, 551, 140, 122), Rect2(1045, 566, 130, 112), Rect2(1356, 547, 128, 130), Rect2(1817, 555, 146, 118)]
+sheets = [Rect2(314, 390, 200, 124), Rect2(888, 180, 186, 308), Rect2(1056, 400, 242, 88), Rect2(1538, 262, 248, 232), Rect2(1884, 326, 270, 168), Rect2(228, 524, 130, 126), Rect2(650, 534, 130, 120), Rect2(1040, 556, 148, 112), Rect2(1326, 474, 176, 206), Rect2(1829, 532, 130, 122)]
+textures = [ExtResource("art_long_gallery_sheet_table"), ExtResource("art_long_gallery_sheet_tall"), ExtResource("art_long_gallery_sheet_sofa"), ExtResource("art_long_gallery_sheet_piano"), ExtResource("art_long_gallery_sheet_table"), ExtResource("art_long_gallery_sheet_small"), ExtResource("art_long_gallery_sheet_small"), ExtResource("art_long_gallery_sheet_small"), ExtResource("art_long_gallery_sheet_sofa"), ExtResource("art_long_gallery_sheet_small")]
 
 [node name="RoomForeground" type="Node2D" parent="."]
 script = ExtResource("4")
 layer = 1
 room_size = Vector2(2560, 720)
+visible = false
 
 [node name="RoomCamera" type="Camera2D" parent="."]
 script = ExtResource("5")

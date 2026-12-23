@@ -6,6 +6,8 @@ extends Node2D
 
 ## The open doorway at the top of the steps.
 @export var doorway: Rect2 = Rect2(52, 112, 130, 214)
+## How far below the top of the doorway the lanterns cross the lawn.
+@export var lantern_drop: float = 96.0
 @export var seconds: float = 6.5
 @export var lanterns: int = 8
 
@@ -20,6 +22,7 @@ func fade_out() -> void:
 	var camera := get_node_or_null("../RoomCamera") as RoomCamera
 	if camera != null:
 		camera.focus_on(doorway.get_center())
+	AudioManager.play_sfx("vault_ending")
 	create_tween().tween_method(_set_progress, 0.0, 1.0, seconds)
 
 
@@ -36,7 +39,7 @@ func _draw() -> void:
 		var shown := smoothstep(0.35 + i * 0.065, 0.43 + i * 0.065, progress)
 		if shown <= 0.0:
 			continue
-		var at := doorway.position + Vector2(13 + i * 15, 96 + (i * 37) % 46 + sin(progress * 24.0 + i) * 2.0)
+		var at := doorway.position + Vector2(13 + i * 15, lantern_drop + (i * 37) % 46 + sin(progress * 24.0 + i) * 2.0)
 		for ring in range(4):
 			draw_circle(at, 4.0 + ring * 5.0, Color(1.0, 0.8, 0.4, 0.13 * shown))
 		draw_circle(at, 3.4, Color(1.0, 0.92, 0.7, shown))

@@ -103,6 +103,7 @@ func _wake() -> void:
 	awake_left = awake_seconds
 	_blocker.input_pickable = true
 	Haptics.wrong()
+	AudioManager.play_sfx("bed_creak")
 	woke.emit()
 	# After the message of whatever made the noise.
 	_say_awake.call_deferred()
@@ -119,7 +120,7 @@ func _process(delta: float) -> void:
 	var was_striking := is_striking()
 	_strike_time += delta
 	if is_striking() and not was_striking:
-		AudioManager.play_sfx("hint")
+		AudioManager.play_sfx("clock_strike", "hint")
 	if _strike_time > strike_every + strike_seconds:
 		_strike_time = 0.0
 	if is_awake():

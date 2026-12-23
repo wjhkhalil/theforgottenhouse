@@ -97,7 +97,7 @@ func is_wheel_open() -> bool:
 func turn(steps: int) -> void:
 	setting = posmod(setting + steps, 26)
 	_rest = 0.0
-	AudioManager.play_sfx("keypress")
+	AudioManager.play_sfx("dial_tick", "keypress")
 	_refresh()
 
 

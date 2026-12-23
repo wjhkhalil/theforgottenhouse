@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/place_card_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the place card!"
 clue_text = "'Mrs Walter Crane.' It was written for a dinner in 1961. The corners are as sharp as new. It was never put out."
 hint_text = "It is on the mantelpiece, by the clock."
 placeholder_style = 538
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

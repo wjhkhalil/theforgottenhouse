@@ -50,20 +50,26 @@ var _sfx_players: Array[AudioStreamPlayer] = []
 var _next_player_index: int = 0
 var _music_player: AudioStreamPlayer
 var _stream_cache: Dictionary = {}
+## The sounds of the room being played, by name. They are used before the general ones.
+var _room_sounds: Dictionary = {}
+var _fade: Tween
+
+const MUSIC_DB: = -8.0
+const ROOM_DB: = -6.0
 
 
 func _ready() -> void :
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	_ensure_bus(MUSIC_BUS)
 	_ensure_bus(SFX_BUS)
-	for i in range(4):
+	for i in range(8):
 		var player: = AudioStreamPlayer.new()
 		player.bus = SFX_BUS
 		add_child(player)
 		_sfx_players.append(player)
 	_music_player = AudioStreamPlayer.new()
 	_music_player.bus = MUSIC_BUS
-	_music_player.volume_db = -8.0
+	_music_player.volume_db = MUSIC_DB
 	add_child(_music_player)
 
 	set_muted(SaveManager.sound_muted)
@@ -74,14 +80,47 @@ func _ready() -> void :
 		_get_sfx_stream(sound_name)
 
 
-func play_sfx(sound_name: String) -> void :
-	var stream: = _get_sfx_stream(sound_name)
+## `fallback` is played instead when there is no sound called `sound_name`.
+func play_sfx(sound_name: String, fallback: String = "") -> void :
+	var stream: AudioStream = _room_sounds.get(sound_name)
+	if stream == null:
+		stream = _get_sfx_stream(sound_name)
+	if stream == null and fallback != "":
+		play_sfx(fallback)
+		return
 	if stream == null:
 		return
 	var player: = _sfx_players[_next_player_index]
 	_next_player_index = (_next_player_index + 1) % _sfx_players.size()
 	player.stream = stream
 	player.play()
+
+
+## A room with its own background sound and effects (see LevelData). Other rooms play the general music.
+func enter_room(background: AudioStream, sounds: Dictionary) -> void :
+	_room_sounds = sounds
+	if background == null:
+		play_music()
+		return
+	_music_player.stream = background
+	_music_player.volume_db = -40.0
+	_music_player.play()
+	_fade = create_tween()
+	_fade.tween_property(_music_player, "volume_db", ROOM_DB, 2.0).set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
+
+
+func leave_room(background: AudioStream) -> void :
+	# Long effects, like the train, must not go on in the menu.
+	for player in _sfx_players:
+		if player.playing and player.stream in _room_sounds.values() and player.stream.get_length() > 1.5:
+			player.stop()
+	_room_sounds = {}
+	if _fade != null:
+		_fade.kill()
+	if background != null and _music_player.stream == background:
+		_music_player.stop()
+		_music_player.stream = null
+	_music_player.volume_db = MUSIC_DB
 
 
 func play_music(track_name: String = "ambient") -> void :

@@ -46,6 +46,35 @@
 [ext_resource type="Resource" path="res://resources/objects/crane_seal.tres" id="44"]
 [ext_resource type="Resource" path="res://resources/objects/poor_box_key.tres" id="45"]
 [ext_resource type="Resource" path="res://resources/objects/lamp_cupboard_key.tres" id="46"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/crane_vault_background_v1.png" id="art_background"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_coffin_closed_v1.png" id="art_crane_vault_coffin_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_coffin_open_v1.png" id="art_crane_vault_coffin_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_small_coffin_closed_v1.png" id="art_crane_vault_small_coffin_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_small_coffin_open_v1.png" id="art_crane_vault_small_coffin_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_eighth_coffin_closed_v1.png" id="art_crane_vault_eighth_coffin_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_eighth_coffin_open_v1.png" id="art_crane_vault_eighth_coffin_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_flower_urn_closed_v1.png" id="art_crane_vault_flower_urn_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_flower_urn_open_v1.png" id="art_crane_vault_flower_urn_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_stone_tomb_closed_v1.png" id="art_crane_vault_stone_tomb_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_stone_tomb_open_v1.png" id="art_crane_vault_stone_tomb_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_steel_cupboard_closed_v1.png" id="art_crane_vault_steel_cupboard_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_steel_cupboard_open_v1.png" id="art_crane_vault_steel_cupboard_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_grille_closed_v1.png" id="art_crane_vault_grille_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_grille_open_v1.png" id="art_crane_vault_grille_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_iron_box_closed_v1.png" id="art_crane_vault_iron_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_iron_box_open_v1.png" id="art_crane_vault_iron_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_poor_box_closed_v1.png" id="art_crane_vault_poor_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_poor_box_open_v1.png" id="art_crane_vault_poor_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_lamp_cupboard_closed_v1.png" id="art_crane_vault_lamp_cupboard_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_lamp_cupboard_open_v1.png" id="art_crane_vault_lamp_cupboard_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_prayer_desk_closed_v1.png" id="art_crane_vault_prayer_desk_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_prayer_desk_open_v1.png" id="art_crane_vault_prayer_desk_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_kneeler_closed_v1.png" id="art_crane_vault_kneeler_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_kneeler_open_v1.png" id="art_crane_vault_kneeler_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_candle_box_closed_v1.png" id="art_crane_vault_candle_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_candle_box_open_v1.png" id="art_crane_vault_candle_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_tool_bag_closed_v1.png" id="art_crane_vault_tool_bag_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/crane_vault_tool_bag_open_v1.png" id="art_crane_vault_tool_bag_open"]
 
 [node name="CraneVault" type="Node2D" node_paths=PackedStringArray("keypad_lock", "room_camera")]
 script = ExtResource("2")
@@ -60,219 +89,306 @@ script = ExtResource("3")
 [node name="RoomBackground" type="Node2D" parent="."]
 script = ExtResource("4")
 room_size = Vector2(2560, 720)
+replacement_texture = ExtResource("art_background")
 
 [node name="HiddenObjects" type="Node2D" parent="."]
 unique_name_in_owner = true
 
 [node name="GuardsLamp" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(140, 352)
+position = Vector2(196, 370)
 data = ExtResource("16")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="BlackUmbrella" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(268, 440)
+position = Vector2(252, 474)
 rotation = 0.12
 data = ExtResource("17")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="LongCutters" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(560, 592)
+position = Vector2(470, 592)
 rotation = 0.2
 data = ExtResource("18")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="RollOfNames" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(740, 600)
+position = Vector2(620, 600)
 rotation = -0.15
 data = ExtResource("19")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="WiltedWreath" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(930, 232)
+position = Vector2(758, 316)
 data = ExtResource("20")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="MasonsTally" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1180, 236)
+position = Vector2(1346, 300)
 data = ExtResource("21")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="SandBag" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1400, 596)
+position = Vector2(1500, 595)
 data = ExtResource("22")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="VaultCandle" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1240, 560)
+position = Vector2(1250, 568)
 data = ExtResource("23")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="StoneCrane" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1610, 580)
+position = Vector2(1646, 566)
 data = ExtResource("24")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="WaltersShoes" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1790, 598)
+position = Vector2(1800, 598)
 data = ExtResource("25")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
+rotation = 0.0
 
 [node name="MillInspection" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2150, 290)
+position = Vector2(2200, 240)
 rotation = 0.06
 data = ExtResource("26")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="OrderOfService" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2070, 602)
+position = Vector2(2120, 602)
 rotation = 0.2
 data = ExtResource("27")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CoffinRuth" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(430, 196)
+position = Vector2(534, 181.9)
 container_id = &"coffin_ruth"
 contents = NodePath("../RuthsApron")
 open_title = "Ruth Marsh..."
 open_message = "No body. There never was. Only sand, and an apron."
 style = 25
 tint = Color(0.38, 0.25, 0.16, 1)
-size = Vector2(210, 62)
+size = Vector2(445, 110)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_coffin_closed")
+open_texture = ExtResource("art_crane_vault_coffin_open")
 
 [node name="RuthsApron" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(430, 196)
+position = Vector2(534, 176)
 data = ExtResource("28")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CoffinAlbert" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(430, 308)
+position = Vector2(534, 273.9)
 container_id = &"coffin_albert"
 contents = NodePath("../AlbertsWatch")
 open_title = "Albert Finch..."
 open_message = "Sand, and a watch in its box."
 style = 25
 tint = Color(0.38, 0.25, 0.16, 1)
-size = Vector2(210, 62)
+size = Vector2(445, 110)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_coffin_closed")
+open_texture = ExtResource("art_crane_vault_coffin_open")
 
 [node name="AlbertsWatch" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(430, 308)
+position = Vector2(534, 268)
 data = ExtResource("29")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CoffinIvy" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(430, 420)
+position = Vector2(534, 368.9)
 container_id = &"coffin_ivy"
 contents = NodePath("../IvysTicket")
 open_title = "Ivy Pell..."
 open_message = "Sand, and a child's purse."
 style = 25
 tint = Color(0.38, 0.25, 0.16, 1)
-size = Vector2(210, 62)
+size = Vector2(445, 110)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_coffin_closed")
+open_texture = ExtResource("art_crane_vault_coffin_open")
 
 [node name="IvysTicket" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(430, 420)
+position = Vector2(534, 363)
 data = ExtResource("30")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CoffinSamuel" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(690, 196)
+position = Vector2(1017, 181.9)
 container_id = &"coffin_samuel"
 contents = NodePath("../SamsTickets")
 open_title = "Samuel Trevor..."
 open_message = "Sand, and a good jacket, folded."
 style = 25
 tint = Color(0.38, 0.25, 0.16, 1)
-size = Vector2(210, 62)
+size = Vector2(445, 110)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_coffin_closed")
+open_texture = ExtResource("art_crane_vault_coffin_open")
 
 [node name="SamsTickets" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(690, 196)
+position = Vector2(1017, 176)
 data = ExtResource("31")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CoffinDora" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(690, 308)
+position = Vector2(1017, 273.9)
 container_id = &"coffin_dora"
 contents = NodePath("../DorasCard")
 open_title = "Dora Quill..."
 open_message = "Sand, and a card. Someone has tried to tear it."
 style = 25
 tint = Color(0.38, 0.25, 0.16, 1)
-size = Vector2(210, 62)
+size = Vector2(445, 110)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_coffin_closed")
+open_texture = ExtResource("art_crane_vault_coffin_open")
 
 [node name="DorasCard" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(690, 308)
+position = Vector2(1017, 268)
 data = ExtResource("32")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CoffinWinifred" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(690, 420)
+position = Vector2(1017, 368.9)
 container_id = &"coffin_winifred"
 contents = NodePath("../WinniesWages")
 open_title = "Winifred Dace..."
 open_message = "Sand, and a pay packet."
 style = 25
 tint = Color(0.38, 0.25, 0.16, 1)
-size = Vector2(210, 62)
+size = Vector2(445, 110)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_coffin_closed")
+open_texture = ExtResource("art_crane_vault_coffin_open")
 
 [node name="WinniesWages" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(690, 420)
+position = Vector2(1017, 363)
 data = ExtResource("33")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="ToolBag" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1040, 590)
+position = Vector2(1040, 583.2)
 container_id = &"tool_bag"
 contents = NodePath("../CoffinScrewdriver")
 open_title = "You open the tool bag..."
 open_message = "It has the engraver's name on it."
 style = 6
 tint = Color(0.32, 0.27, 0.22, 1)
-size = Vector2(84, 58)
+size = Vector2(210, 179)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_tool_bag_closed")
+open_texture = ExtResource("art_crane_vault_tool_bag_open")
 
 [node name="CoffinScrewdriver" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1040, 590)
+position = Vector2(1040, 573)
 data = ExtResource("42")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="FlowerUrn" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1318, 426)
+position = Vector2(1376, 471)
 container_id = &"flower_urn"
 contents = NodePath("../EighthKey")
 open_title = "You tip up the flower urn..."
 open_message = "No water. No flowers. A white ribbon."
 style = 11
 tint = Color(0.5, 0.5, 0.5, 1)
-size = Vector2(52, 86)
+size = Vector2(136, 215)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_flower_urn_closed")
+open_texture = ExtResource("art_crane_vault_flower_urn_open")
 
 [node name="EighthKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1318, 426)
+position = Vector2(1406, 485)
 data = ExtResource("43")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PrayerDesk" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(2020, 456)
+position = Vector2(2048, 449.1)
 container_id = &"prayer_desk"
 contents = NodePath("../CraneSeal")
 open_title = "You open the prayer desk..."
 open_message = "There is no prayer book. There is a stamp."
 style = 4
 tint = Color(0.33, 0.22, 0.16, 1)
-size = Vector2(110, 46)
+size = Vector2(250, 75)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_prayer_desk_closed")
+open_texture = ExtResource("art_crane_vault_prayer_desk_open")
 
 [node name="CraneSeal" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2020, 456)
+position = Vector2(2048, 447)
 data = ExtResource("44")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Kneeler" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(2170, 474)
+position = Vector2(2216, 494.3)
 container_id = &"kneeler"
 contents = NodePath("../PoorBoxKey")
 open_title = "You lift the top of the kneeler..."
 open_message = "Nobody has knelt on this for a very long time."
 style = 19
 tint = Color(0.36, 0.16, 0.2, 1)
-size = Vector2(98, 48)
+size = Vector2(245, 98)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_kneeler_closed")
+open_texture = ExtResource("art_crane_vault_kneeler_open")
 
 [node name="PoorBoxKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2170, 474)
+position = Vector2(2202, 492)
 data = ExtResource("45")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="CandleBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(860, 596)
+position = Vector2(860, 602.6)
 container_id = &"candle_box"
 contents = NodePath("../LampCupboardKey")
 open_title = "You open the candle box..."
 open_message = "Six years of candles, bought by the dozen."
 style = 7
 tint = Color(0.34, 0.3, 0.24, 1)
-size = Vector2(90, 46)
+size = Vector2(225, 82)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_candle_box_closed")
+open_texture = ExtResource("art_crane_vault_candle_box_open")
 
 [node name="LampCupboardKey" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(860, 596)
+position = Vector2(860, 597)
 data = ExtResource("46")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="SmallCoffin" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(930, 436)
+position = Vector2(755, 407)
 container_id = &"small_coffin"
 contents = NodePath("../SupperTin")
 open_title = "Tobias Hale..."
@@ -282,14 +398,19 @@ locked_title = "It is screwed down."
 locked_message = "It is so much smaller than the others. Toby puts his hand flat on the lid. You need a screwdriver."
 style = 25
 tint = Color(0.42, 0.28, 0.18, 1)
-size = Vector2(150, 54)
+size = Vector2(375, 110)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_small_coffin_closed")
+open_texture = ExtResource("art_crane_vault_small_coffin_open")
 
 [node name="SupperTin" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(930, 436)
+position = Vector2(755, 401)
 data = ExtResource("34")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="EighthCoffin" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1180, 436)
+position = Vector2(1251, 403.8)
 container_id = &"eighth_coffin"
 contents = NodePath("../TableNapkin")
 open_title = "The eighth lid opens..."
@@ -299,14 +420,19 @@ locked_title = "The eighth coffin is locked."
 locked_message = "It is brand new. All of the others were nailed. This one has a keyhole."
 style = 25
 tint = Color(0.55, 0.44, 0.34, 1)
-size = Vector2(210, 62)
+size = Vector2(490, 126)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_eighth_coffin_closed")
+open_texture = ExtResource("art_crane_vault_eighth_coffin_open")
 
 [node name="TableNapkin" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1180, 436)
+position = Vector2(1251, 394)
 data = ExtResource("35")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="StoneTomb" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1470, 432)
+position = Vector2(1512, 471.2)
 container_id = &"stone_tomb"
 contents = NodePath("../AugustusLetter")
 open_title = "The seal fits, and the stone slides back..."
@@ -316,14 +442,19 @@ locked_title = "The tomb is sealed."
 locked_message = "There is a small round hollow in the lid, in the shape of a bird."
 style = 26
 tint = Color(0.5, 0.5, 0.52, 1)
-size = Vector2(210, 96)
+size = Vector2(515, 224)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_stone_tomb_closed")
+open_texture = ExtResource("art_crane_vault_stone_tomb_open")
 
 [node name="AugustusLetter" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1470, 432)
+position = Vector2(1448, 441)
 data = ExtResource("36")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="PoorBox" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1890, 412)
+position = Vector2(1914, 395)
 container_id = &"poor_box"
 contents = NodePath("../PennysStatement")
 open_title = "You unlock the poor box..."
@@ -333,14 +464,19 @@ locked_title = "The poor box is locked."
 locked_message = "'For the Poor of the Parish.' There is something thick inside it."
 style = 7
 tint = Color(0.4, 0.28, 0.17, 1)
-size = Vector2(66, 84)
+size = Vector2(126, 250)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_poor_box_closed")
+open_texture = ExtResource("art_crane_vault_poor_box_open")
 
 [node name="PennysStatement" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1890, 412)
+position = Vector2(1913, 413)
 data = ExtResource("40")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="LampCupboard" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(2020, 272)
+position = Vector2(1945, 250)
 container_id = &"lamp_cupboard"
 contents = NodePath("../WitnessForm")
 open_title = "You unlock the lamp cupboard..."
@@ -350,14 +486,19 @@ locked_title = "The lamp cupboard is locked."
 locked_message = "The keyhole has a dab of green paint round it."
 style = 3
 tint = Color(0.32, 0.3, 0.27, 1)
-size = Vector2(96, 112)
+size = Vector2(176, 280)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_lamp_cupboard_closed")
+open_texture = ExtResource("art_crane_vault_lamp_cupboard_open")
 
 [node name="WitnessForm" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(2020, 272)
+position = Vector2(1945, 250)
 data = ExtResource("41")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="Grille" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("9")]
-position = Vector2(1730, 250)
+position = Vector2(1764, 219.9)
 container_id = &"grille"
 contents = NodePath("../MemorialPlate")
 open_title = "The chain falls, and this time it makes a great noise..."
@@ -367,14 +508,19 @@ locked_title = "The grille has been chained."
 locked_message = "It is the same chain. It is even the same kind of padlock."
 style = 22
 tint = Color(0.3, 0.32, 0.35, 1)
-size = Vector2(126, 136)
+size = Vector2(370, 351)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_grille_closed")
+open_texture = ExtResource("art_crane_vault_grille_open")
 
 [node name="MemorialPlate" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1730, 250)
+position = Vector2(1758, 220)
 data = ExtResource("39")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="SteelCupboard" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1470, 216)
+position = Vector2(1440, 215.6)
 container_id = &"steel_cupboard"
 contents = NodePath("../BurialRegister")
 open_title = "The dial clicks, and the steel door opens..."
@@ -388,14 +534,19 @@ code_hint_first_after = 20
 code_hint_second_after = 23
 style = 5
 tint = Color(0.34, 0.36, 0.4, 1)
-size = Vector2(92, 92)
+size = Vector2(230, 232)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_steel_cupboard_closed")
+open_texture = ExtResource("art_crane_vault_steel_cupboard_open")
 
 [node name="BurialRegister" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1470, 216)
+position = Vector2(1446, 216)
 data = ExtResource("37")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="IronBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("9")]
-position = Vector2(1730, 464)
+position = Vector2(1752, 474.1)
 container_id = &"iron_box"
 contents = NodePath("../FireDoorOrder")
 open_title = "The dial clicks, and the iron box opens..."
@@ -409,19 +560,27 @@ code_hint_first_after = 20
 code_hint_second_after = 23
 style = 5
 tint = Color(0.24, 0.24, 0.26, 1)
-size = Vector2(92, 62)
+size = Vector2(230, 124)
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("art_crane_vault_iron_box_closed")
+open_texture = ExtResource("art_crane_vault_iron_box_open")
 
 [node name="FireDoorOrder" parent="HiddenObjects" instance=ExtResource("8")]
-position = Vector2(1730, 464)
+position = Vector2(1748, 474)
 data = ExtResource("38")
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.87, 0.88, 1)
 
 [node name="VaultFinale" type="Node2D" parent="."]
 script = ExtResource("1")
+doorway = Rect2(70, 98, 132, 236)
+lantern_drop = 150.0
 
 [node name="RoomForeground" type="Node2D" parent="."]
 script = ExtResource("4")
 layer = 1
 room_size = Vector2(2560, 720)
+visible = false
 
 [node name="RoomCamera" type="Camera2D" parent="."]
 script = ExtResource("5")

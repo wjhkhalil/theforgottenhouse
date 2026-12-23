@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/chamber_candlestick_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the chamber candlestick!"
 clue_text = "The wax is still soft. Somebody goes up the back stairs in the dark, and does not want a light seen."
 hint_text = "It stands on the shelf above the range."
 placeholder_style = 402
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

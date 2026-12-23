@@ -87,10 +87,12 @@ func set_state(new_state: State) -> void:
 			_state_time = randf_range(min_away_seconds, max_away_seconds)
 		State.ARRIVING:
 			_state_time = arrive_seconds
+			AudioManager.play_sfx("train_arrive")
 		State.STOPPED:
 			_state_time = stop_seconds
 		State.LEAVING:
 			_state_time = leave_seconds
+			AudioManager.play_sfx("train_leave")
 	_apply()
 
 
@@ -232,6 +234,7 @@ func _draw_engine(x: float) -> void:
 	var foot := rail_y
 	if engine_texture != null:
 		draw_texture_rect(engine_texture, Rect2(x - 150, foot - 170, 300, 170), false)
+		_draw_smoke(Vector2(x + 99, foot - 162))
 		return
 	var body := Color(0.09, 0.13, 0.12)
 	var trim := Color(0.55, 0.42, 0.2)
@@ -250,9 +253,13 @@ func _draw_engine(x: float) -> void:
 	draw_circle(Vector2(x - 134, foot - 88), 24, Color(1.0, 0.85, 0.5, 0.15))
 	for wheel: float in [-95, -38, 20, 92]:
 		_draw_wheel(self, Vector2(x + wheel, foot - 21), 21)
+	_draw_smoke(Vector2(x - 105, foot - 150))
+
+
+func _draw_smoke(from: Vector2) -> void:
 	for puff in range(6):
 		var age := fmod(_time * 0.45 + puff / 6.0, 1.0)
-		draw_circle(Vector2(x - 105 + age * 60 + sin(puff * 2.1) * 8, foot - 150 - age * 130), 9 + age * 30,
+		draw_circle(from + Vector2(age * 60 + sin(puff * 2.1) * 8, -age * 130), 9 + age * 30,
 				Color(0.72, 0.74, 0.78, 0.2 * (1.0 - age)))
 
 

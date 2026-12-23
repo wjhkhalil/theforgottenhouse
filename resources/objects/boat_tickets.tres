@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/boat_tickets_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "'Two to Halifax, June 1965. Mr and Mrs W. Crane.' She stood on the 
 hint_text = "They are under the grate in the floor. You need a hook to lift it."
 placeholder_style = 527
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -15,10 +15,13 @@ signal notice(title: String, message: String, wrong_sound: bool)
 @export var cargo: Array[NodePath] = []
 ## Final art, facing right, one per toy. Leave empty to use the drawings.
 @export var textures: Array[Texture2D] = []
+@export var texture_scale: float = 1.0
 
 @export var hold_seconds: float = 4.0
 ## How high above the floor each toy carries its object.
 @export var cargo_heights: PackedFloat32Array = PackedFloat32Array()
+## How far in front of its middle each toy carries its object (less than 0: behind). Leave empty for the middle.
+@export var cargo_shifts: PackedFloat32Array = PackedFloat32Array()
 @export var click_size: Vector2 = Vector2(92, 88)
 
 var held: int = -1
@@ -78,6 +81,7 @@ func freeze(enabled: bool) -> void:
 func catch_toy(index: int) -> void:
 	held = index
 	_hold_left = hold_seconds
+	AudioManager.play_sfx("toy_catch")
 	notice.emit("Got it!", "Quick, take what the %s is carrying. It is wriggling." % kinds[index], false)
 	_place()
 
@@ -103,21 +107,30 @@ func _process(delta: float) -> void:
 
 func _place() -> void:
 	for i in range(kinds.size()):
-		_areas[i].position = _positions[i] + Vector2(0, -36)
+		_areas[i].position = _positions[i] + Vector2(0, 8 - _click_height(i) / 2.0)
 		var item := _objects[i]
 		if item.is_collected:
 			continue
 		var shake := Vector2(sin(_time * 38.0) * 1.5, 0) if i == held else Vector2(0, -absf(sin(_time * 7.0 + i)) * 2.0)
-		item.global_position = to_global(_positions[i] - Vector2(0, cargo_heights[i]) + shake)
+		item.global_position = to_global(_positions[i] + Vector2(_cargo_shift(i), -cargo_heights[i]) + shake)
 		item.set_reachable(i == held)
 	queue_redraw()
+
+
+func _cargo_shift(index: int) -> float:
+	return cargo_shifts[index] * _directions[index] if index < cargo_shifts.size() else 0.0
+
+
+## Tall enough to catch a toy by the object it carries.
+func _click_height(index: int) -> float:
+	return maxf(click_size.y, cargo_heights[index] + 28.0)
 
 
 func _make_area(index: int) -> Area2D:
 	var area := Area2D.new()
 	var collision := CollisionShape2D.new()
 	var shape := RectangleShape2D.new()
-	shape.size = click_size
+	shape.size = Vector2(click_size.x, _click_height(index))
 	collision.shape = shape
 	area.add_child(collision)
 	add_child(area)
@@ -145,7 +158,8 @@ func _draw() -> void:
 		var tilt := 0.12 * _directions[i] if down else step * 0.04
 		draw_set_transform(at, tilt, Vector2(_directions[i], 1.0))
 		if i < textures.size() and textures[i] != null:
-			draw_texture(textures[i], -Vector2(textures[i].get_size().x / 2.0, textures[i].get_size().y))
+			var size := textures[i].get_size() * texture_scale
+			draw_texture_rect(textures[i], Rect2(-Vector2(size.x / 2.0, size.y), size), false)
 		else:
 			_draw_toy(kinds[i], step)
 			_draw_winder(0.0 if down else _time * (9.0 if i == held else 3.0))

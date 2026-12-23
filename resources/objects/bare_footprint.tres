@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/bare_footprint_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the bare footprint!"
 clue_text = "A grown man, no shoes. He keeps close to the wall, where the boards don't creak. He has walked here at night before."
 hint_text = "It is on the floor near the small door, at the far left."
 placeholder_style = 448
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

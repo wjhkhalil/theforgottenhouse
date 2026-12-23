@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/mrs_hales_letters_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "Seventy letters, and all of them ask one thing: 'When can I see my 
 hint_text = "They are sewn into the prayer stool. You need something to cut the stitches."
 placeholder_style = 558
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

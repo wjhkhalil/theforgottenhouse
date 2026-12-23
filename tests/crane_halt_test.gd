@@ -64,7 +64,7 @@ func _run() -> void:
 	train.set_state(ShuntingTrain.State.AWAY)
 	await _frames(3)
 	_check(badge.global_position.x > 2560.0, "The wagons leave the room")
-	_check(badge.get_hint_position().distance_to(Vector2(1002, 578)) < 1.0, "A hint still points at where the wagon stops")
+	_check(badge.get_hint_position().distance_to(Vector2(1002, 557)) < 1.0, "A hint still points at where the wagon stops")
 	await _shot(room, "1_away_left", 0)
 
 	train.set_state(ShuntingTrain.State.STOPPED)
@@ -119,6 +119,9 @@ func _run() -> void:
 			await _shot(room, "5_open_left", 0)
 			await _shot(room, "6_open_middle", 900)
 			await _shot(room, "7_open_right", 1280)
+		elif attempt == 1:
+			await _shot(room, "7_later_left", 0)
+			await _shot(room, "7_later_right", 1280)
 		for child in root.get_children():
 			var item := child as HiddenObject
 			if item != null and item.visible and not item.is_collected:

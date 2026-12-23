@@ -68,7 +68,7 @@ func pull_sheet(index: int) -> void:
 		return
 	_off[index] = true
 	_pulled_at[index] = _time
-	AudioManager.play_sfx("paper")
+	AudioManager.play_sfx("sheet", "paper")
 	var recent := 0
 	for pulled in _pulled_at:
 		if _time - pulled < choke_window:

@@ -1,6 +1,10 @@
 # House Four, Chapter Six: The Orangery
 
-Status: **playable, with stand-in art drawn in code.** Still needed: final artwork and sound.
+Status: **playable, with final artwork and sound.**
+
+The full-size pictures are in `art_source/house_four/orangery/`. To change one, replace it there and run
+`python3 -B tools/install_orangery_art.py`.
+
 Story outline: `docs/house_four_crane_house.md`. Straight after the Library, a little after midnight.
 
 The game reads its text from `resources/levels/orangery_level.tres` and `resources/objects/*.tres`.

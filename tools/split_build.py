@@ -179,7 +179,7 @@ def stage_level(level, owned):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy2(src, dst)
         strip_uids(dst, rel)
-        if rel.endswith(".png"):
+        if rel.endswith((".png", ".wav")):
             imp = src + ".import"
             if os.path.exists(imp):
                 shutil.copy2(imp, dst + ".import")
@@ -241,7 +241,7 @@ def stage_base():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy2(src, dst)
         strip_uids(dst, rel)
-        if rel.endswith(".png"):
+        if rel.endswith((".png", ".wav")):
             imp = src + ".import"
             if os.path.exists(imp):
                 shutil.copy2(imp, dst + ".import")

@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/travelling_case_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the travelling case!"
 clue_text = "'Mrs A. Smith. Boat train, 07.15.' She isn't going to wait for anyone, not even Walter."
 hint_text = "It is on the floor, by the bedroom door."
 placeholder_style = 542
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

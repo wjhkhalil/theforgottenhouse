@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/fallen_orange_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the fallen orange!"
 clue_text = "Lavinia counts them every morning. Toby puts it in his pocket. 'Let her count that,' he says."
 hint_text = "It has rolled across the floor, in front of the orange tree."
 placeholder_style = 505
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

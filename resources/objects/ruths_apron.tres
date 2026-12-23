@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/ruths_apron_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -12,3 +13,5 @@ clue_text = "The pockets are full of other people's buttons. She used to mend fo
 hint_text = "It is in the coffin marked Ruth Marsh."
 placeholder_style = 574
 starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

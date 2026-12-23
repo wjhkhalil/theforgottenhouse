@@ -56,6 +56,13 @@ extends Resource
 ## The letter appears in cipher first, set to this letter, then turns into plain words ("" = never).
 @export var final_letter_cipher: String = ""
 
+@export_group("Sound")
+## The background of the room, playing round and round. Empty = the general music, if there is any.
+@export var room_sound: AudioStream
+## Sound effects of this room by name ("open", "collect"...). Names that are missing use the general ones.
+## Every sound must be named here, not only loaded by a script, or it is left out of the level's download.
+@export var sounds: Dictionary = {}
+
 @export_group("Journal Memory")
 ## A short memory added to the journal's clues when the chapter is finished ("" = none).
 @export var journal_memory_title: String = ""

@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="HiddenObjectData" format=3]
 
 [ext_resource type="Script" uid="uid://drxibhv1igq1c" path="res://scripts/hidden_object_data.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/objects/watering_can_v1.png" id="tex"]
 
 [resource]
 script = ExtResource("1")
@@ -11,3 +12,5 @@ collection_message = "You found the dented watering can!"
 clue_text = "It smells sweet and bitter. Walter poured his cup away in here too. Not one plant near it is still alive."
 hint_text = "Its shadow has a long spout. It is on the floor at the far left."
 placeholder_style = 506
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
