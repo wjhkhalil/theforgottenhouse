@@ -46,6 +46,18 @@ Chapters Four to Ten each have their own effect script with Inspector settings: 
 need several clicks to open (`hits_to_open`, used by the blocks of ice). Any room effect can show a message by
 emitting a `notice(title, message, wrong_sound)` signal, without changing `room_level.gd`.
 
+### Special events (only on their dates)
+
+Small houses with their own menu button. They never change the normal houses. All of them are in
+`scripts/holiday_event.gd`: change `start` and `end` there to bring one back.
+
+* **The Winter House** (Dec 24 to Jan 10): 5 rooms.
+* **The Lovers' Letters** (Valentine's, Feb 1 to Feb 16): 5 rooms. Story: `docs/valentines_lovers_letters.md`.
+
+To try an event outside its dates, write its id in `PREVIEW_EVENT` in that file (for example
+`"lovers_letters"`) and press F5 in Godot. The exported game always follows the real dates.
+Test the Valentine's rooms with `godot --path . --disable-vsync res://tests/valentines_test.tscn`.
+
 Progress is **saved automatically**: finished chapters, objects found so far, opened containers,
 the solved door code and the sound setting.
 

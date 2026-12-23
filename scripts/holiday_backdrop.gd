@@ -1,10 +1,17 @@
 class_name HolidayBackdrop
 extends Control
-## The snowy Winter House picture behind the splash screen and main menu while
-## the Holiday Special is on: twinkling lights, falling snow and a dark fade at
-## the bottom for the text. Decoration only, it never blocks a click.
+## The picture behind the splash screen and main menu while an event is on, with
+## glowing lights, falling snow or rose petals, and a dark fade at the bottom for
+## the text. Decoration only, it never blocks a click.
 
+## "snow" = the Winter House, "petals" = the Valentine's rose garden.
+@export_enum("snow", "petals") var look: String = "snow":
+	set(value):
+		look = value
+		queue_redraw()
 @export var picture: Texture2D
+@export var petals_picture: Texture2D
+@export var petal_count: int = 34
 @export var flake_count: int = 130
 ## How dark the bottom of the picture gets (0 = not at all).
 @export_range(0.0, 1.0) var shade: float = 0.9
@@ -20,6 +27,9 @@ const BULBS: Array = [
 	[1663, 144, AMBER],
 ]
 const LAMP := Vector2(107, 245)
+## The lights painted in the rose garden: x, y, radius (in picture pixels).
+const GARDEN_LIGHTS: Array = [[704, 585, 230], [543, 167, 70], [1205, 300, 130]]
+const PETAL := Color(0.62, 0.1, 0.16)
 
 var _time: float = 0.0
 var _flakes: Array[Dictionary] = []
@@ -75,23 +85,32 @@ func _make_texture(from: Color, to: Color) -> GradientTexture2D:
 	return texture
 
 
+func _get_picture() -> Texture2D:
+	return petals_picture if look == "petals" else picture
+
+
 ## Where the picture goes: it fills the screen, cropped evenly like the normal menu.
 func _picture_rect() -> Rect2:
-	var picture_size := picture.get_size()
+	var picture_size := _get_picture().get_size()
 	var fit := maxf(size.x / picture_size.x, size.y / picture_size.y)
 	return Rect2((size - picture_size * fit) / 2.0, picture_size * fit)
 
 
 func _draw() -> void:
-	if picture != null:
-		draw_texture_rect(picture, _picture_rect(), false)
+	if _get_picture() != null:
+		draw_texture_rect(_get_picture(), _picture_rect(), false)
 
 
 func _draw_lights() -> void:
-	if picture == null:
+	if _get_picture() == null:
 		return
 	var rect := _picture_rect()
-	var fit := rect.size.x / picture.get_width()
+	var fit := rect.size.x / _get_picture().get_width()
+	if look == "petals":
+		for i in range(GARDEN_LIGHTS.size()):
+			var glow := 0.24 + 0.05 * sin(_time * (3.1 + i) + i) + 0.03 * sin(_time * 9.7 + i * 2.0)
+			_draw_glow(rect.position + Vector2(GARDEN_LIGHTS[i][0], GARDEN_LIGHTS[i][1]) * fit, GARDEN_LIGHTS[i][2] * fit, AMBER, glow)
+		return
 	for i in range(BULBS.size()):
 		var pulse := 0.5 + 0.5 * sin(_time * (1.1 + 0.17 * (i % 4)) + i * 2.1)
 		_draw_glow(rect.position + Vector2(BULBS[i][0], BULBS[i][1]) * fit, 46.0 * fit, BULBS[i][2], 0.1 + 0.5 * pulse)
@@ -107,7 +126,26 @@ func _draw_glow(at: Vector2, radius: float, color: Color, strength: float) -> vo
 func _draw_snow(canvas: Control) -> void:
 	var top := size.y * 0.5
 	canvas.draw_texture_rect(_fade, Rect2(0, top, size.x, size.y - top), false, Color(1, 1, 1, shade))
+	if look == "petals":
+		_draw_petals(canvas)
+		return
 	for flake in _flakes:
 		var y := fmod(flake["y"] * size.y + _time * flake["speed"], size.y)
 		var x := fposmod(flake["x"] * size.x + sin(_time * 0.7 + flake["phase"]) * 18.0 - _time * 8.0, size.x)
 		canvas.draw_circle(Vector2(x, y), flake["size"], Color(1, 1, 1, 0.7))
+
+
+func _draw_petals(canvas: Control) -> void:
+	for i in range(mini(petal_count, _flakes.size())):
+		var petal := _flakes[i]
+		var speed: float = petal["speed"] * 0.7
+		var y := fmod(petal["y"] * size.y + _time * speed, size.y)
+		var x := fposmod(petal["x"] * size.x + sin(_time * 0.6 + petal["phase"]) * 46.0 - _time * 12.0, size.x)
+		var turn: float = _time * 0.9 + petal["phase"]
+		# Seen from the side a petal looks thin, so it seems to tumble.
+		var thin := 0.35 + 0.65 * absf(sin(turn * 1.3))
+		var length: float = petal["size"] * 2.6
+		canvas.draw_set_transform(Vector2(x, y), turn, Vector2(length, length * 0.62 * thin))
+		canvas.draw_circle(Vector2.ZERO, 1.0, Color(PETAL.lightened(0.18 * thin), 0.85))
+		canvas.draw_circle(Vector2(-0.3, -0.2), 0.5, Color(PETAL.lightened(0.35), 0.5))
+	canvas.draw_set_transform(Vector2.ZERO)

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/frosty_boots_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"frosty_boots"
+display_name = "Frosty Boots"
+description = "Leather boots with earth and frost on them."
+collection_message = "You found the frosty boots!"
+clue_text = "Mud from the rose garden. He goes at dawn. She goes at dusk."
+hint_text = "He hides them quickly when he comes in. Look behind the end of the bed."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

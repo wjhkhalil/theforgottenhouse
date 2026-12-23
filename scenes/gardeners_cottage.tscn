@@ -1,0 +1,191 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/gardeners_cottage_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Script" path="res://scripts/wind_gusts.gd" id="fx_WindGusts"]
+[ext_resource type="Resource" path="res://resources/objects/unfinished_letter.tres" id="unfinished_letter"]
+[ext_resource type="Resource" path="res://resources/objects/page_of_days.tres" id="page_of_days"]
+[ext_resource type="Resource" path="res://resources/objects/wrens_note.tres" id="wrens_note"]
+[ext_resource type="Resource" path="res://resources/objects/ribbon_reel.tres" id="ribbon_reel"]
+[ext_resource type="Resource" path="res://resources/objects/rhyme_book.tres" id="rhyme_book"]
+[ext_resource type="Resource" path="res://resources/objects/sugar_mice_bag.tres" id="sugar_mice_bag"]
+[ext_resource type="Resource" path="res://resources/objects/suitcase_key.tres" id="suitcase_key"]
+[ext_resource type="Resource" path="res://resources/objects/dancing_shoes.tres" id="dancing_shoes"]
+[ext_resource type="Resource" path="res://resources/objects/conservatory_key.tres" id="conservatory_key"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/gardeners_cottage_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/gardeners_cottage_crock_closed_v1.png" id="bread_crock_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/gardeners_cottage_crock_open_v1.png" id="bread_crock_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/gardeners_cottage_suitcase_closed_v1.png" id="suitcase_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/gardeners_cottage_suitcase_open_v1.png" id="suitcase_o"]
+
+[node name="GardenersCottage" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="BreadCrock" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents") instance=ExtResource("container")]
+container_id = &"bread_crock"
+contents = NodePath("../SugarMiceBag")
+more_contents = [NodePath("../SuitcaseKey")]
+open_title = "You lift the wooden lid..."
+open_message = "No bread. But this is where she hides things."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("bread_crock_c")
+open_texture = ExtResource("bread_crock_o")
+position = Vector2(862, 352)
+size = Vector2(242, 199)
+floor_shadow = 0.0
+self_modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="SugarMiceBag" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("sugar_mice_bag")
+position = Vector2(850, 319)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="SuitcaseKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("suitcase_key")
+position = Vector2(874, 328)
+rotation = 0.2
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="Suitcase" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("container")]
+container_id = &"suitcase"
+contents = NodePath("../ConservatoryKey")
+open_title = "The catches spring open..."
+open_message = "A few plain clothes, folded very neatly."
+required_object = NodePath("../SuitcaseKey")
+locked_title = "The suitcase is locked."
+locked_message = "The lock is very small. Clara has hidden the key somewhere."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("suitcase_c")
+open_texture = ExtResource("suitcase_o")
+position = Vector2(250, 402)
+size = Vector2(280, 148)
+floor_shadow = 0.8
+self_modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="ConservatoryKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("conservatory_key")
+position = Vector2(247, 402)
+rotation = 0.05
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="UnfinishedLetter" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("unfinished_letter")
+position = Vector2(700, 655)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="PageOfDays" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("page_of_days")
+position = Vector2(330, 655)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="WrensNote" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("wrens_note")
+position = Vector2(985, 492)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.72, 0.66, 1)
+
+[node name="RibbonReel" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("ribbon_reel")
+position = Vector2(844, 602)
+rotation = 0.25
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.62, 0.52, 0.46, 1)
+
+[node name="RhymeBook" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("rhyme_book")
+position = Vector2(312, 190)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.58, 0.5, 0.46, 1)
+
+[node name="DancingShoes" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("dancing_shoes")
+position = Vector2(226, 606)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.5, 0.46, 0.46, 1)
+
+[node name="Books" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(276, 170, 284, 169, 297, 172, 308, 211, 290, 211)
+uv = PackedVector2Array(360.5, 222.2, 371.0, 220.9, 388.0, 224.8, 402.3, 275.8, 378.8, 275.8)
+
+[node name="TableLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(818, 450, 844, 450, 842, 480, 838, 618, 822, 618, 819, 480)
+uv = PackedVector2Array(1068.5, 588.1, 1102.5, 588.1, 1099.9, 627.3, 1094.6, 807.7, 1073.7, 807.7, 1069.8, 627.3)
+
+[node name="BedLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(249, 556, 259, 556, 260, 640, 248, 640)
+uv = PackedVector2Array(325.3, 726.7, 338.3, 726.7, 339.6, 836.4, 323.9, 836.4)
+
+[node name="WindGusts" type="Node2D" parent="."]
+script = ExtResource("fx_WindGusts")
+papers = Array[NodePath]([NodePath("../HiddenObjects/UnfinishedLetter"), NodePath("../HiddenObjects/PageOfDays"), NodePath("../HiddenObjects/WrensNote")])
+landing_spots = PackedVector2Array(700, 655, 330, 655, 985, 492, 590, 618, 1130, 600, 180, 655, 850, 670, 1010, 680, 655, 224, 440, 585)
+broken_pane = Rect2(34, 48, 98, 130)
+min_gap_seconds = 9.0
+max_gap_seconds = 12.0
+warning_message = "The broken window is rattling. The wind will blow Clara's papers somewhere else."
+gust_message = "The wind blew Clara's papers across the room. Look around: they have landed somewhere new."
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

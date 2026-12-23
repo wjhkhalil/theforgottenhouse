@@ -44,6 +44,7 @@ func set_progress(received: int, total: int) -> void :
 
 
 func show_message(text: String) -> void :
+	_started = 0.0  # stop the timer, or it writes over this message
 	_detail.text = text
 	_bar.value = 0
 

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"rose_garden"
+room_name = "The Rose Garden"
+intro_message = "Someone has left a lamp burning by the sundial. A love letter lies all over the garden, torn in four. Find the 8 hidden objects: the four pieces together make one of them."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 140.0
+hint_area_offset = 60.0
+chapter_title = "The Lovers' Letters - Part One Complete"
+chapter_hook = "Past the garden wall, the cottage door is open, and the wind is going in and out."
+final_letter_title = "Under the Sundial"
+final_letter_text = "H.,
+
+This is the fourth letter with no answer. I have counted the days on the sundial, which is foolish, because there has been no sun.
+
+If your father has changed your mind, I would rather hear it from you.
+
+I have left my rhymes in the glasshouse, where we danced. If you still want me, you will know how to read them."
+final_letter_signature = "- C."

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"writing_room"
+room_name = "The Writing Room"
+intro_message = "Constance Ashworth's private room, on the last night. The draught keeps blowing her candles out: click one to light it again. Find the 8 hidden objects, and open her desk."
+hint_cooldown_seconds = 45.0
+hint_area_radius = 180.0
+hint_area_offset = 88.0
+victory_delay_seconds = 5.5
+chapter_title = "The Lovers' Letters - The End"
+chapter_hook = "At dawn the train leaves without her. In the conservatory, two people are dancing."
+final_letter_title = "Seventh of June, 1962"
+final_letter_text = "Dear Constance,
+
+You asked me once if I could ever forgive you. I said I would tell you when I knew.
+
+You tore twelve letters. You mended one. It was the right one.
+
+So come and see us. Henry is no use at all; he only stands there and smiles. They were born yesterday, two girls, and nobody can tell them apart. I have tied a ribbon on one of them, in a double knot.
+
+We have called them Eleanor and Mara."
+final_letter_signature = "- Clara Ashworth"

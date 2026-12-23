@@ -34,6 +34,10 @@ signal notice(title: String, message: String, wrong_sound: bool)
 
 @export var flight_seconds: float = 1.0
 
+@export_group("Messages")
+@export_multiline var warning_message: String = "The broken window is rattling. The wind will blow Agnes's loose papers somewhere else."
+@export_multiline var gust_message: String = "The wind blew Agnes's loose papers across the room. Look around: they have landed somewhere new."
+
 enum State{WAITING, WARNING, GUSTING, STOPPED}
 
 var state: State = State.WAITING
@@ -164,7 +168,7 @@ func _process(delta: float) -> void :
 func _start_warning() -> void :
 	state = State.WARNING
 	_countdown = warning_seconds
-	notice.emit("A gust is coming!", "The broken window is rattling. The wind will blow Agnes's loose papers somewhere else.", false)
+	notice.emit("A gust is coming!", warning_message, false)
 	AudioManager.play_sfx("click")
 
 
@@ -185,7 +189,7 @@ func _blow() -> void :
 		moved = true
 	AudioManager.play_sfx("paper")
 	if moved and _gust_count == 1:
-		notice.emit("Whoosh!", "The wind blew Agnes's loose papers across the room. Look around: they have landed somewhere new.", false)
+		notice.emit("Whoosh!", gust_message, false)
 
 
 

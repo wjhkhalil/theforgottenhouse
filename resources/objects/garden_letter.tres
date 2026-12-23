@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/garden_letter_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"garden_letter"
+display_name = "Torn Love Letter"
+description = "A love letter, torn in four and put back together."
+collection_message = "You found the torn love letter!"
+clue_text = "'C., the sundial at six. I will wait however long it takes. H.' It was torn before she ever saw it."
+hint_text = "A torn piece of the letter is lying near here."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

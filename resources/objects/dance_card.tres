@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/dance_card_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"dance_card"
+display_name = "Dance Card"
+description = "A dance card with a tiny pencil."
+collection_message = "You found the dance card!"
+clue_text = "Every line says 'Henry', in the same handwriting."
+hint_text = "No water has run here for years. Look in the bowl of the fountain."
+riddle_text = "Every line, the same dance"
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

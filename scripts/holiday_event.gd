@@ -1,65 +1,144 @@
 class_name HolidayEvent
 extends RefCounted
-## The Holiday Special: "The Winter House", a separate house that is only in the
-## main menu between two dates. It is NOT part of SaveManager.CHAPTERS, so it
-## never changes the normal houses, their unlocking or the Continue button.
+## The special events: small houses that are only in the main menu between two
+## dates. They are NOT part of SaveManager.CHAPTERS, so they never change the
+## normal houses, their unlocking or the Continue button.
 ##
-## TO BRING IT BACK NEXT YEAR: change START_DATE and END_DATE.
-## TO TRY IT OUTSIDE THE DATES: just run the game from Godot (F5). The exported
-## app (phone, Play Store) always follows the dates.
+## TO BRING ONE BACK NEXT YEAR: change its "start" and "end" below.
+## TO ADD ONE: add an entry to EVENTS. The dates of two events must not overlap.
+## TO TRY ONE OUTSIDE ITS DATES: write its id in PREVIEW_EVENT and run the game
+## from Godot (F5). The exported app (phone, Play Store) always follows the dates.
 
-## First and last day of the event (year-month-day, in the player's own time zone).
-const START_DATE := "2026-12-24"
-const END_DATE := "2027-01-10"
+## Only used when running from Godot, for example "lovers_letters". Empty = the
+## event of today, or the next one that is coming.
+const PREVIEW_EVENT := "lovers_letters"
 
-## "finished": false = more rooms are still to come (see SaveManager.HOUSES).
-const HOUSE := {"id": "winter_house", "title": "Holiday Special: The Winter House", "finished": true}
-
-## The rooms, in play order. tools/split_build.py makes one pack per room, which
-## must be uploaded to the asset server like every other chapter.
-const CHAPTERS: Array[Dictionary] = [
-	{"id": "snowy_porch", "house": "winter_house", "title": "Part One: The Snowy Porch", "scene": "res://scenes/snowy_porch.tscn"},
-	{"id": "christmas_parlour", "house": "winter_house", "title": "Part Two: The Christmas Parlour", "scene": "res://scenes/christmas_parlour.tscn"},
-	{"id": "winter_kitchen", "house": "winter_house", "title": "Part Three: The Christmas Kitchen", "scene": "res://scenes/winter_kitchen.tscn"},
-	{"id": "elsies_bedroom", "house": "winter_house", "title": "Part Four: Elsie's Bedroom", "scene": "res://scenes/elsies_bedroom.tscn"},
-	{"id": "clock_room", "house": "winter_house", "title": "Part Five: The New Year Clock Room", "scene": "res://scenes/clock_room.tscn"},
+## "start" and "end" are the first and last day (year-month-day, in the player's
+## own time zone). "chapters" are in play order: tools/split_build.py makes one
+## pack per room, which must be uploaded to the asset server like every chapter.
+const EVENTS: Array[Dictionary] = [
+	{
+		"start": "2026-12-24",
+		"end": "2027-01-10",
+		## "finished": false = more rooms are still to come (see SaveManager.HOUSES).
+		"house": {"id": "winter_house", "title": "Holiday Special: The Winter House", "finished": true},
+		"look": "snow",
+		"menu_title": "THE WINTER HOUSE",
+		"menu_text": "It is always the same evening here, at one minute to midnight.",
+		"enter_text": "Enter the Winter House",
+		"return_text": "Return to the Winter House",
+		"label": "Holiday Special",
+		"chapters": [
+			{"id": "snowy_porch", "house": "winter_house", "title": "Part One: The Snowy Porch", "scene": "res://scenes/snowy_porch.tscn"},
+			{"id": "christmas_parlour", "house": "winter_house", "title": "Part Two: The Christmas Parlour", "scene": "res://scenes/christmas_parlour.tscn"},
+			{"id": "winter_kitchen", "house": "winter_house", "title": "Part Three: The Christmas Kitchen", "scene": "res://scenes/winter_kitchen.tscn"},
+			{"id": "elsies_bedroom", "house": "winter_house", "title": "Part Four: Elsie's Bedroom", "scene": "res://scenes/elsies_bedroom.tscn"},
+			{"id": "clock_room", "house": "winter_house", "title": "Part Five: The New Year Clock Room", "scene": "res://scenes/clock_room.tscn"},
+		],
+	},
+	{
+		"start": "2027-02-01",
+		"end": "2027-02-16",
+		"house": {"id": "lovers_letters", "title": "Valentine's Special: The Lovers' Letters", "finished": true},
+		"look": "petals",
+		"menu_title": "THE LOVERS' LETTERS",
+		"menu_text": "They wrote to each other in secret. Then, one January, the letters stopped.",
+		"enter_text": "Enter the Rose Garden",
+		"return_text": "Return to the Letters",
+		"label": "Valentine's Special",
+		"chapters": [
+			{"id": "rose_garden", "house": "lovers_letters", "title": "Part One: The Rose Garden", "scene": "res://scenes/rose_garden.tscn"},
+			{"id": "gardeners_cottage", "house": "lovers_letters", "title": "Part Two: The Gardener's Cottage", "scene": "res://scenes/gardeners_cottage.tscn"},
+			{"id": "conservatory", "house": "lovers_letters", "title": "Part Three: The Conservatory", "scene": "res://scenes/conservatory.tscn"},
+			{"id": "henrys_room", "house": "lovers_letters", "title": "Part Four: Henry's Room", "scene": "res://scenes/henrys_room.tscn"},
+			{"id": "writing_room", "house": "lovers_letters", "title": "Part Five: The Writing Room", "scene": "res://scenes/writing_room.tscn"},
+		],
+	},
 ]
 
-## The automated test sets this to pretend it is another day.
+## The automated tests set this to pretend it is another day.
 static var date_override: String = ""
 
 
-static func is_active() -> bool:
-	# "editor" is only true when running from Godot, never in an exported app.
-	if date_override == "" and (OS.has_feature("editor") or OS.get_cmdline_user_args().has("--holiday")):
-		return true
-	var today := date_override if date_override != "" else Time.get_date_string_from_system()
+## The event that is on now, or {} when there is none.
+static func get_current() -> Dictionary:
 	# Dates written as year-month-day sort correctly as plain text.
-	return today >= START_DATE and today <= END_DATE
+	var today := date_override if date_override != "" else Time.get_date_string_from_system()
+	# "editor" is only true when running from Godot, never in an exported app.
+	var previewing := date_override == "" and (OS.has_feature("editor") or OS.get_cmdline_user_args().has("--holiday"))
+	if previewing and PREVIEW_EVENT != "":
+		for event in EVENTS:
+			if event["house"]["id"] == PREVIEW_EVENT:
+				return event
+	for event in EVENTS:
+		if today >= event["start"] and today <= event["end"]:
+			return event
+	if previewing:
+		for event in EVENTS:
+			if today < event["start"]:
+				return event
+		return EVENTS[-1]
+	return {}
 
 
-## The last day as text, such as "10 January".
+static func is_active() -> bool:
+	return not get_current().is_empty()
+
+
+## The last day of the current event as text, such as "10 January".
 static func get_end_text() -> String:
 	const MONTHS := ["January", "February", "March", "April", "May", "June", "July", "August",
 		"September", "October", "November", "December"]
-	var parts := END_DATE.split("-")
+	var event := get_current()
+	if event.is_empty():
+		return ""
+	var parts := String(event["end"]).split("-")
 	return "%d %s" % [int(parts[2]), MONTHS[int(parts[1]) - 1]]
 
 
+## The rooms of the current event ([] when there is none).
+static func get_chapters() -> Array:
+	return get_current().get("chapters", [])
+
+
+## The rooms of every event, also those that are over: the journal keeps them.
+static func get_all_chapters() -> Array:
+	var all: Array = []
+	for event in EVENTS:
+		all.append_array(event["chapters"])
+	return all
+
+
+## The event a room belongs to, or {} for a room of the normal houses.
+static func get_event_of(chapter_id: String) -> Dictionary:
+	for event in EVENTS:
+		for chapter: Dictionary in event["chapters"]:
+			if chapter["id"] == chapter_id:
+				return event
+	return {}
+
+
 static func has_chapter(chapter_id: String) -> bool:
-	return get_index(chapter_id) >= 0
+	return not get_event_of(chapter_id).is_empty()
 
 
+static func get_house(chapter_id: String) -> Dictionary:
+	return get_event_of(chapter_id).get("house", {})
+
+
+## The place of a room in its own event (0 = first), or -1.
 static func get_index(chapter_id: String) -> int:
-	for i in range(CHAPTERS.size()):
-		if CHAPTERS[i]["id"] == chapter_id:
+	var chapters: Array = get_event_of(chapter_id).get("chapters", [])
+	for i in range(chapters.size()):
+		if chapters[i]["id"] == chapter_id:
 			return i
 	return -1
 
 
-## The room after `chapter_id`, or {} if it was the last one.
+## The room after `chapter_id`, or {} if it was the last one of its event.
 static func get_next_chapter(chapter_id: String) -> Dictionary:
+	var chapters: Array = get_event_of(chapter_id).get("chapters", [])
 	var index := get_index(chapter_id)
-	if index < 0 or index + 1 >= CHAPTERS.size():
+	if index < 0 or index + 1 >= chapters.size():
 		return {}
-	return CHAPTERS[index + 1]
+	return chapters[index + 1]

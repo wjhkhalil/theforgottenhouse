@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/grey_glove_left_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"grey_glove_left"
+display_name = "Lady's Glove"
+description = "A grey silk glove with a pearl button."
+collection_message = "You found a lady's glove!"
+clue_text = "Grey silk, and far too fine for a gardener's daughter. Someone else came here."
+hint_text = "Someone dropped it in the frosty grass, behind the stone bird bath."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bgbi36lxas56t" path="res://assets/ui/splash_title_v1.png" id="3"]
 [ext_resource type="Script" path="res://scripts/holiday_backdrop.gd" id="hb"]
 [ext_resource type="Texture2D" path="res://assets/backgrounds/snowy_porch_background_v1.png" id="hp"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/rose_garden_background_v1.png" id="rg"]
 
 [node name="Splash" type="Control" unique_id=1076759650]
 layout_mode = 3
@@ -50,6 +51,7 @@ grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("hb")
 picture = ExtResource("hp")
+petals_picture = ExtResource("rg")
 
 [node name="Title" type="TextureRect" parent="." unique_id=2097566306]
 unique_name_in_owner = true

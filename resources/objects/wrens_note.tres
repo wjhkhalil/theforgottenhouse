@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/wrens_note_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"wrens_note"
+display_name = "Father's Note"
+description = "A scrap of brown paper with an earthy thumbprint."
+collection_message = "You found her father's note!"
+clue_text = "'Go and ask him to his face, my girl. J.W.' She was too proud."
+hint_text = "The wind keeps moving it. Watch where the loose papers land."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
