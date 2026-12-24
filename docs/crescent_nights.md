@@ -1,6 +1,6 @@
 # Ramadan and Eid Event: Nights of the Crescent (story outline)
 
-Status: **story approved.** **Room 1 is built and tested on a computer.** Rooms 2 to 4 still need prompts and pictures.
+Status: **story approved.** **All four rooms are built and tested on a computer.** They still need a test on a phone.
 Live Feb 17 to Mar 14, 2027. Store card due about **Feb 3**.
 4 rooms, 35 things to find (8, 9, 9 and 9; keys that open something in the same room are counted).
 House id (planned): `crescent_nights`, title `"Ramadan Special: Nights of the Crescent"`.
@@ -93,12 +93,12 @@ quite right, so look twice. Find the 9 hidden objects."*
 | Object | Where | Clue |
 |---|---|---|
 | Tin Snips (look-alike: plain scissors) | tool rack | A notch is filed in the handle. He finds them by touch. |
-| Crescent Punch (look-alike: star punch) | on the bench | It fits the mark on the unlit lantern exactly. So the lanterns are his. |
-| Blue Glass (look-alike: green glass) | against the window | He has scratched one line on the blue panes and two on the green. He could not tell them apart any more. |
-| Thick Spectacles (look-alike: thin pair) | on the shelf | The third new pair since autumn. There is dust on them. They did not help. |
-| Knotted String | on a nail by the door | Twelve knots, one for each door. He was counting his way along the lane in the dark. |
-| Tool Chest Key | bench drawer (opens) | It was under a card from the eye hospital. The card has been folded very small. |
-| Eye Doctor's Card | the same drawer | 'Little more can be done.' It is dated last autumn. He has told nobody. |
+| Crescent Punch (look-alike: star punch) | on the bench, behind the vice | It fits the mark on the unlit lantern exactly. So the lanterns are his. |
+| Blue Glass (look-alike: green glass) | in the glass rack under the window | He has scratched one line on the blue panes and two on the green. He could not tell them apart any more. |
+| Thick Spectacles (look-alike: thin pair) | on the shelf, behind the last oil tin | The third new pair since autumn. There is dust on them. They did not help. |
+| Knotted String | on a nail by the door, behind the apron | A knot for every door. He was counting his way along the lane in the dark. |
+| Tool Chest Key | small cabinet under the bench (opens) | It was under a card from the eye hospital. The card has been folded very small. |
+| Eye Doctor's Card | the same cabinet | 'Little more can be done.' It is dated last autumn. He has told nobody. |
 | Order Book | tool chest (opens with its key) | 'One lantern for Ashworth Manor, England.' The writing grows bigger every month, and then it stops. |
 | Courtyard Key | the same chest | 'Amina's kitchen. In case of need.' She gave it to him thirty years ago. He has never used it. |
 
@@ -121,12 +121,12 @@ hidden objects, and find out what Amina's kitchen is hiding."*
 | Covered Plate | on the long table | One plate is always kept for Karim. He always says that he has eaten. |
 | Baker's Apron | on a hook | Yusuf's. There is lantern oil on the pocket. |
 | Muffled Bicycle Bell | on the window sill | It is wrapped in wool, so that it can't ring. Salim has been out on his bicycle very late. |
-| Bano's Bracelet Box | on the dresser | All her bangles are in it. She takes them off when she does not want to be heard. |
+| Bano's Bracelet Box | on the shelf, behind the last oil jar | All her bangles are in it. She takes them off when she does not want to be heard. |
 | Bottle of Rosewater | among the oil jars | For the Eid sweets. She has bought enough for twelve houses. |
 | Larder Key | rice jar (opens) | Amina hides everything in the rice. The whole lane knows. |
 | The First Lantern | larder (opens with its key) | Thirty years old, and polished every week. 'The winter I lost him, this was at my door.' |
 | The Rota | the same larder | 'Yusuf 1 to 7. Salim 8 to 14. Bano 15 to 21. Amina 22 to 28.' Beside 29 there is no name. |
-| Rooftop Key | behind the bread boards | The roofs of the lane all join. Somebody has gone up already, and left the inner door open. |
+| Rooftop Key | between the bread boards | The roofs of the lane all join. Somebody has gone up already, and left the inner door open. |
 
 **Letter, "Inside the Rota":**
 > Yusuf, Salim, Bano,
@@ -148,15 +148,15 @@ light it again. Find the 9 hidden objects, and open Karim's trunk."*
 
 | Object | Where | Clue |
 |---|---|---|
-| Walking Stick | against the parapet | New, and still in its paper. He has not wanted anyone to see it. |
-| Glass of Tea | on the low wall | Two glasses were poured, and one is untouched. He was hoping that somebody would come up. |
-| Brass Spyglass | on the rope bed | He looks for the moon every year. This year the cap is still on the lens. |
-| Red Kite | caught on a pole | Zoya's. He mended it for her in spring, with very small stitches. |
-| Wool Shawl | over a chair | Amina's stitching. She left it on his stair, and did not say so. |
+| Walking Stick | against the parapet, behind the water tank | New, and still in its paper. He has not wanted anyone to see it. |
+| Glass of Tea | on the low wall, behind the marigolds | Two glasses were poured, and one is untouched. He was hoping that somebody would come up. |
+| Brass Spyglass | on the rope bed, behind the quilt | He looks for the moon every year. This year the cap is still on the lens. |
+| Red Kite | on the washing line, behind the sheet | Zoya's. He mended it for her in spring, with very small stitches. |
+| Wool Shawl | over the stair rail, behind its post | Amina's stitching. She left it on his stair, and did not say so. |
 | Lantern Matches | pigeon box (opens) | Eleven are burnt. He lit the lanterns again every time they went out, by the sound. |
 | Bundle of Thank-Yous | trunk (code) | Thirty years of notes, left in the empty baskets. The newest are not opened. He can't read them. |
 | List of Doors | the same trunk | Eleven doors, and what each one needs. He has not written down his own. |
-| The Last Lantern | in Karim's place, under a cloth | Finished tonight, by touch. The crescent on it is perfect. |
+| The Last Lantern | in Karim's place, behind his stool | Finished tonight, by touch. The crescent on it is perfect. |
 
 The Last Lantern can be taken only when the other eight have been found.
 
@@ -183,7 +183,7 @@ cut it very small, where nobody would look."*
 - **Event entry:** dates, rooms and menu text in `holiday_event.gd`.
 - **Main menu:** a new look (`"lanterns"`) with slowly swinging lanterns, in place of snow or petals.
 - **`candle_lights.gd`:** it draws candles. Add a hanging lantern, and make its messages a setting.
-- **`look_alikes.gd`:** it only makes recoloured copies of the same picture. Let a look-alike have a picture of its own.
+- **`look_alikes.gd` (done):** a look-alike can have a picture of its own (`decoy_textures`).
 - **Object ids:** `workshop_key` is already used, so Karim's key needs its own, such as `lantern_shop_key`.
 - **Rooftop:** the last object waits for the other eight; the row of lanterns lights up; the moon appears.
 - **Pictures, 57:** 4 backgrounds, 35 objects, 4 look-alikes, and 14 for the 7 containers (closed and open).

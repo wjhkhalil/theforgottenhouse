@@ -57,8 +57,7 @@ const EVENTS: Array[Dictionary] = [
 	{
 		"start": "2027-02-17",
 		"end": "2027-03-14",
-		## Rooms 2 to 4 are still to be built: add them here, then set "finished" to true.
-		"house": {"id": "crescent_nights", "title": "Ramadan Special: Nights of the Crescent", "finished": false},
+		"house": {"id": "crescent_nights", "title": "Ramadan Special: Nights of the Crescent", "finished": true},
 		"look": "lanterns",
 		"menu_title": "NIGHTS OF THE CRESCENT",
 		"menu_text": "Every night somebody left a lantern in the lane. Tonight nobody has.",
@@ -67,6 +66,9 @@ const EVENTS: Array[Dictionary] = [
 		"label": "Ramadan Special",
 		"chapters": [
 			{"id": "night_bazaar", "house": "crescent_nights", "title": "Part One: The Night Bazaar", "scene": "res://scenes/night_bazaar.tscn"},
+			{"id": "lantern_workshop", "house": "crescent_nights", "title": "Part Two: The Lantern Maker's Workshop", "scene": "res://scenes/lantern_workshop.tscn"},
+			{"id": "courtyard_kitchen", "house": "crescent_nights", "title": "Part Three: The Courtyard Kitchen", "scene": "res://scenes/courtyard_kitchen.tscn"},
+			{"id": "lantern_rooftop", "house": "crescent_nights", "title": "Part Four: The Rooftop", "scene": "res://scenes/lantern_rooftop.tscn"},
 		],
 	},
 ]

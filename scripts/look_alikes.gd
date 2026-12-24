@@ -31,6 +31,11 @@ signal notice(title: String, message: String, wrong_sound: bool)
 
 @export var decoy_tints: PackedColorArray = PackedColorArray()
 
+## A look-alike can have a picture of its own, instead of a recoloured copy.
+@export var decoy_textures: Array[Texture2D] = []
+## What the message tells the player to compare.
+@export var advice: String = "Compare the colour with the picture in your list."
+
 @export var freeze_seconds: float = 4.0
 
 @export var notice_cooldown: float = 2.0
@@ -154,6 +159,12 @@ func _build() -> void :
 			var shape: = RectangleShape2D.new()
 			shape.size = Vector2(40, 40)
 			collision.shape = shape
+		var own: = _own_texture(i)
+		if own != null:
+			var own_shape: = RectangleShape2D.new()
+			own_shape.size = own.get_size() * target.texture_scale.abs() + Vector2.ONE * target.click_padding * 2.0
+			collision.shape = own_shape
+			decoy.modulate = target.modulate
 		decoy.add_child(collision)
 		add_child(decoy)
 		decoy.position = decoy_positions[i]
@@ -178,7 +189,16 @@ func _build() -> void :
 
 
 
+func _own_texture(index: int) -> Texture2D:
+	return decoy_textures[index] if index < decoy_textures.size() else null
+
+
 func _make_picture(target: HiddenObject, index: int) -> Node2D:
+	if _own_texture(index) != null:
+		var own: = Sprite2D.new()
+		own.texture = _own_texture(index)
+		own.scale = target.texture_scale
+		return own
 	var picture: Node2D
 	if target.data.texture != null:
 		var sprite: = Sprite2D.new()
@@ -214,7 +234,7 @@ func _on_decoy_clicked(_viewport: Node, event: InputEvent, _shape_index: int, in
 	_freeze_left = freeze_seconds
 	_blocker.input_pickable = true
 	_last_notice_time = _time
-	notice.emit("Not that one!", "It only looks like the %s. Compare the colour with the picture in your list. Your hand is shaking: wait a moment." % _targets[index].data.display_name, true)
+	notice.emit("Not that one!", "It only looks like the %s. %s Your hand is shaking: wait a moment." % [_targets[index].data.display_name, advice], true)
 
 
 func _on_frozen_click(_viewport: Node, event: InputEvent, _shape_index: int) -> void :

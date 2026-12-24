@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/tool_chest_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"tool_chest_key"
+display_name = "Tool Chest Key"
+description = "A brass key with a red thread."
+collection_message = "You found the tool chest key!"
+clue_text = "It was under a card from the eye hospital. The card has been folded very small."
+hint_text = "Look under the bench. He keeps small things in the little cabinet."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -123,7 +123,7 @@ func get_total_count() -> int:
 func get_next_hint_object() -> HiddenObject:
 	var remaining: Array[HiddenObject] = []
 	for hidden_object in hidden_objects:
-		if _is_required(hidden_object) and not hidden_object.is_collected:
+		if _is_required(hidden_object) and not hidden_object.is_collected and not hidden_object.held_back:
 			remaining.append(hidden_object)
 	if remaining.is_empty():
 		return null

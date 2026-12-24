@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/tin_snips_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"tin_snips"
+display_name = "Tin Snips"
+description = "Heavy snips for cutting tin."
+collection_message = "You found the tin snips!"
+clue_text = "A notch is filed in the handle. He finds them by touch."
+hint_text = "Snips have thick, short blades. They are pushed down behind the tool rack."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

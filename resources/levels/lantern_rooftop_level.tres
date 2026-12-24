@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"lantern_rooftop"
+room_name = "The Rooftop"
+intro_message = "All the roofs are waiting for the moon. The breeze keeps putting the lanterns out: click one to light it again. Find the 9 hidden objects, and open Karim's trunk."
+hint_cooldown_seconds = 45.0
+hint_area_radius = 180.0
+hint_area_offset = 80.0
+victory_delay_seconds = 11.0
+chapter_title = "Nights of the Crescent - Complete"
+chapter_hook = "'What does it look like?' says Karim. Zoya thinks about it. 'Like your mark,' she says. 'Somebody has cut it very small, where nobody would look.'"
+final_letter_title = "One Year Later"
+final_letter_text = "Dear friend,
+
+You asked what happened to the Night Neighbour.
+
+There was a lantern at every door that Eid, and one at door twelve. Karim stood and held it for a long time. Then he said that whoever had made the handle should be ashamed of themselves. It was me.
+
+So now I go to his workshop after school. He says that my corners are terrible. He can tell with his thumb.
+
+It is the first night again, and there is a lantern on the step. I know who left it. It was Yusuf. Or Bano. Or Salim, or Grandmother, or Karim, or me.
+
+We have stopped keeping count."
+final_letter_signature = "- Zoya, door one"

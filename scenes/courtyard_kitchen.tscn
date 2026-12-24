@@ -1,0 +1,228 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/courtyard_kitchen_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Script" path="res://scripts/steam_fog.gd" id="steam"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/courtyard_kitchen_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/kitchen_rice_jar_closed_v1.png" id="rice_jar_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/kitchen_rice_jar_open_v1.png" id="rice_jar_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/kitchen_larder_closed_v1.png" id="larder_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/kitchen_larder_open_v1.png" id="larder_open"]
+[ext_resource type="Resource" path="res://resources/objects/covered_plate.tres" id="covered_plate"]
+[ext_resource type="Resource" path="res://resources/objects/bakers_apron.tres" id="bakers_apron"]
+[ext_resource type="Resource" path="res://resources/objects/muffled_bell.tres" id="muffled_bell"]
+[ext_resource type="Resource" path="res://resources/objects/bracelet_box.tres" id="bracelet_box"]
+[ext_resource type="Resource" path="res://resources/objects/rosewater_bottle.tres" id="rosewater_bottle"]
+[ext_resource type="Resource" path="res://resources/objects/rooftop_key.tres" id="rooftop_key"]
+[ext_resource type="Resource" path="res://resources/objects/first_lantern.tres" id="first_lantern"]
+[ext_resource type="Resource" path="res://resources/objects/night_rota.tres" id="night_rota"]
+[ext_resource type="Resource" path="res://resources/objects/larder_key.tres" id="larder_key"]
+
+[node name="CourtyardKitchen" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="RiceJar" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"kitchen_rice_jar"
+contents = NodePath("../LarderKey")
+
+open_title = "The lid slides off the rice..."
+open_message = "Amina hides everything in here. This time it is a key."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("rice_jar_closed")
+open_texture = ExtResource("rice_jar_open")
+position = Vector2(395.0, 569.0)
+size = Vector2(226, 248)
+floor_shadow = 0.8
+self_modulate = Color(0.64, 0.54, 0.46, 1)
+
+[node name="Larder" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents", "required_object") instance=ExtResource("container")]
+container_id = &"kitchen_larder"
+contents = NodePath("../FirstLantern")
+more_contents = [NodePath("../NightRota")]
+open_title = "The larder doors swing open..."
+open_message = "There is no food in here at all. Only an old lantern, and a list."
+required_object = NodePath("../LarderKey")
+locked_title = "The larder is locked."
+locked_message = "Amina never locks up food. So what is she keeping in there?"
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("larder_closed")
+open_texture = ExtResource("larder_open")
+position = Vector2(731.1, 566.2)
+size = Vector2(325, 262)
+floor_shadow = 0.8
+self_modulate = Color(0.66, 0.55, 0.47, 1)
+
+[node name="CoveredPlate" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("covered_plate")
+position = Vector2(497.6, 409.6)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.92, 0.76, 0.62, 1)
+
+[node name="BakersApron" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("bakers_apron")
+position = Vector2(980.7, 334.5)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.66, 0.55, 1)
+
+[node name="MuffledBell" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("muffled_bell")
+position = Vector2(143.2, 338.4)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.72, 0.66, 0.66, 1)
+
+[node name="BraceletBox" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("bracelet_box")
+position = Vector2(570.3, 240.4)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.74, 0.62, 1)
+
+[node name="RosewaterBottle" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("rosewater_bottle")
+position = Vector2(412.6, 235.8)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.88, 0.74, 0.64, 1)
+
+[node name="RooftopKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("rooftop_key")
+position = Vector2(892.6, 420.3)
+rotation = 0.1
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.0, 0.86, 0.74, 1)
+
+[node name="FirstLantern" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("first_lantern")
+position = Vector2(714.3, 568.8)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.72, 0.6, 0.5, 1)
+
+[node name="NightRota" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("night_rota")
+position = Vector2(747.9, 567.3)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.66, 0.54, 0.45, 1)
+
+[node name="LarderKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("larder_key")
+position = Vector2(390.4, 538.9)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.7, 0.58, 0.48, 1)
+
+[node name="WaterJug" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(85.0, 262.6, 125.6, 261.8, 127.1, 264.9, 122.5, 269.5, 120.2, 275.6, 120.2, 284.8, 122.5, 290.1, 128.6, 294.7, 135.5, 300.9, 140.1, 307.8, 142.4, 315.4, 140.9, 325.4, 137.8, 335.3, 131.7, 344.5, 131.7, 351.4, 132.4, 356.0, 80.4, 356.0, 81.9, 346.0, 73.5, 334.5, 71.2, 317.7, 72.7, 304.7, 81.9, 296.3, 90.3, 290.1, 91.9, 279.4, 91.1, 269.5)
+uv = PackedVector2Array(111.0, 343.0, 164.0, 342.0, 166.0, 346.0, 160.0, 352.0, 157.0, 360.0, 157.0, 372.0, 160.0, 379.0, 168.0, 385.0, 177.0, 393.0, 183.0, 402.0, 186.0, 412.0, 184.0, 425.0, 180.0, 438.0, 172.0, 450.0, 172.0, 459.0, 173.0, 465.0, 105.0, 465.0, 107.0, 452.0, 96.0, 437.0, 93.0, 415.0, 95.0, 398.0, 107.0, 387.0, 118.0, 379.0, 120.0, 365.0, 119.0, 352.0)
+
+[node name="MixingBowl" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(320.0, 374.4, 344.5, 369.0, 405.7, 366.7, 467.0, 368.2, 496.1, 374.4, 496.8, 381.2, 493.8, 395.8, 488.4, 409.6, 479.2, 422.6, 468.5, 432.5, 459.3, 437.1, 428.7, 441.0, 382.8, 441.0, 358.3, 437.1, 340.7, 422.6, 327.7, 404.2, 320.8, 387.4)
+uv = PackedVector2Array(418.0, 489.0, 450.0, 482.0, 530.0, 479.0, 610.0, 481.0, 648.0, 489.0, 649.0, 498.0, 645.0, 517.0, 638.0, 535.0, 626.0, 552.0, 612.0, 565.0, 600.0, 571.0, 560.0, 576.0, 500.0, 576.0, 468.0, 571.0, 445.0, 552.0, 428.0, 528.0, 419.0, 506.0)
+
+[node name="OilJar2" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(381.2, 189.1, 384.3, 186.8, 402.7, 186.8, 405.7, 189.9, 405.0, 192.2, 402.7, 194.4, 403.4, 198.3, 407.3, 202.9, 411.1, 211.3, 411.9, 220.5, 410.3, 233.5, 408.0, 246.5, 405.7, 260.3, 405.0, 267.2, 382.0, 267.2, 380.5, 256.5, 377.4, 237.3, 375.1, 220.5, 376.7, 210.5, 380.5, 202.1, 384.3, 197.5, 384.3, 192.9)
+uv = PackedVector2Array(498.0, 247.0, 502.0, 244.0, 526.0, 244.0, 530.0, 248.0, 529.0, 251.0, 526.0, 254.0, 527.0, 259.0, 532.0, 265.0, 537.0, 276.0, 538.0, 288.0, 536.0, 305.0, 533.0, 322.0, 530.0, 340.0, 529.0, 349.0, 499.0, 349.0, 497.0, 335.0, 493.0, 310.0, 490.0, 288.0, 492.0, 275.0, 497.0, 264.0, 502.0, 258.0, 502.0, 252.0)
+
+[node name="OilJar4" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(583.3, 188.3, 587.9, 186.0, 604.8, 186.0, 608.6, 189.1, 607.1, 192.2, 605.6, 194.4, 606.3, 199.0, 610.9, 204.4, 613.2, 212.1, 613.2, 222.0, 610.9, 238.9, 608.6, 252.6, 607.1, 267.2, 583.3, 267.2, 581.8, 256.5, 578.8, 237.3, 577.2, 220.5, 578.8, 209.0, 582.6, 202.1, 586.4, 197.5, 586.4, 192.9)
+uv = PackedVector2Array(762.0, 246.0, 768.0, 243.0, 790.0, 243.0, 795.0, 247.0, 793.0, 251.0, 791.0, 254.0, 792.0, 260.0, 798.0, 267.0, 801.0, 277.0, 801.0, 290.0, 798.0, 312.0, 795.0, 330.0, 793.0, 349.0, 762.0, 349.0, 760.0, 335.0, 756.0, 310.0, 754.0, 288.0, 756.0, 273.0, 761.0, 264.0, 766.0, 258.0, 766.0, 252.0)
+
+[node name="MiddleBoard" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(842.9, 459.3, 851.3, 444.0, 861.2, 432.5, 875.0, 423.3, 889.6, 418.8, 903.3, 418.0, 917.1, 421.1, 930.1, 427.2, 943.2, 438.7, 951.6, 450.1, 956.9, 463.9, 959.2, 478.5, 959.2, 535.9, 842.1, 535.9, 837.5, 490.0)
+uv = PackedVector2Array(1101.0, 600.0, 1112.0, 580.0, 1125.0, 565.0, 1143.0, 553.0, 1162.0, 547.0, 1180.0, 546.0, 1198.0, 550.0, 1215.0, 558.0, 1232.0, 573.0, 1243.0, 588.0, 1250.0, 606.0, 1253.0, 625.0, 1253.0, 700.0, 1100.0, 700.0, 1094.0, 640.0)
+
+[node name="Curtain" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(999.0, 137.8, 1025.8, 137.8, 1029.7, 306.2, 1029.7, 490.0, 1029.7, 578.8, 992.9, 577.2, 994.4, 428.7, 996.0, 306.2, 997.5, 229.7)
+uv = PackedVector2Array(1305.0, 180.0, 1340.0, 180.0, 1345.0, 400.0, 1345.0, 640.0, 1345.0, 756.0, 1297.0, 754.0, 1299.0, 560.0, 1301.0, 400.0, 1303.0, 300.0)
+
+[node name="TallBoard" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(935.5, 386.6, 949.3, 396.6, 960.8, 411.1, 969.2, 426.4, 976.1, 444.0, 980.7, 463.2, 983.7, 490.0, 984.5, 535.9, 960.0, 535.9, 959.2, 478.5, 956.9, 463.9, 951.6, 450.1, 943.2, 438.7, 935.5, 431.8)
+uv = PackedVector2Array(1222.0, 505.0, 1240.0, 518.0, 1255.0, 537.0, 1266.0, 557.0, 1275.0, 580.0, 1281.0, 605.0, 1285.0, 640.0, 1286.0, 700.0, 1254.0, 700.0, 1253.0, 625.0, 1250.0, 606.0, 1243.0, 588.0, 1232.0, 573.0, 1222.0, 564.0)
+
+[node name="HookTip" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(981.4, 231.2, 983.7, 228.9, 986.8, 231.2, 986.0, 234.3, 985.3, 241.1, 982.2, 245.7, 978.4, 246.5, 979.1, 241.9, 982.2, 238.9, 983.0, 234.3)
+uv = PackedVector2Array(1282.0, 302.0, 1285.0, 299.0, 1289.0, 302.0, 1288.0, 306.0, 1287.0, 315.0, 1283.0, 321.0, 1278.0, 322.0, 1279.0, 316.0, 1283.0, 312.0, 1284.0, 306.0)
+
+[node name="TableLeftLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(313.9, 462.4, 354.4, 462.4, 356.0, 492.2, 359.0, 497.6, 359.8, 623.9, 354.4, 634.6, 313.9, 634.6)
+uv = PackedVector2Array(410.0, 604.0, 463.0, 604.0, 465.0, 643.0, 469.0, 650.0, 470.0, 815.0, 463.0, 829.0, 410.0, 829.0)
+
+[node name="TableRightLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(778.6, 462.4, 823.7, 462.4, 823.0, 634.6, 781.6, 635.4, 775.5, 623.9, 775.5, 501.4, 778.6, 492.2)
+uv = PackedVector2Array(1017.0, 604.0, 1076.0, 604.0, 1075.0, 829.0, 1021.0, 830.0, 1013.0, 815.0, 1013.0, 655.0, 1017.0, 643.0)
+
+[node name="TableBeam" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(354.4, 460.9, 780.9, 460.9, 779.3, 492.2, 356.0, 492.2)
+uv = PackedVector2Array(463.0, 602.0, 1020.0, 602.0, 1018.0, 643.0, 465.0, 643.0)
+
+[node name="SteamFog" type="Node2D" parent="."]
+script = ExtResource("steam")
+thickness = 0.78
+return_seconds = 12.0
+steam_color = Color(0.86, 0.8, 0.74, 1)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

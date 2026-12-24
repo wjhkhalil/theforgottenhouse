@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/first_lantern_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"first_lantern"
+display_name = "The First Lantern"
+description = "An old lantern, polished until it shines."
+collection_message = "You found the first lantern!"
+clue_text = "Thirty years old, and polished every week. 'The winter I lost him, this was at my door.'"
+hint_text = "It is locked in the larder, under the table."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

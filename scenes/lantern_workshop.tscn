@@ -1,0 +1,254 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/lantern_workshop_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Script" path="res://scripts/look_alikes.gd" id="alike"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/lantern_workshop_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/workshop_drawer_closed_v1.png" id="drawer_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/workshop_drawer_open_v1.png" id="drawer_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/workshop_chest_closed_v1.png" id="chest_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/workshop_chest_open_v1.png" id="chest_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/workshop_scissors_decoy_v1.png" id="workshop_scissors_decoy"]
+[ext_resource type="Texture2D" path="res://assets/objects/star_punch_decoy_v1.png" id="star_punch_decoy"]
+[ext_resource type="Texture2D" path="res://assets/objects/green_glass_decoy_v1.png" id="green_glass_decoy"]
+[ext_resource type="Texture2D" path="res://assets/objects/thin_spectacles_decoy_v1.png" id="thin_spectacles_decoy"]
+[ext_resource type="Resource" path="res://resources/objects/tin_snips.tres" id="tin_snips"]
+[ext_resource type="Resource" path="res://resources/objects/crescent_punch.tres" id="crescent_punch"]
+[ext_resource type="Resource" path="res://resources/objects/blue_glass_pane.tres" id="blue_glass_pane"]
+[ext_resource type="Resource" path="res://resources/objects/thick_spectacles.tres" id="thick_spectacles"]
+[ext_resource type="Resource" path="res://resources/objects/knotted_string.tres" id="knotted_string"]
+[ext_resource type="Resource" path="res://resources/objects/tool_chest_key.tres" id="tool_chest_key"]
+[ext_resource type="Resource" path="res://resources/objects/eye_doctors_card.tres" id="eye_doctors_card"]
+[ext_resource type="Resource" path="res://resources/objects/lantern_order_book.tres" id="lantern_order_book"]
+[ext_resource type="Resource" path="res://resources/objects/courtyard_key.tres" id="courtyard_key"]
+
+[node name="LanternWorkshop" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="SmallCabinet" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents") instance=ExtResource("container")]
+container_id = &"workshop_drawer"
+contents = NodePath("../ToolChestKey")
+more_contents = [NodePath("../EyeDoctorsCard")]
+open_title = "The drawer slides out without a sound..."
+open_message = "He has oiled it. There is a key inside, under a card that somebody has folded very small."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("drawer_closed")
+open_texture = ExtResource("drawer_open")
+position = Vector2(405.7, 585.9)
+size = Vector2(249, 194)
+floor_shadow = 0.8
+self_modulate = Color(0.6, 0.5, 0.44, 1)
+
+[node name="ToolChest" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents", "required_object") instance=ExtResource("container")]
+container_id = &"workshop_chest"
+contents = NodePath("../OrderBook")
+more_contents = [NodePath("../CourtyardKey")]
+open_title = "The iron bands creak..."
+open_message = "No tools at all. Only a red book, and a key with its ribbon still tied."
+required_object = NodePath("../ToolChestKey")
+locked_title = "The tool chest is locked."
+locked_message = "There is a brass keyhole. A careful man would keep the key close to his bench."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("chest_closed")
+open_texture = ExtResource("chest_open")
+position = Vector2(1045.7, 584.0)
+size = Vector2(291, 257)
+floor_shadow = 0.8
+self_modulate = Color(0.78, 0.66, 0.58, 1)
+
+[node name="TinSnips" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("tin_snips")
+position = Vector2(454.7, 243.4)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.9, 0.76, 0.66, 1)
+
+[node name="CrescentPunch" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("crescent_punch")
+position = Vector2(415.7, 395.0)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.8, 0.66, 1)
+
+[node name="BlueGlass" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("blue_glass_pane")
+position = Vector2(142.4, 494.5)
+rotation = -0.16
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.72, 0.68, 0.7, 1)
+
+[node name="ThickSpectacles" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("thick_spectacles")
+position = Vector2(888.8, 244.2)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.9, 0.76, 0.64, 1)
+
+[node name="KnottedString" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("knotted_string")
+position = Vector2(941.6, 343.7)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.85, 0.7, 0.58, 1)
+
+[node name="EyeDoctorsCard" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("eye_doctors_card")
+position = Vector2(421.8, 584.9)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.7, 0.58, 0.48, 1)
+
+[node name="OrderBook" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("lantern_order_book")
+position = Vector2(1030.4, 571.9)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.75, 0.62, 0.54, 1)
+
+[node name="CourtyardKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("courtyard_key")
+position = Vector2(1061.1, 571.1)
+rotation = 0.12
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.68, 0.58, 1)
+
+[node name="ToolChestKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("tool_chest_key")
+position = Vector2(393.5, 587.9)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.7, 0.58, 0.48, 1)
+
+[node name="LookAlikes" type="Node2D" parent="."]
+script = ExtResource("alike")
+decoy_of = [NodePath("../HiddenObjects/TinSnips"), NodePath("../HiddenObjects/CrescentPunch"), NodePath("../HiddenObjects/BlueGlass"), NodePath("../HiddenObjects/ThickSpectacles")]
+decoy_positions = PackedVector2Array(555.8, 243.4, 796.2, 387.4, 222.8, 475.4, 143.2, 382.8)
+decoy_textures = Array[Texture2D]([ExtResource("workshop_scissors_decoy"), ExtResource("star_punch_decoy"), ExtResource("green_glass_decoy"), ExtResource("thin_spectacles_decoy")])
+advice = "Compare it with the picture in your list."
+freeze_seconds = 3.0
+
+[node name="RackLeft" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(436.4, 217.4, 471.6, 217.4, 471.6, 251.9, 436.4, 251.9)
+uv = PackedVector2Array(570.0, 284.0, 616.0, 284.0, 616.0, 329.0, 570.0, 329.0)
+
+[node name="RackRight" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(535.9, 217.4, 579.5, 217.4, 579.5, 251.9, 535.9, 251.9)
+uv = PackedVector2Array(700.0, 284.0, 757.0, 284.0, 757.0, 329.0, 700.0, 329.0)
+
+[node name="Vice" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(333.8, 362.1, 396.6, 361.3, 401.1, 367.5, 404.2, 378.9, 406.5, 385.8, 417.2, 386.6, 425.6, 390.4, 427.2, 398.1, 425.6, 406.5, 417.2, 408.0, 408.0, 408.0, 408.0, 415.7, 414.2, 422.6, 415.7, 427.9, 418.0, 429.5, 418.0, 434.8, 382.8, 438.7, 329.2, 434.8, 332.2, 413.4)
+uv = PackedVector2Array(436.0, 473.0, 518.0, 472.0, 524.0, 480.0, 528.0, 495.0, 531.0, 504.0, 545.0, 505.0, 556.0, 510.0, 558.0, 520.0, 556.0, 531.0, 545.0, 533.0, 533.0, 533.0, 533.0, 543.0, 541.0, 552.0, 543.0, 559.0, 546.0, 561.0, 546.0, 568.0, 500.0, 573.0, 430.0, 568.0, 434.0, 540.0)
+
+[node name="WoodBlock" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(760.2, 383.5, 849.8, 381.2, 886.5, 385.8, 888.0, 388.9, 887.3, 435.6, 785.5, 437.9, 760.2, 430.2)
+uv = PackedVector2Array(993.0, 501.0, 1110.0, 498.0, 1158.0, 504.0, 1160.0, 508.0, 1159.0, 569.0, 1026.0, 572.0, 993.0, 562.0)
+
+[node name="GlassRackBoard" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(25.3, 536.7, 99.5, 533.6, 183.7, 529.0, 264.1, 525.2, 276.4, 525.9, 276.4, 566.5, 25.3, 570.3)
+uv = PackedVector2Array(33.0, 701.0, 130.0, 697.0, 240.0, 691.0, 345.0, 686.0, 361.0, 687.0, 361.0, 740.0, 33.0, 745.0)
+
+[node name="RackDivider" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(148.5, 453.2, 163.1, 454.7, 169.2, 474.6, 186.0, 528.2, 151.6, 531.3)
+uv = PackedVector2Array(194.0, 592.0, 213.0, 594.0, 221.0, 620.0, 243.0, 690.0, 198.0, 694.0)
+
+[node name="AmberOne" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(167.7, 450.9, 199.0, 449.4, 200.6, 454.7, 193.7, 457.0, 210.5, 528.2, 194.4, 529.0, 183.7, 493.8)
+uv = PackedVector2Array(219.0, 589.0, 260.0, 587.0, 262.0, 594.0, 253.0, 597.0, 275.0, 690.0, 254.0, 691.0, 240.0, 645.0)
+
+[node name="AmberTwo" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(192.9, 457.0, 197.5, 454.7, 227.4, 452.4, 229.7, 455.5, 245.7, 525.2, 216.7, 527.5, 210.5, 528.2)
+uv = PackedVector2Array(252.0, 597.0, 258.0, 594.0, 297.0, 591.0, 300.0, 595.0, 321.0, 686.0, 283.0, 689.0, 275.0, 690.0)
+
+[node name="LastTin" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(841.3, 225.8, 857.4, 224.3, 858.9, 216.7, 871.2, 216.7, 871.2, 223.5, 886.5, 225.8, 888.8, 229.7, 887.3, 232.0, 887.3, 251.1, 842.9, 251.9, 842.9, 232.0)
+uv = PackedVector2Array(1099.0, 295.0, 1120.0, 293.0, 1122.0, 283.0, 1138.0, 283.0, 1138.0, 292.0, 1158.0, 295.0, 1161.0, 300.0, 1159.0, 303.0, 1159.0, 328.0, 1101.0, 329.0, 1101.0, 303.0)
+
+[node name="FlowerPot" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(83.4, 339.9, 131.7, 339.1, 133.2, 343.7, 130.9, 348.3, 137.0, 356.7, 138.6, 365.9, 136.3, 375.9, 130.1, 385.1, 124.8, 391.2, 90.3, 391.2, 81.1, 380.5, 77.3, 367.5, 79.6, 355.2, 85.7, 347.6)
+uv = PackedVector2Array(109.0, 444.0, 172.0, 443.0, 174.0, 449.0, 171.0, 455.0, 179.0, 466.0, 181.0, 478.0, 178.0, 491.0, 170.0, 503.0, 163.0, 511.0, 118.0, 511.0, 106.0, 497.0, 101.0, 480.0, 104.0, 464.0, 112.0, 454.0)
+
+[node name="Nail" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(935.5, 217.4, 941.6, 215.9, 947.8, 218.2, 946.2, 222.0, 943.2, 223.5, 942.4, 234.3, 939.3, 234.3, 939.3, 223.5, 935.5, 221.2)
+uv = PackedVector2Array(1222.0, 284.0, 1230.0, 282.0, 1238.0, 285.0, 1236.0, 290.0, 1232.0, 292.0, 1231.0, 306.0, 1227.0, 306.0, 1227.0, 292.0, 1222.0, 289.0)
+
+[node name="Apron" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(963.1, 285.6, 1007.5, 286.3, 1018.2, 336.8, 1024.3, 367.5, 1034.3, 528.2, 987.6, 532.8, 935.5, 525.9, 937.0, 490.0, 943.9, 375.1, 946.2, 363.6, 956.9, 325.4, 961.5, 306.2)
+uv = PackedVector2Array(1258.0, 373.0, 1316.0, 374.0, 1330.0, 440.0, 1338.0, 480.0, 1351.0, 690.0, 1290.0, 696.0, 1222.0, 687.0, 1224.0, 640.0, 1233.0, 490.0, 1236.0, 475.0, 1250.0, 425.0, 1256.0, 400.0)
+
+[node name="BenchLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(326.1, 462.4, 368.2, 462.4, 370.5, 462.4, 374.4, 494.5, 374.4, 627.8, 368.2, 635.4, 326.1, 635.4)
+uv = PackedVector2Array(426.0, 604.0, 481.0, 604.0, 484.0, 604.0, 489.0, 646.0, 489.0, 820.0, 481.0, 830.0, 426.0, 830.0)
+
+[node name="BenchBeam" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(370.5, 460.9, 535.9, 460.9, 535.9, 493.8, 373.6, 493.8)
+uv = PackedVector2Array(484.0, 602.0, 700.0, 602.0, 700.0, 645.0, 488.0, 645.0)
+
+[node name="Barrel" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(1097.0, 476.2, 1163.6, 480.8, 1163.6, 650.7, 1110.0, 647.7, 1098.6, 641.5, 1092.4, 627.8, 1087.1, 604.8, 1083.3, 585.6, 1082.5, 555.0, 1084.8, 528.2, 1087.8, 506.8, 1087.8, 497.6, 1090.9, 490.0)
+uv = PackedVector2Array(1433.0, 622.0, 1520.0, 628.0, 1520.0, 850.0, 1450.0, 846.0, 1435.0, 838.0, 1427.0, 820.0, 1420.0, 790.0, 1415.0, 765.0, 1414.0, 725.0, 1417.0, 690.0, 1421.0, 662.0, 1421.0, 650.0, 1425.0, 640.0)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

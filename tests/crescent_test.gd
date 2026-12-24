@@ -2,12 +2,12 @@ extends Node
 ## Plays the Ramadan event, Nights of the Crescent, with real mouse clicks.
 ## Needs a window (no --headless):
 ##   godot --path . --disable-vsync res://tests/crescent_test.tscn
-## Only one part: ... -- --part=menu (the parts are: menu, night_bazaar).
+## Only one part: ... -- --part=menu (the parts are: menu, night_bazaar, lantern_workshop, courtyard_kitchen, lantern_rooftop).
 ## Each run uses its own save file, so your real save is never touched.
 
 const MENU := "res://scenes/main_menu.tscn"
-const PARTS := ["menu", "night_bazaar"]
-const COUNTS := {"night_bazaar": 8}
+const PARTS := ["menu", "night_bazaar", "lantern_workshop", "courtyard_kitchen", "lantern_rooftop"]
+const COUNTS := {"night_bazaar": 8, "lantern_workshop": 9, "courtyard_kitchen": 9, "lantern_rooftop": 9}
 
 var _failed := 0
 var _passed := 0
@@ -56,6 +56,93 @@ func _test_menu() -> void:
 
 func _test_night_bazaar() -> void:
 	_check(room.get_node("LanternDarkness").visible, "The room is dark")
+	_check_hidden()
+	await _open_box("SpiceChest")
+
+
+func _test_lantern_workshop() -> void:
+	_check_hidden()
+	var alikes: LookAlikes = room.get_node("LookAlikes")
+	_check(alikes.decoy_count() == 4 and alikes.decoy_textures.size() == 4, "Four look-alikes with their own pictures")
+	for i in range(alikes.decoy_count()):
+		var target := alikes.get_decoy_target(i)
+		_check(alikes.decoy_textures[i] != target.data.texture, "%s and its look-alike are different pictures" % target.name)
+		_check(_is_free(alikes.get_decoy_position(i)), "Look-alike %d is not under a panel" % (i + 1))
+		await _click(alikes.get_decoy_position(i))
+		_check(alikes.is_frozen() and not target.is_collected, "The look-alike of %s is not taken" % target.name)
+		await _click(target.global_position)
+		_check(not target.is_collected, "Nothing can be picked up while the hand shakes")
+		alikes.end_freeze()
+	room.get_node("%Notification").hide_now()
+	await _click_locked("ToolChest")
+	await _open_box("SmallCabinet")
+	await _collect("ToolChestKey")
+	await _open_box("ToolChest")
+
+
+func _test_courtyard_kitchen() -> void:
+	_check_hidden()
+	var steam: Node = room.get_node("SteamFog")
+	var spot: Vector2 = root.get_node("CoveredPlate").global_position
+	steam.wipe(spot)
+	_check(steam.get_fog_at(spot) < steam.get_fog_at(Vector2(640, 300)), "The steam can be wiped away")
+	await _click_locked("Larder")
+	await _open_box("RiceJar")
+	await _collect("LarderKey")
+	await _open_box("Larder")
+
+
+func _test_lantern_rooftop() -> void:
+	_check_hidden()
+	var lanterns: CandleLights = room.get_node("CandleLights")
+	var lane: LaneLights = room.get_node("LaneLights")
+	var last: HiddenObject = root.get_node("LastLantern")
+	lanterns.light_all(true)
+	await _wait(0.5)
+	for i in range(lanterns.candle_count()):
+		_check(_is_free(lanterns.get_candle_position(i)), "Lantern %d is not under a panel" % (i + 1))
+		for item in root.get_children():
+			_check(lanterns.get_candle_position(i).distance_to(item.global_position) > 45.0, "Lantern %d is clear of %s" % [i + 1, item.name])
+	for i in range(lanterns.candle_count()):
+		lanterns.blow_out(i)
+	await _click(root.get_node("RedKite").global_position)
+	_check(not root.get_node("RedKite").is_collected, "Nothing can be picked up in the dark")
+	for i in range(lanterns.candle_count()):
+		await _click(lanterns.get_candle_position(i))
+		_check(lanterns.is_lit(i), "Lantern %d can be lit again" % (i + 1))
+
+	await _open_box("PigeonBox")
+	var keypad: KeypadLock = room.get_node("KeypadLock")
+	var trunk: OpenableContainer = root.get_node("KarimsTrunk")
+	await _click(trunk.global_position)
+	_check(keypad.is_open() and not trunk.is_open, "The trunk asks for a code")
+	for code: String in ["2912", "1229"]:
+		for digit in code:
+			keypad.press_digit(digit)
+		keypad.submit()
+		await _wait(0.6)
+		_check(trunk.is_open == (code == "1229"), "%s %s the trunk" % [code, "opens" if code == "1229" else "does not open"])
+	for item in trunk.get_all_contents():
+		_check(item.visible, "%s is in the trunk" % item.name)
+
+	await _click(last.global_position)
+	_check(not last.is_collected, "The last lantern waits for the other eight")
+	var manager: GameManager = room.get_node("%GameManager")
+	for i in range(9):
+		_check(manager.get_next_hint_object() != last, "Hint %d does not point to it yet" % (i + 1))
+	for child in root.get_children():
+		if child is HiddenObject and child != last:
+			await _collect(child.name)
+	_check(not manager.is_room_complete and lane.lit_count == 0, "The lane is dark until the last lantern")
+	_check(manager.get_next_hint_object() == last, "Now the hint points to the last lantern")
+	await _collect("LastLantern")
+	await _wait(room.level_data.victory_delay_seconds - 0.7)
+	_check(lane.lane_positions.size() == 11 and lane.lane_heights.size() == 11, "Eleven doors in the lane")
+	_check(lane.lit_count == 12 and lane.moon_progress == 1.0, "Twelve lanterns and the new moon before the ending")
+	_check(not room.get_node("%VictoryScreen").is_open(), "The ending waits for the moon")
+
+
+func _check_hidden() -> void:
 	# Hidden, not lying about: something from the room is in front of every loose object.
 	var covers: Array[Polygon2D] = []
 	for child in room.get_children():
@@ -66,7 +153,6 @@ func _test_night_bazaar() -> void:
 		if item is HiddenObject and item.visible:
 			var share := _covered_share(item, covers)
 			_check(share >= 0.2 and share <= 0.7, "%s is partly hidden (%d%%)" % [item.name, roundi(share * 100)])
-	await _open_box("SpiceChest")
 
 
 ## How much of the painted part of an object is behind the covers (0 to 1).
