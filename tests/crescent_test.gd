@@ -30,7 +30,7 @@ func _run() -> void:
 			parts = [argument.trim_prefix("--part=")]
 	for part: String in parts:
 		SaveManager.reset_progress()
-		HolidayEvent.date_override = "2027-02-20"
+		HolidayEvent.date_override = "2027-03-01"
 		if part != "menu":
 			await _enter(part)
 		await call("_test_" + part)
@@ -45,12 +45,12 @@ func _test_menu() -> void:
 	# Two events must never be on at the same time.
 	for i in range(1, HolidayEvent.EVENTS.size()):
 		_check(HolidayEvent.EVENTS[i]["start"] > HolidayEvent.EVENTS[i - 1]["end"], "Event %d starts after the one before it" % (i + 1))
-	for day: Array in [["2027-02-16", "petals"], ["2027-02-17", "lanterns"], ["2027-03-14", "lanterns"], ["2027-03-15", ""]]:
+	for day: Array in [["2027-02-16", "petals"], ["2027-02-17", ""], ["2027-02-24", ""], ["2027-02-25", "lanterns"], ["2027-03-14", "lanterns"], ["2027-03-15", ""]]:
 		HolidayEvent.date_override = day[0]
 		var menu := await _open(MENU)
 		_check(menu.get_node("%HolidayButton").visible == (day[1] != ""), "%s: event button" % day[0])
 		_check(day[1] == "" or menu.get_node("%HolidayBackdrop").look == day[1], "%s: right picture" % day[0])
-	HolidayEvent.date_override = "2027-02-20"
+	HolidayEvent.date_override = "2027-03-01"
 	_check(SaveManager.get_holiday_chapter()["id"] == "night_bazaar", "The event starts in the Night Bazaar")
 
 

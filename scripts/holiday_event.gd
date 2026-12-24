@@ -55,7 +55,7 @@ const EVENTS: Array[Dictionary] = [
 		],
 	},
 	{
-		"start": "2027-02-17",
+		"start": "2027-02-25",
 		"end": "2027-03-14",
 		"house": {"id": "crescent_nights", "title": "Ramadan Special: Nights of the Crescent", "finished": true},
 		"look": "lanterns",

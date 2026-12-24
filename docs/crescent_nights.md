@@ -1,7 +1,7 @@
 # Ramadan and Eid Event: Nights of the Crescent (story outline)
 
 Status: **story approved.** **All four rooms are built and tested on a computer.** They still need a test on a phone.
-Live Feb 17 to Mar 14, 2027. Store card due about **Feb 3**.
+Live Feb 25 to Mar 14, 2027. Store card due about **Feb 11**.
 4 rooms, 35 things to find (8, 9, 9 and 9; keys that open something in the same room are counted).
 House id (planned): `crescent_nights`, title `"Ramadan Special: Nights of the Crescent"`.
 
@@ -207,8 +207,8 @@ It rises from room 1 to room 4: the wait between hints is 25, 30, 35 and 45 seco
 | Dec 31 | Story approved, picture prompts written |
 | Jan 20 | All 57 pictures made (the Night Bazaar first) |
 | Jan 29 | Rooms built and tested, also on a phone |
-| Feb 3 | Store card sent, room packs uploaded, app version sent for review |
-| Feb 17 | Live |
+| Feb 11 | Store card sent, room packs uploaded, app version sent for review |
+| Feb 25 | Live |
 
 Valentine's opens on Feb 1 and must not wait for this. If this event is late, it gets its own app version.
 

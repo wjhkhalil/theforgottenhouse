@@ -45,7 +45,7 @@ func _run() -> void:
 
 func _test_menu() -> void:
 	for day: Array in [["2027-01-31", ""], ["2027-02-01", "petals"], ["2027-02-14", "petals"], ["2027-02-16", "petals"],
-			["2027-02-17", "lanterns"], ["2026-12-25", "snow"], ["2027-01-11", ""]]:
+			["2027-02-17", ""], ["2026-12-25", "snow"], ["2027-01-11", ""]]:
 		HolidayEvent.date_override = day[0]
 		var menu := await _open(MENU)
 		_check(menu.get_node("%HolidayButton").visible == (day[1] != ""), "%s: event button" % day[0])
