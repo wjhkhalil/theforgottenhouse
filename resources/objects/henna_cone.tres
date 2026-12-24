@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/henna_cone_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"henna_cone"
+display_name = "Henna Cone"
+description = "A full cone of henna."
+collection_message = "You found the henna cone!"
+clue_text = "For the night the moon is seen. It is still full: nobody is ready yet."
+hint_text = "The cloth seller's rolls are stacked tightly. One gap has something gold in it."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

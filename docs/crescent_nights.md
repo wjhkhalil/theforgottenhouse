@@ -1,6 +1,6 @@
 # Ramadan and Eid Event: Nights of the Crescent (story outline)
 
-Status: **plan, waiting for approval.** Nothing is built and no pictures are made yet.
+Status: **story approved.** **Room 1 is built and tested on a computer.** Rooms 2 to 4 still need prompts and pictures.
 Live Feb 17 to Mar 14, 2027. Store card due about **Feb 3**.
 4 rooms, 35 things to find (8, 9, 9 and 9; keys that open something in the same room are counted).
 House id (planned): `crescent_nights`, title `"Ramadan Special: Nights of the Crescent"`.
@@ -67,14 +67,14 @@ Move it about to see, and find the 8 hidden objects."*
 
 | Object | Where | Clue |
 |---|---|---|
-| Unlit Lantern | step of the sweet stall | The wick is cold. A tiny crescent is cut into the base, where nobody would look. |
-| Zoya's Map | pinned to a stall post | Twelve doors in the lane. She has ticked eleven that had a lantern. Door twelve has no tick. |
-| Glass Bangles | bangle stall | 'Put by for Zoya, for Eid. Paid.' Bano will not say who paid. |
-| Drumstick | beside the water jars | The drummer wakes the lane before dawn. He says that he has never seen the Night Neighbour. He smiles when he says it. |
-| Henna Cone | on a stool | For the night the moon is seen. It is still full: nobody is ready yet. |
-| Embroidered Cloth | over an empty basket | It covered every basket for thirty years. The mending is in four different threads. |
+| Unlit Lantern | in the dark under the sweet stall | The wick is cold. A tiny crescent is cut into the base, where nobody would look. |
+| Zoya's Map | rolled up behind a window shutter | Twelve doors in the lane. She has ticked eleven that had a lantern. Door twelve has no tick. |
+| Glass Bangles | at the bottom of the bangle stall, behind the rail | 'Put by for Zoya, for Eid. Paid.' Bano will not say who paid. |
+| Drumstick | under the cloth stall, behind its front leg | The drummer wakes the lane before dawn. He says that he has never seen the Night Neighbour. He smiles when he says it. |
+| Henna Cone | between the rolls of cloth | For the night the moon is seen. It is still full: nobody is ready yet. |
+| Embroidered Cloth | on a basket behind the cart wheel | It covered every basket for thirty years. The mending is in four different threads. |
 | Purse of Coins | spice chest (opens) | 'For new shoes. Door four.' It is Salim the postman's writing. |
-| Workshop Key | hanging among the tin lanterns | The tag has no writing on it, only a crescent that you can feel with your thumb. |
+| Workshop Key | behind one of the hanging tin lanterns | The tag has no writing on it, only a crescent that you can feel with your thumb. |
 
 **Letter, "Pinned to the Sweet Stall":**
 > To the Night Neighbour,

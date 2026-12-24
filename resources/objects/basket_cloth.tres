@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/basket_cloth_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"basket_cloth"
+display_name = "Embroidered Cloth"
+description = "A mended cloth with embroidered flowers."
+collection_message = "You found the embroidered cloth!"
+clue_text = "It covered every basket for thirty years. The mending is in four different threads."
+hint_text = "Look through the spokes of the cart wheel."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

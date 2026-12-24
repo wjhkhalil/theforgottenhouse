@@ -4,13 +4,15 @@ extends Control
 ## glowing lights, falling snow or rose petals, and a dark fade at the bottom for
 ## the text. Decoration only, it never blocks a click.
 
-## "snow" = the Winter House, "petals" = the Valentine's rose garden.
-@export_enum("snow", "petals") var look: String = "snow":
+## "snow" = the Winter House, "petals" = the Valentine's rose garden,
+## "lanterns" = the night bazaar.
+@export_enum("snow", "petals", "lanterns") var look: String = "snow":
 	set(value):
 		look = value
 		queue_redraw()
 @export var picture: Texture2D
 @export var petals_picture: Texture2D
+@export var lanterns_picture: Texture2D
 @export var petal_count: int = 34
 @export var flake_count: int = 130
 ## How dark the bottom of the picture gets (0 = not at all).
@@ -29,6 +31,9 @@ const BULBS: Array = [
 const LAMP := Vector2(107, 245)
 ## The lights painted in the rose garden: x, y, radius (in picture pixels).
 const GARDEN_LIGHTS: Array = [[704, 585, 230], [543, 167, 70], [1205, 300, 130]]
+## The tin lanterns and lamps painted in the night bazaar.
+const LANE_LIGHTS: Array = [[488, 148, 80], [587, 165, 70], [688, 190, 80], [797, 192, 75], [913, 193, 75],
+	[1027, 187, 80], [1150, 180, 80], [1262, 150, 80], [775, 335, 170], [989, 415, 80]]
 const PETAL := Color(0.62, 0.1, 0.16)
 
 var _time: float = 0.0
@@ -86,7 +91,12 @@ func _make_texture(from: Color, to: Color) -> GradientTexture2D:
 
 
 func _get_picture() -> Texture2D:
-	return petals_picture if look == "petals" else picture
+	match look:
+		"petals":
+			return petals_picture
+		"lanterns":
+			return lanterns_picture
+	return picture
 
 
 ## Where the picture goes: it fills the screen, cropped evenly like the normal menu.
@@ -111,6 +121,11 @@ func _draw_lights() -> void:
 			var glow := 0.24 + 0.05 * sin(_time * (3.1 + i) + i) + 0.03 * sin(_time * 9.7 + i * 2.0)
 			_draw_glow(rect.position + Vector2(GARDEN_LIGHTS[i][0], GARDEN_LIGHTS[i][1]) * fit, GARDEN_LIGHTS[i][2] * fit, AMBER, glow)
 		return
+	if look == "lanterns":
+		for i in range(LANE_LIGHTS.size()):
+			var shine := 0.34 + 0.07 * sin(_time * (1.3 + 0.21 * (i % 4)) + i * 1.7) + 0.02 * sin(_time * 8.3 + i)
+			_draw_glow(rect.position + Vector2(LANE_LIGHTS[i][0], LANE_LIGHTS[i][1]) * fit, LANE_LIGHTS[i][2] * fit, AMBER, shine)
+		return
 	for i in range(BULBS.size()):
 		var pulse := 0.5 + 0.5 * sin(_time * (1.1 + 0.17 * (i % 4)) + i * 2.1)
 		_draw_glow(rect.position + Vector2(BULBS[i][0], BULBS[i][1]) * fit, 46.0 * fit, BULBS[i][2], 0.1 + 0.5 * pulse)
@@ -128,6 +143,8 @@ func _draw_snow(canvas: Control) -> void:
 	canvas.draw_texture_rect(_fade, Rect2(0, top, size.x, size.y - top), false, Color(1, 1, 1, shade))
 	if look == "petals":
 		_draw_petals(canvas)
+		return
+	if look == "lanterns":
 		return
 	for flake in _flakes:
 		var y := fmod(flake["y"] * size.y + _time * flake["speed"], size.y)

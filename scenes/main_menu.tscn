@@ -7,6 +7,7 @@
 [ext_resource type="Script" path="res://scripts/holiday_backdrop.gd" id="hb"]
 [ext_resource type="Texture2D" path="res://assets/backgrounds/snowy_porch_background_v1.png" id="hp"]
 [ext_resource type="Texture2D" path="res://assets/backgrounds/rose_garden_background_v1.png" id="rg"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/night_bazaar_background_v1.png" id="nb"]
 
 [sub_resource type="Gradient" id="Gradient_shade"]
 offsets = PackedFloat32Array(0, 0.36, 0.55, 0.76, 1)
@@ -60,6 +61,7 @@ mouse_filter = 2
 script = ExtResource("hb")
 picture = ExtResource("hp")
 petals_picture = ExtResource("rg")
+lanterns_picture = ExtResource("nb")
 
 [node name="Center" type="MarginContainer" parent="." unique_id=473791264]
 unique_name_in_owner = true

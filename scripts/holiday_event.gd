@@ -11,7 +11,7 @@ extends RefCounted
 
 ## Only used when running from Godot, for example "lovers_letters". Empty = the
 ## event of today, or the next one that is coming.
-const PREVIEW_EVENT := "lovers_letters"
+const PREVIEW_EVENT := "crescent_nights"
 
 ## "start" and "end" are the first and last day (year-month-day, in the player's
 ## own time zone). "chapters" are in play order: tools/split_build.py makes one
@@ -52,6 +52,21 @@ const EVENTS: Array[Dictionary] = [
 			{"id": "conservatory", "house": "lovers_letters", "title": "Part Three: The Conservatory", "scene": "res://scenes/conservatory.tscn"},
 			{"id": "henrys_room", "house": "lovers_letters", "title": "Part Four: Henry's Room", "scene": "res://scenes/henrys_room.tscn"},
 			{"id": "writing_room", "house": "lovers_letters", "title": "Part Five: The Writing Room", "scene": "res://scenes/writing_room.tscn"},
+		],
+	},
+	{
+		"start": "2027-02-17",
+		"end": "2027-03-14",
+		## Rooms 2 to 4 are still to be built: add them here, then set "finished" to true.
+		"house": {"id": "crescent_nights", "title": "Ramadan Special: Nights of the Crescent", "finished": false},
+		"look": "lanterns",
+		"menu_title": "NIGHTS OF THE CRESCENT",
+		"menu_text": "Every night somebody left a lantern in the lane. Tonight nobody has.",
+		"enter_text": "Enter Lantern Lane",
+		"return_text": "Return to Lantern Lane",
+		"label": "Ramadan Special",
+		"chapters": [
+			{"id": "night_bazaar", "house": "crescent_nights", "title": "Part One: The Night Bazaar", "scene": "res://scenes/night_bazaar.tscn"},
 		],
 	},
 ]
