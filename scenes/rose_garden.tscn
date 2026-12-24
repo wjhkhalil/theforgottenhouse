@@ -1,0 +1,182 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/rose_garden_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Script" path="res://scripts/torn_pieces.gd" id="fx_TornPieces"]
+[ext_resource type="Resource" path="res://resources/objects/garden_letter.tres" id="garden_letter"]
+[ext_resource type="Resource" path="res://resources/objects/pruning_shears.tres" id="pruning_shears"]
+[ext_resource type="Resource" path="res://resources/objects/rose_arch_ribbon.tres" id="rose_arch_ribbon"]
+[ext_resource type="Resource" path="res://resources/objects/grey_glove_left.tres" id="grey_glove_left"]
+[ext_resource type="Resource" path="res://resources/objects/garden_diary.tres" id="garden_diary"]
+[ext_resource type="Resource" path="res://resources/objects/cottage_key.tres" id="cottage_key"]
+[ext_resource type="Resource" path="res://resources/objects/letter_tin.tres" id="letter_tin"]
+[ext_resource type="Resource" path="res://resources/objects/pressed_rose.tres" id="pressed_rose"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/rose_garden_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/rose_garden_hatch_closed_v1.png" id="sundial_hatch_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/rose_garden_hatch_open_v1.png" id="sundial_hatch_o"]
+
+[node name="RoseGarden" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="SundialHatch" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents") instance=ExtResource("container")]
+container_id = &"sundial_hatch"
+contents = NodePath("../LetterTin")
+more_contents = [NodePath("../PressedRose")]
+open_title = "The stone door scrapes open..."
+open_message = "A dry little hollow. This is where they left their letters."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("sundial_hatch_c")
+open_texture = ExtResource("sundial_hatch_o")
+position = Vector2(838, 570)
+size = Vector2(398, 359)
+floor_shadow = 0.7
+self_modulate = Color(0.74, 0.76, 0.88, 1)
+
+[node name="LetterTin" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("letter_tin")
+position = Vector2(815, 611)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.74, 0.76, 0.88, 1)
+
+[node name="PressedRose" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pressed_rose")
+position = Vector2(842, 611)
+rotation = 0.06
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.74, 0.76, 0.88, 1)
+
+[node name="GardenLetter" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("garden_letter")
+position = Vector2(640, 640)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.64, 0.64, 0.72, 1)
+
+[node name="PruningShears" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pruning_shears")
+position = Vector2(345, 448)
+rotation = 0.5
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.62, 0.62, 0.72, 1)
+
+[node name="RoseArchRibbon" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("rose_arch_ribbon")
+position = Vector2(797, 262)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.74, 0.76, 0.88, 1)
+
+[node name="GreyGloveLeft" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("grey_glove_left")
+position = Vector2(955, 434)
+rotation = 0.12
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.66, 0.68, 0.8, 1)
+
+[node name="GardenDiary" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("garden_diary")
+position = Vector2(143, 437)
+rotation = 0.06
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.6, 0.6, 0.7, 1)
+
+[node name="CottageKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("cottage_key")
+position = Vector2(915, 331)
+rotation = 0.08
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.74, 0.76, 0.88, 1)
+
+[node name="TornPieces" type="Node2D" parent="." node_paths=PackedStringArray("hull_plan")]
+script = ExtResource("fx_TornPieces")
+hull_plan = NodePath("../HiddenObjects/GardenLetter")
+piece_positions = PackedVector2Array(54, 515, 283, 452, 205, 272, 728, 440)
+piece_rotations = PackedFloat32Array(0.2, -0.25, 0.5, -0.35)
+piece_scale = 0.62
+tear_down = PackedVector2Array(194, 0, 187, 18, 186, 35, 190, 47, 185, 62, 186, 80, 189, 92, 183, 110, 182, 126, 181, 135, 177, 150, 183, 167, 177, 190, 175, 205, 175, 215, 170, 230, 172, 251)
+tear_across = PackedVector2Array(0, 122, 25, 120, 55, 124, 85, 127, 112, 124, 145, 132, 182, 126, 205, 129, 235, 129, 257, 133, 290, 129, 320, 129, 340, 126, 375, 125)
+piece_message = "Piece %d of %d of a love letter. Find the rest to put it back together."
+done_title = "The letter is whole again!"
+done_message = "The four torn pieces fit together. It was never delivered."
+pin_hole = false
+
+[node name="BenchFrontLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(111, 360, 129, 360, 134, 372, 134, 535, 111, 535)
+uv = PackedVector2Array(145.0, 470.5, 168.5, 470.5, 175.0, 486.2, 175.0, 699.2, 145.0, 699.2)
+
+[node name="BenchBackLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(25, 370, 46, 370, 47, 474, 46, 532, 25, 532)
+uv = PackedVector2Array(32.7, 483.6, 60.1, 483.6, 61.4, 619.5, 60.1, 695.3, 32.7, 695.3)
+
+[node name="SundialColumn" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(650, 362, 725, 362, 723, 384, 727, 392, 722, 404, 723, 440, 725, 476, 650, 480)
+uv = PackedVector2Array(849.1, 473.1, 947.0, 473.1, 944.4, 501.9, 949.6, 512.3, 943.1, 528.0, 944.4, 575.1, 947.0, 622.1, 849.1, 627.3)
+
+[node name="BedEdge" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(246, 462, 290, 461, 330, 462, 372, 460, 398, 452, 398, 486, 246, 484)
+uv = PackedVector2Array(321.3, 603.8, 378.8, 602.5, 431.1, 603.8, 485.9, 601.2, 519.9, 590.7, 519.9, 635.2, 321.3, 632.6)
+
+[node name="BirdBathFoot" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(898, 350, 934, 350, 938, 415, 936, 430, 945, 440, 956, 445, 957, 457, 880, 457, 882, 440, 898, 428)
+uv = PackedVector2Array(1173.0, 457.4, 1220.0, 457.4, 1225.3, 542.4, 1222.6, 562.0, 1234.4, 575.1, 1248.8, 581.6, 1250.1, 597.3, 1149.5, 597.3, 1152.1, 575.1, 1173.0, 559.4)
+
+[node name="Ivy" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(178, 200, 232, 200, 226, 222, 231, 246, 224, 262, 226, 272, 217, 280, 213, 274, 208, 284, 203, 278, 199, 288, 195, 272, 190, 262, 184, 235)
+uv = PackedVector2Array(232.5, 261.4, 303.0, 261.4, 295.2, 290.1, 301.7, 321.5, 292.6, 342.4, 295.2, 355.5, 283.5, 365.9, 278.2, 358.1, 271.7, 371.2, 265.2, 363.3, 259.9, 376.4, 254.7, 355.5, 248.2, 342.4, 240.3, 307.1)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

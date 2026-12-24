@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/dancing_shoes_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"dancing_shoes"
+display_name = "Dancing Shoes"
+description = "Cream dancing shoes on a green scarf."
+collection_message = "You found the dancing shoes!"
+clue_text = "She could not bring herself to pack them. His scarf is still wrapped around them."
+hint_text = "She has pushed them under the bed, where her father won't look."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,224 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/writing_room_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="keypad"]
+[ext_resource type="Script" path="res://scripts/torn_pieces.gd" id="fx_TornPieces"]
+[ext_resource type="Script" path="res://scripts/candle_lights.gd" id="fx_CandleLights"]
+[ext_resource type="Resource" path="res://resources/objects/grey_glove_right.tres" id="grey_glove_right"]
+[ext_resource type="Resource" path="res://resources/objects/ash_pan.tres" id="ash_pan"]
+[ext_resource type="Resource" path="res://resources/objects/bundle_of_pieces.tres" id="bundle_of_pieces"]
+[ext_resource type="Resource" path="res://resources/objects/old_envelope.tres" id="old_envelope"]
+[ext_resource type="Resource" path="res://resources/objects/paste_pot.tres" id="paste_pot"]
+[ext_resource type="Resource" path="res://resources/objects/silver_thimble.tres" id="silver_thimble"]
+[ext_resource type="Resource" path="res://resources/objects/house_slippers.tres" id="house_slippers"]
+[ext_resource type="Resource" path="res://resources/objects/last_letter.tres" id="last_letter"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/writing_room_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/writing_room_desk_closed_v1.png" id="writing_desk_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/writing_room_desk_open_v1.png" id="writing_desk_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/writing_room_sewing_box_closed_v1.png" id="sewing_box_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/writing_room_sewing_box_open_v1.png" id="sewing_box_o"]
+
+[node name="WritingRoom" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("room")
+level_data = ExtResource("level")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="WritingDesk" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents") instance=ExtResource("container")]
+container_id = &"writing_desk"
+contents = NodePath("../BundleOfPieces")
+more_contents = [NodePath("../OldEnvelope")]
+open_title = "The dials click into place..."
+open_message = "So this is where the letters went."
+required_code = "1402"
+code_title = "Constance's Desk"
+code_prompt = "Four small dials hold the desk shut. On a scrap of paper beside them: 'The day she leaves. Day first, then month.'"
+code_hint_first = "Wrong. There was a train ticket in the conservatory."
+code_hint_second = "The ticket was for the 14th of February. The code is 1402."
+code_hint_first_after = 4
+code_hint_second_after = 7
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("writing_desk_c")
+open_texture = ExtResource("writing_desk_o")
+position = Vector2(650, 372)
+size = Vector2(305, 158)
+floor_shadow = 0.0
+self_modulate = Color(0.6, 0.55, 0.6, 1)
+
+[node name="BundleOfPieces" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("bundle_of_pieces")
+position = Vector2(628, 367)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.86, 0.8, 0.78, 1)
+
+[node name="OldEnvelope" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("old_envelope")
+position = Vector2(669, 366)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.86, 0.8, 0.78, 1)
+
+[node name="SewingBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"sewing_box"
+contents = NodePath("../SilverThimble")
+open_title = "You lift off the lid..."
+open_message = "Needles, thread, and something silver."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("sewing_box_c")
+open_texture = ExtResource("sewing_box_o")
+position = Vector2(536, 384)
+size = Vector2(126, 102)
+floor_shadow = 0.0
+self_modulate = Color(0.64, 0.56, 0.6, 1)
+
+[node name="SilverThimble" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("silver_thimble")
+position = Vector2(523, 376)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.0, 0.96, 0.92, 1)
+
+[node name="GreyGloveRight" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("grey_glove_right")
+position = Vector2(300, 439)
+rotation = -0.12
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.62, 0.62, 0.72, 1)
+
+[node name="AshPan" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("ash_pan")
+position = Vector2(215, 505)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.7, 0.68, 0.72, 1)
+
+[node name="PastePot" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("paste_pot")
+position = Vector2(800, 378)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.86, 0.8, 0.78, 1)
+
+[node name="HouseSlippers" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("house_slippers")
+position = Vector2(1052, 508)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.6, 0.57, 0.6, 1)
+
+[node name="LastLetter" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("last_letter")
+position = Vector2(560, 585)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.62, 0.6, 0.63, 1)
+
+[node name="TornPieces" type="Node2D" parent="." node_paths=PackedStringArray("hull_plan")]
+script = ExtResource("fx_TornPieces")
+hull_plan = NodePath("../HiddenObjects/LastLetter")
+piece_positions = PackedVector2Array(332, 499, 450, 588, 838, 514, 921, 592)
+piece_rotations = PackedFloat32Array(1.3, -0.3, 1.2, 0.35)
+piece_scale = 0.55
+tear_down = PackedVector2Array(146, 0, 146, 20, 150, 35, 149, 50, 146, 70, 148, 85, 143, 100, 142, 120, 143, 140, 146, 155, 143, 175, 143, 200, 144, 215, 146, 235, 142, 255, 141, 275, 142, 298, 138, 325, 138, 340, 141, 352, 140, 398)
+tear_across = PackedVector2Array(0, 198, 35, 196, 70, 198, 85, 201, 143, 200, 190, 200, 215, 197, 255, 197, 290, 198)
+piece_message = "Piece %d of %d of the last letter. Find the rest to mend it."
+done_title = "The last letter is mended!"
+done_message = "Four pieces, and a line of paste along every tear."
+pin_hole = false
+
+[node name="FireplacePillar" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(175, 470, 196, 475, 197, 489, 203, 492, 203, 526, 175, 532)
+uv = PackedVector2Array(228.6, 614.3, 256.0, 620.8, 257.3, 639.1, 265.2, 643.0, 265.2, 687.5, 228.6, 695.3)
+
+[node name="SideTable" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(1022, 465, 1040, 465, 1050, 471, 1062, 490, 1072, 502, 1080, 505, 1081, 513, 1073, 517, 1066, 508, 1052, 498, 1040, 486, 1037, 500, 1037, 526, 1025, 526, 1024, 490)
+uv = PackedVector2Array(1335.0, 607.7, 1358.5, 607.7, 1371.6, 615.6, 1387.2, 640.4, 1400.3, 656.1, 1410.8, 660.0, 1412.1, 670.5, 1401.6, 675.7, 1392.5, 663.9, 1374.2, 650.9, 1358.5, 635.2, 1354.6, 653.5, 1354.6, 687.5, 1338.9, 687.5, 1337.6, 640.4)
+
+[node name="ArmchairSkirt" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(284, 465, 393, 465, 393, 483, 284, 494)
+uv = PackedVector2Array(371.0, 607.7, 513.4, 607.7, 513.4, 631.3, 371.0, 645.6)
+
+[node name="ArmchairArm" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(268, 406, 283, 402, 288, 412, 287, 425, 291, 440, 295, 456, 296, 466, 285, 488, 268, 488)
+uv = PackedVector2Array(350.1, 530.6, 369.7, 525.4, 376.2, 538.5, 374.9, 555.5, 380.1, 575.1, 385.3, 596.0, 386.6, 609.0, 372.3, 637.8, 350.1, 637.8)
+
+[node name="TableLeftLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(419, 470, 446, 470, 440, 595, 442, 606, 437, 632, 428, 632, 424, 606, 425, 595)
+uv = PackedVector2Array(547.3, 614.3, 582.6, 614.3, 574.8, 777.6, 577.4, 792.0, 570.8, 826.0, 559.1, 826.0, 553.8, 792.0, 555.2, 777.6)
+
+[node name="TableRightLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(892, 470, 919, 470, 914, 595, 916, 606, 911, 633, 902, 633, 897, 606, 899, 595)
+uv = PackedVector2Array(1165.2, 614.3, 1200.4, 614.3, 1193.9, 777.6, 1196.5, 792.0, 1190.0, 827.3, 1178.2, 827.3, 1171.7, 792.0, 1174.3, 777.6)
+
+[node name="Curtain" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(808, 506, 818, 480, 824, 445, 895, 445, 893, 509, 870, 511, 840, 508, 822, 505)
+uv = PackedVector2Array(1055.4, 661.3, 1068.5, 627.3, 1076.3, 581.6, 1169.1, 581.6, 1166.5, 665.2, 1136.4, 667.8, 1097.2, 663.9, 1073.7, 660.0)
+
+[node name="CandleLights" type="Node2D" parent="."]
+script = ExtResource("fx_CandleLights")
+positions = PackedVector2Array(452, 346, 908, 346, 52, 164, 268, 486, 1010, 500, 640, 566)
+radii = PackedFloat32Array(230, 220, 190, 225, 225, 215)
+kinds = PackedInt32Array(0, 0, 0, 3, 3, 3)
+darkness = 0.8
+moon_glow = Vector3(640, 170, 200)
+draught_min_seconds = 7.0
+draught_max_seconds = 10.0
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." instance=ExtResource("keypad")]

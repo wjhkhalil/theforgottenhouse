@@ -20,7 +20,7 @@ const HOLD: = 1.8
 const FADE_OUT: = 0.8
 const SKIP_FADE_OUT: = 0.25
 
-## Holiday Special: the usual house turns into the snowy one this slowly.
+## During an event the usual house turns into the event's picture this slowly.
 const HOLIDAY_FADE: = 1.6
 
 const GLOW: = Color(1.18, 1.14, 1.06)
@@ -62,10 +62,12 @@ func _ready() -> void :
 
 
 ## The boot picture can't follow the calendar, so start from the usual house
-## and let it turn to winter.
+## and let it turn into the event's picture.
 func _show_holiday_look() -> void :
 	var backdrop: Control = %HolidayBackdrop
 	var subtitle: Label = %HolidayTitle
+	backdrop.look = HolidayEvent.get_current()["look"]
+	subtitle.text = HolidayEvent.get_current()["house"]["title"]
 	_title.anchor_top = 0.62
 	_title.anchor_bottom = 0.84
 	for item: Control in [backdrop, subtitle]:

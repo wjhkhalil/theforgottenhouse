@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/ashworth_siblings_photo_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"ashworth_siblings_photo"
+display_name = "Old Photograph of Two"
+description = "A young woman and a small boy, hand in hand."
+collection_message = "You found an old photograph!"
+clue_text = "'Constance and Henry, 1946.' She is holding his hand very tightly. She brought him up."
+hint_text = "It is in the locked drawer on the window seat."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

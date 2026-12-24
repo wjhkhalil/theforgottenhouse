@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/employment_letter_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"employment_letter"
+display_name = "Letter of Employment"
+description = "A formal letter, folded in three."
+collection_message = "You found the letter of employment!"
+clue_text = "'Miss C. Wren is expected on the evening of the 14th.' It is two hundred miles away."
+hint_text = "It has fallen under the little iron bench."
+riddle_text = "Work, in a folded sheet"
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

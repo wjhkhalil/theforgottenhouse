@@ -1,0 +1,199 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/conservatory_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/objects/lake_song_record.tres" id="lake_song_record"]
+[ext_resource type="Resource" path="res://resources/objects/swallow_ring_box.tres" id="swallow_ring_box"]
+[ext_resource type="Resource" path="res://resources/objects/dance_card.tres" id="dance_card"]
+[ext_resource type="Resource" path="res://resources/objects/claras_watering_can.tres" id="claras_watering_can"]
+[ext_resource type="Resource" path="res://resources/objects/forget_me_not_seeds.tres" id="forget_me_not_seeds"]
+[ext_resource type="Resource" path="res://resources/objects/claras_ticket.tres" id="claras_ticket"]
+[ext_resource type="Resource" path="res://resources/objects/employment_letter.tres" id="employment_letter"]
+[ext_resource type="Resource" path="res://resources/objects/torn_corner.tres" id="torn_corner"]
+[ext_resource type="Resource" path="res://resources/objects/plant_cabinet_key.tres" id="plant_cabinet_key"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/conservatory_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/conservatory_flowerpot_closed_v1.png" id="flowerpot_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/conservatory_flowerpot_open_v1.png" id="flowerpot_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/conservatory_cabinet_closed_v1.png" id="plant_cabinet_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/conservatory_cabinet_open_v1.png" id="plant_cabinet_o"]
+
+[node name="Conservatory" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Flowerpot" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"flowerpot"
+contents = NodePath("../PlantCabinetKey")
+open_title = "The flowerpot tips over..."
+open_message = "Dry earth, and something made of brass."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("flowerpot_c")
+open_texture = ExtResource("flowerpot_o")
+position = Vector2(1130, 506)
+size = Vector2(142, 151)
+floor_shadow = 0.0
+self_modulate = Color(0.8, 0.78, 0.76, 1)
+
+[node name="PlantCabinetKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("plant_cabinet_key")
+position = Vector2(1150, 509)
+rotation = 1.35
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.0, 0.97, 0.9, 1)
+
+[node name="PlantCabinet" parent="HiddenObjects" node_paths=PackedStringArray("contents", "required_object") instance=ExtResource("container")]
+container_id = &"plant_cabinet"
+contents = NodePath("../SwallowRingBox")
+open_title = "The green doors open..."
+open_message = "A present, waiting for somebody."
+required_object = NodePath("../PlantCabinetKey")
+locked_title = "The cabinet is locked."
+locked_message = "A green cabinet with a small brass keyhole. The key can't be far."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("plant_cabinet_c")
+open_texture = ExtResource("plant_cabinet_o")
+position = Vector2(910, 408)
+size = Vector2(447, 410)
+floor_shadow = 0.0
+self_modulate = Color(0.62, 0.66, 0.76, 1)
+
+[node name="SwallowRingBox" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("swallow_ring_box")
+position = Vector2(884, 377)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.7, 0.73, 0.84, 1)
+
+[node name="LakeSongRecord" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("lake_song_record")
+position = Vector2(777, 479)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.62, 0.62, 0.7, 1)
+
+[node name="DanceCard" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("dance_card")
+position = Vector2(256, 361)
+rotation = 0.18
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.56, 0.6, 0.72, 1)
+
+[node name="ClarasWateringCan" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("claras_watering_can")
+position = Vector2(322, 463)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.5, 0.54, 0.64, 1)
+
+[node name="ForgetMeNotSeeds" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("forget_me_not_seeds")
+position = Vector2(1213, 648)
+rotation = 0.15
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.55, 0.53, 0.56, 1)
+
+[node name="ClarasTicket" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("claras_ticket")
+position = Vector2(432, 507)
+rotation = -0.2
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.56, 0.57, 0.66, 1)
+
+[node name="EmploymentLetter" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("employment_letter")
+position = Vector2(140, 622)
+rotation = 0.3
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.54, 0.57, 0.68, 1)
+
+[node name="TornCorner" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("torn_corner")
+position = Vector2(598, 540)
+rotation = 0.4
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.52, 0.55, 0.66, 1)
+
+[node name="TableRightLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(782, 392, 800, 392, 802, 428, 799, 433, 800, 450, 799, 500, 802, 516, 802, 535, 782, 535, 782, 516, 784, 500, 781, 470, 782, 450, 780, 428)
+uv = PackedVector2Array(1021.5, 512.3, 1045.0, 512.3, 1047.6, 559.4, 1043.7, 565.9, 1045.0, 588.1, 1043.7, 653.5, 1047.6, 674.4, 1047.6, 699.2, 1021.5, 699.2, 1021.5, 674.4, 1024.1, 653.5, 1020.2, 614.3, 1021.5, 588.1, 1018.9, 559.4)
+
+[node name="TableLeftLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(401, 392, 420, 392, 421, 428, 419, 433, 420, 470, 418, 500, 421, 516, 421, 535, 401, 535, 401, 516, 404, 500, 402, 470, 403, 433, 401, 428)
+uv = PackedVector2Array(523.8, 512.3, 548.6, 512.3, 549.9, 559.4, 547.3, 565.9, 548.6, 614.3, 546.0, 653.5, 549.9, 674.4, 549.9, 699.2, 523.8, 699.2, 523.8, 674.4, 527.7, 653.5, 525.1, 614.3, 526.4, 565.9, 523.8, 559.4)
+
+[node name="TableShelfEdge" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(421, 519, 782, 519, 782, 534, 421, 534)
+uv = PackedVector2Array(549.9, 678.3, 1021.5, 678.3, 1021.5, 697.9, 549.9, 697.9)
+
+[node name="FountainSteps" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(250, 459, 300, 459, 312, 463, 318, 470, 318, 474, 332, 476, 341, 484, 341, 500, 250, 520)
+uv = PackedVector2Array(326.6, 599.9, 391.9, 599.9, 407.5, 605.1, 415.4, 614.3, 415.4, 619.5, 433.7, 622.1, 445.4, 632.6, 445.4, 653.5, 326.6, 679.6)
+
+[node name="FountainRim" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(232, 369, 250, 368, 270, 366, 290, 363, 300, 370, 292, 400, 232, 400)
+uv = PackedVector2Array(303.0, 482.3, 326.6, 481.0, 352.7, 478.3, 378.8, 474.4, 391.9, 483.6, 381.4, 522.8, 303.0, 522.8)
+
+[node name="BenchLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(114, 546, 124, 546, 123, 626, 126, 640, 122, 652, 115, 652, 112, 640, 115, 626)
+uv = PackedVector2Array(148.9, 713.6, 162.0, 713.6, 160.7, 818.1, 164.6, 836.4, 159.4, 852.1, 150.2, 852.1, 146.3, 836.4, 150.2, 818.1)
+
+[node name="ShelfLeg" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(1222, 470, 1252, 470, 1252, 674, 1238, 677, 1222, 668)
+uv = PackedVector2Array(1596.2, 614.3, 1635.4, 614.3, 1635.4, 880.9, 1617.1, 884.8, 1596.2, 873.0)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true
