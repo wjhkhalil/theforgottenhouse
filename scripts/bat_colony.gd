@@ -37,6 +37,26 @@ signal click_blocked
 
 @export var tap_tolerance: float = 14.0
 
+@export_group("Painted art")
+## With both pictures here, birds sit on the roosts in place of hanging bats.
+## The birds in both pictures must face right.
+@export var resting_texture: Texture2D
+@export var flying_texture: Texture2D
+@export var resting_height: float = 34.0
+@export var flying_height: float = 52.0
+## How dark the room gets while they fly.
+@export_range(0.0, 1.0) var swarm_shade: float = 0.3
+## Where they leave the room when it is complete.
+@export var exit_point: Vector2 = Vector2(640, 250)
+
+@export_group("Messages")
+@export var stir_title: String = "The bats stir..."
+@export_multiline var stir_message: String = "Careful! Clicking on empty spots disturbs them. Once more and they'll wake."
+@export var wake_title: String = "The bats wake up!"
+@export_multiline var wake_message: String = "They swoop all around the loft. Wait for them to settle before you pick anything up."
+@export var blocked_title: String = "The bats are in the way!"
+@export_multiline var blocked_message: String = "Wait a moment for them to settle back under the beam."
+
 enum State{ROOSTING, SWARMING, SETTLING, GONE}
 
 var state: State = State.ROOSTING
@@ -48,6 +68,7 @@ var _state_time: float = 0.0
 var _stir_time: float = -10.0
 var _press_position: Vector2 = Vector2.INF
 var _bat_positions: PackedVector2Array = PackedVector2Array()
+var _last_positions: PackedVector2Array = PackedVector2Array()
 var _miss_catcher: Area2D
 var _blocker: Area2D
 
@@ -150,6 +171,7 @@ func _process(delta: float) -> void :
 		_set_state(State.SETTLING)
 	elif state == State.SETTLING and _state_time >= settle_seconds:
 		_set_state(State.ROOSTING)
+	_last_positions = _bat_positions.duplicate()
 	_update_bat_positions()
 	queue_redraw()
 
@@ -167,9 +189,8 @@ func _update_bat_positions() -> void :
 				_bat_positions[i] = flying.lerp(roosts[i], clampf(_state_time / settle_seconds, 0.0, 1.0))
 			State.GONE:
 
-				var window: = Vector2(640, 250)
 				var t: = clampf(_state_time / 1.5, 0.0, 1.0)
-				_bat_positions[i] = roosts[i].lerp(window, t)
+				_bat_positions[i] = roosts[i].lerp(exit_point, t)
 
 
 
@@ -215,8 +236,11 @@ func _draw() -> void :
 		return
 
 	if is_swarming():
-		var shade: = 0.3 if state == State.SWARMING else 0.3 * (1.0 - _state_time / settle_seconds)
+		var shade: = swarm_shade if state == State.SWARMING else swarm_shade * (1.0 - _state_time / settle_seconds)
 		draw_rect(Rect2(-200, -200, 1680, 1120), Color(0, 0, 0, shade))
+	if resting_texture != null and flying_texture != null:
+		_draw_birds()
+		return
 	for i in range(roosts.size()):
 		if state == State.ROOSTING:
 
@@ -228,6 +252,30 @@ func _draw() -> void :
 			_draw_flying_bat(Vector2.ZERO, _time * 14.0 + i)
 	draw_set_transform(Vector2.ZERO)
 
+
+
+## Birds sit with their feet on the roost, and face the way they fly.
+func _draw_birds() -> void :
+	for i in range(roosts.size()):
+		var resting: = state == State.ROOSTING
+		var texture: = resting_texture if resting else flying_texture
+		var fit: = (resting_height if resting else flying_height) / texture.get_height()
+		var facing: = 1.0 if i % 2 == 0 else -1.0
+		var turn: = 0.0
+		var flap: = 1.0
+		if resting:
+			if _time - _stir_time < 1.2:
+				turn = sin(_time * 30.0 + i) * 0.08
+		else:
+			var velocity: = _bat_positions[i] - _last_positions[i] if i < _last_positions.size() else Vector2.ZERO
+			if absf(velocity.x) > 0.01:
+				facing = signf(velocity.x)
+			turn = sin(_time * 3.0 + i) * 0.12
+			flap = 0.78 + 0.22 * sin(_time * 16.0 + i * 1.3)
+		draw_set_transform(_bat_positions[i], turn, Vector2(fit * facing, fit * flap))
+		var size: = texture.get_size()
+		draw_texture(texture, Vector2( - size.x / 2.0, - size.y if resting else - size.y / 2.0))
+	draw_set_transform(Vector2.ZERO)
 
 
 func _draw_hanging_bat(at: Vector2) -> void :

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/folding_ruler_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"folding_ruler"
+display_name = "Folding Ruler"
+description = "An old yellow ruler with brass hinges."
+collection_message = "You found the folding ruler!"
+clue_text = "It is folded to three feet. Somebody has been working out how high a person can reach sitting down."
+hint_text = "Something yellow is standing between the trays of seedlings."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -55,6 +55,24 @@ signal notice(title: String, message: String, wrong_sound: bool)
 
 @export var wire_x: PackedFloat32Array = PackedFloat32Array()
 
+@export_group("Hens")
+## With both pictures here, a hen sits on each object in place of a shutter and a bell.
+@export var hen_sitting: Texture2D
+@export var hen_standing: Texture2D
+@export var hen_width: float = 80.0
+## Moves the hens, and the part of them that can be clicked, away from the middle of their objects.
+@export var hen_offset: Vector2 = Vector2.ZERO
+## One colour for each hen, so that they do not all look the same. Empty = as painted.
+@export var hen_tints: PackedColorArray = PackedColorArray()
+
+@export_group("Messages")
+## %s is the label of the bell (or the name of the hen).
+@export var open_title: String = "Bell %s is ringing!"
+@export_multiline var open_message: String = "Its shutter is up. Take what is inside before it drops again."
+@export var shut_title: String = "The shutter is down"
+@export_multiline var shut_message: String = "Wait for bell %s to ring. Its shutter springs up for a few seconds."
+@export var open_sound: String = "unlock"
+
 const BRASS: = Color(0.82, 0.64, 0.3)
 const BRASS_DARK: = Color(0.5, 0.36, 0.15)
 const SHUTTER: = Color(0.33, 0.24, 0.16)
@@ -131,10 +149,10 @@ func ring(index: int) -> void :
 		return
 	_open_left[index] = open_seconds
 	_update_objects()
-	AudioManager.play_sfx("unlock")
+	AudioManager.play_sfx(open_sound)
 	if not _told_first_ring:
 		_told_first_ring = true
-		notice.emit("Bell %s is ringing!" % _label(index), "Its shutter is up. Take what is inside before it drops again.", false)
+		notice.emit(_with_label(open_title, index), _with_label(open_message, index), false)
 
 
 
@@ -165,7 +183,9 @@ func _process(delta: float) -> void :
 			_open_left[i] = maxf(_open_left[i] - delta, 0.0)
 			if _open_left[i] == 0.0:
 				_update_objects()
-		_slide[i] = move_toward(_slide[i], 1.0 if is_open(i) else 0.0, delta * 7.0)
+		# A hen sits down again on an empty nest, but a shutter stays up.
+		var up: = is_open(i) if not _has_hens() else _all_open or _faded or _open_left[i] > 0.0
+		_slide[i] = move_toward(_slide[i], 1.0 if up else 0.0, delta * 7.0)
 	if _active and not _calm:
 		_wait_left -= delta
 		if _wait_left <= 0.0:
@@ -186,6 +206,10 @@ func _ring_a_waiting_bell() -> void :
 
 func _label(index: int) -> String:
 	return labels[index] if index < labels.size() else str(index + 1)
+
+
+func _with_label(text: String, index: int) -> String:
+	return text.replace("%s", _label(index))
 
 
 func _is_collected(node: Node) -> bool:
@@ -218,7 +242,7 @@ func _build_blockers() -> void :
 		collision.shape = shape
 		blocker.add_child(collision)
 		add_child(blocker)
-		blocker.global_position = (_objects[i] as Node2D).global_position
+		blocker.global_position = (_objects[i] as Node2D).global_position + (hen_offset if _has_hens() else Vector2.ZERO)
 		blocker.input_event.connect(_on_shutter_clicked.bind(i))
 		_blockers.append(blocker)
 
@@ -233,12 +257,15 @@ func _on_shutter_clicked(_viewport: Node, event: InputEvent, _shape_index: int, 
 	if _time - _last_notice_time < notice_cooldown:
 		return
 	_last_notice_time = _time
-	notice.emit("The shutter is down", "Wait for bell %s to ring. Its shutter springs up for a few seconds." % _label(index), true)
+	notice.emit(_with_label(shut_title, index), _with_label(shut_message, index), true)
 
 
 func _draw() -> void :
 	for i in range(_objects.size()):
 		var center: = to_local((_objects[i] as Node2D).global_position)
+		if _has_hens():
+			_draw_hen(center + hen_offset, _slide[i], hen_tints[i] if i < hen_tints.size() else Color.WHITE)
+			continue
 		_draw_shutter(center, _slide[i])
 		var bell_at: = center + Vector2(0, - bell_height)
 		if i < wire_x.size():
@@ -249,6 +276,18 @@ func _draw() -> void :
 			_draw_bell(bell_at, i)
 		if i < plate_textures.size() and plate_textures[i] != null:
 			draw_texture_rect(plate_textures[i], Rect2(center + Vector2(0, plate_offset) - plate_size / 2.0, plate_size), false)
+
+
+func _has_hens() -> bool:
+	return hen_sitting != null and hen_standing != null
+
+
+## Both pictures stand on the bottom edge of the place that the hen covers.
+func _draw_hen(center: Vector2, slide: float, tint: Color) -> void :
+	var texture: = hen_standing if slide > 0.5 else hen_sitting
+	var size: = Vector2(hen_width, hen_width * texture.get_height() / texture.get_width())
+	var hop: = sin(slide * PI) * 7.0
+	draw_texture_rect(texture, Rect2(center + Vector2( - size.x / 2.0, shutter_size.y / 2.0 - size.y - hop), size), false, tint)
 
 
 func _is_ringing(index: int) -> bool:

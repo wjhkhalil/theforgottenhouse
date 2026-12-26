@@ -48,6 +48,12 @@ signal notice(title: String, message: String, wrong_sound: bool)
 @export var dark_modulate: Color = Color(0.3, 0.32, 0.42, 0.22)
 
 @export var notice_cooldown: float = 2.5
+## The colour of the dark parts of the room. Use a soft blue-grey for clouds.
+@export var shade_color: Color = Color.BLACK
+
+@export_group("Messages")
+@export var dark_title: String = "Too dark to make it out"
+@export_multiline var dark_message: String = "Wait for the lighthouse beam to sweep past, then click it while it's lit."
 
 
 var cycle_time: float = 2.4
@@ -211,7 +217,7 @@ func _on_dark_object_clicked(_viewport: Node, event: InputEvent, _shape_index: i
 	if _time - _last_notice_time < notice_cooldown:
 		return
 	_last_notice_time = _time
-	notice.emit("Too dark to make it out", "Wait for the lighthouse beam to sweep past, then click it while it's lit.", true)
+	notice.emit(dark_title, dark_message, true)
 
 
 func _draw() -> void :
@@ -224,9 +230,9 @@ func _draw() -> void :
 	var left_edge: = _beam_x - soft_outer
 	var right_edge: = _beam_x + soft_outer
 	if left_edge > -40.0:
-		draw_rect(Rect2(-40.0, top, left_edge + 40.0, bottom - top), Color(0, 0, 0, dark))
+		draw_rect(Rect2(-40.0, top, left_edge + 40.0, bottom - top), Color(shade_color, dark))
 	if right_edge < room_size.x + 40.0:
-		draw_rect(Rect2(right_edge, top, room_size.x + 40.0 - right_edge, bottom - top), Color(0, 0, 0, dark))
+		draw_rect(Rect2(right_edge, top, room_size.x + 40.0 - right_edge, bottom - top), Color(shade_color, dark))
 
 	var steps: = 24
 	for i in range(steps):
@@ -236,7 +242,7 @@ func _draw() -> void :
 		var a1: = dark * (1.0 - _light_at_raw(x1))
 		var l0: = beam_color.a * _light_at_raw(x0) * _shade
 		var l1: = beam_color.a * _light_at_raw(x1) * _shade
-		_strip(x0, x1, top, bottom, Color(0, 0, 0, a0), Color(0, 0, 0, a1))
+		_strip(x0, x1, top, bottom, Color(shade_color, a0), Color(shade_color, a1))
 		_strip(x0, x1, top, bottom, Color(beam_color, l0), Color(beam_color, l1))
 
 	for k in range(3):

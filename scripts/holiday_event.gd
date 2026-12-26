@@ -11,7 +11,7 @@ extends RefCounted
 
 ## Only used when running from Godot, for example "lovers_letters". Empty = the
 ## event of today, or the next one that is coming.
-const PREVIEW_EVENT := "crescent_nights"
+const PREVIEW_EVENT := "easter_gardens"
 
 ## "start" and "end" are the first and last day (year-month-day, in the player's
 ## own time zone). "chapters" are in play order: tools/split_build.py makes one
@@ -69,6 +69,24 @@ const EVENTS: Array[Dictionary] = [
 			{"id": "lantern_workshop", "house": "crescent_nights", "title": "Part Two: The Lantern Maker's Workshop", "scene": "res://scenes/lantern_workshop.tscn"},
 			{"id": "courtyard_kitchen", "house": "crescent_nights", "title": "Part Three: The Courtyard Kitchen", "scene": "res://scenes/courtyard_kitchen.tscn"},
 			{"id": "lantern_rooftop", "house": "crescent_nights", "title": "Part Four: The Rooftop", "scene": "res://scenes/lantern_rooftop.tscn"},
+		],
+	},
+	{
+		"start": "2027-03-20",
+		"end": "2027-04-11",
+		## Rooms 2 to 4 are still to be built: add them here, then set "finished" to true.
+		"house": {"id": "easter_gardens", "title": "Easter Special: The Egg Hunt at Ashworth Gardens", "finished": true},
+		"look": "blossom",
+		"menu_title": "THE EGG HUNT",
+		"menu_text": "Mr Wren hid thirteen eggs last night. This morning somebody has moved them all.",
+		"enter_text": "Enter the Garden",
+		"return_text": "Return to the Garden",
+		"label": "Easter Special",
+		"chapters": [
+			{"id": "walled_garden", "house": "easter_gardens", "title": "Part One: The Walled Garden", "scene": "res://scenes/walled_garden.tscn"},
+			{"id": "greenhouse", "house": "easter_gardens", "title": "Part Two: The Greenhouse", "scene": "res://scenes/greenhouse.tscn"},
+			{"id": "hen_house", "house": "easter_gardens", "title": "Part Three: The Hen House", "scene": "res://scenes/hen_house.tscn"},
+			{"id": "garden_chapel", "house": "easter_gardens", "title": "Part Four: The Garden Chapel", "scene": "res://scenes/garden_chapel.tscn"},
 		],
 	},
 ]

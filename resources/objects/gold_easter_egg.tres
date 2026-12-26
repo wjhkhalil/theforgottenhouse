@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/gold_easter_egg_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"gold_easter_egg"
+display_name = "The Gold Egg"
+description = "The thirteenth egg, painted gold."
+collection_message = "You found the gold egg!"
+clue_text = "Nobody looks for a lost thing in the place where it belongs."
+hint_text = "It is in the prize box, where it always was."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

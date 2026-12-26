@@ -1,0 +1,243 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/levels/garden_chapel_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/egg_hunt.gd" id="hunt"]
+[ext_resource type="Script" path="res://scripts/bat_colony.gd" id="doves"]
+[ext_resource type="Script" path="res://scripts/noon_light.gd" id="noon"]
+[ext_resource type="Texture2D" path="res://assets/objects/dove_resting_v1.png" id="dove_resting"]
+[ext_resource type="Texture2D" path="res://assets/objects/dove_flying_v1.png" id="dove_flying"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/garden_chapel_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/garden_chapel_flower_box_closed_v1.png" id="garden_chapel_flower_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/garden_chapel_flower_box_open_v1.png" id="garden_chapel_flower_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/garden_chapel_prize_box_closed_v1.png" id="garden_chapel_prize_box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/garden_chapel_prize_box_open_v1.png" id="garden_chapel_prize_box_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_stripes_v1.png" id="egg_stripes"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_dots_v1.png" id="egg_dots"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_flowers_v1.png" id="egg_flowers"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_zigzag_v1.png" id="egg_zigzag"]
+[ext_resource type="Resource" path="res://resources/objects/garden_chapel_eggs.tres" id="garden_chapel_eggs"]
+[ext_resource type="Resource" path="res://resources/objects/pips_stick.tres" id="pips_stick"]
+[ext_resource type="Resource" path="res://resources/objects/cocoa_flask.tres" id="cocoa_flask"]
+[ext_resource type="Resource" path="res://resources/objects/pips_field_glasses.tres" id="pips_field_glasses"]
+[ext_resource type="Resource" path="res://resources/objects/pips_flat_cap.tres" id="pips_flat_cap"]
+[ext_resource type="Resource" path="res://resources/objects/two_primrose_bunches.tres" id="two_primrose_bunches"]
+[ext_resource type="Resource" path="res://resources/objects/pips_map.tres" id="pips_map"]
+[ext_resource type="Resource" path="res://resources/objects/prize_rosette.tres" id="prize_rosette"]
+[ext_resource type="Resource" path="res://resources/objects/gold_easter_egg.tres" id="gold_easter_egg"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="keypad"]
+
+[node name="GardenChapel" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("room")
+level_data = ExtResource("level")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="FlowerBox" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"garden_chapel_flower_box"
+contents = NodePath("../PipsMap")
+open_title = "The lid creaks up..."
+open_message = "There is a map in with the string and scissors."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("garden_chapel_flower_box_closed")
+open_texture = ExtResource("garden_chapel_flower_box_open")
+position = Vector2(949.3, 591.0)
+size = Vector2(364, 244)
+floor_shadow = 0.6
+self_modulate = Color(0.95, 0.92, 0.88, 1)
+
+[node name="PrizeBox" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents") instance=ExtResource("container")]
+container_id = &"garden_chapel_prize_box"
+contents = NodePath("../PrizeRosette")
+more_contents = [NodePath("../GoldEgg")]
+required_code = "5322"
+code_title = "Mr Wren's Prize Box"
+code_prompt = "Four brass rings, and a label in Mr Wren's writing: 'This year's eggs: garden, greenhouse, hen house, chapel.'"
+code_hint_first = "Wrong. Mr Wren wrote all four numbers on his egg plan, in the greenhouse."
+code_hint_second = "Garden 5, greenhouse 3, hen house 2 and chapel 2: 5322."
+code_hint_first_after = 4
+code_hint_second_after = 7
+open_title = "The lock clicks..."
+open_message = "The gold egg! It was in Mr Wren's own prize box all the time."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("garden_chapel_prize_box_closed")
+open_texture = ExtResource("garden_chapel_prize_box_open")
+position = Vector2(1133.0, 587.9)
+size = Vector2(325, 316)
+floor_shadow = 0.6
+self_modulate = Color(0.95, 0.92, 0.88, 1)
+
+[node name="ChapelEggs" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("garden_chapel_eggs")
+position = Vector2(640.0, 650.0)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="PipsStick" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pips_stick")
+position = Vector2(568.0, 649.2)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.9, 0.85, 1)
+
+[node name="CocoaFlask" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("cocoa_flask")
+position = Vector2(726.5, 531.3)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.85, 0.8, 0.76, 1)
+
+[node name="FieldGlasses" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pips_field_glasses")
+position = Vector2(446.3, 368.2)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.05, 1.0, 0.95, 1)
+
+[node name="FlatCap" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pips_flat_cap")
+position = Vector2(299.3, 471.6)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.05, 1.0, 0.95, 1)
+
+[node name="Primroses" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("two_primrose_bunches")
+position = Vector2(261.1, 395.0)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.98, 0.95, 0.9, 1)
+
+[node name="PipsMap" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pips_map")
+position = Vector2(949.3, 585.6)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.92, 0.88, 0.84, 1)
+
+[node name="PrizeRosette" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("prize_rosette")
+position = Vector2(1111.6, 587.9)
+rotation = -0.05
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.98, 0.95, 0.92, 1)
+
+[node name="GoldEgg" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("gold_easter_egg")
+position = Vector2(1151.4, 593.3)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.05, 1.0, 0.92, 1)
+
+[node name="EggHunt" type="Node2D" parent="." node_paths=PackedStringArray("basket")]
+script = ExtResource("hunt")
+basket = NodePath("../HiddenObjects/ChapelEggs")
+egg_positions = PackedVector2Array(346.8, 612.4, 850.5, 567.3)
+egg_rotations = PackedFloat32Array(0.15, 0.2)
+egg_patterns = PackedInt32Array(1, 2)
+egg_hues = PackedFloat32Array(0.62, 0.08)
+egg_textures = Array[Texture2D]([ExtResource("egg_stripes"), ExtResource("egg_dots"), ExtResource("egg_flowers"), ExtResource("egg_zigzag")])
+egg_height = 27.6
+egg_tint = Color(0.9, 0.86, 0.82, 1)
+egg_message = "Egg %d of %d in the chapel."
+done_title = "Both eggs!"
+done_message = "That is every painted egg in the chapel."
+
+[node name="Basin" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(210.53, 393.49, 214.35, 391.96, 222.78, 395.02, 237.32, 396.94, 260.29, 398.09, 283.25, 397.32, 297.80, 395.02, 306.22, 391.96, 313.88, 393.49, 313.88, 401.91, 310.05, 413.40, 302.39, 422.58, 290.91, 428.71, 233.49, 428.71, 218.18, 417.22, 211.29, 404.21)
+uv = PackedVector2Array(275.0, 514.0, 280.0, 512.0, 291.0, 516.0, 310.0, 518.5, 340.0, 520.0, 370.0, 519.0, 389.0, 516.0, 400.0, 512.0, 410.0, 514.0, 410.0, 525.0, 405.0, 540.0, 395.0, 552.0, 380.0, 560.0, 305.0, 560.0, 285.0, 545.0, 276.0, 528.0)
+
+[node name="PewLeft" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(257.22, 486.89, 260.29, 481.53, 265.65, 478.47, 277.89, 478.09, 320.00, 478.47, 325.36, 479.23, 334.55, 480.77, 339.90, 484.59, 342.58, 491.48, 342.58, 581.82, 342.97, 650.72, 346.41, 653.01, 346.03, 673.68, 342.20, 678.28, 238.85, 678.28, 238.47, 653.78, 241.91, 650.72, 241.91, 604.78, 239.62, 597.13, 234.26, 589.47, 233.88, 581.82, 259.14, 581.82, 259.14, 497.61)
+uv = PackedVector2Array(336.0, 636.0, 340.0, 629.0, 347.0, 625.0, 363.0, 624.5, 418.0, 625.0, 425.0, 626.0, 437.0, 628.0, 444.0, 633.0, 447.5, 642.0, 447.5, 760.0, 448.0, 850.0, 452.5, 853.0, 452.0, 880.0, 447.0, 886.0, 312.0, 886.0, 311.5, 854.0, 316.0, 850.0, 316.0, 790.0, 313.0, 780.0, 306.0, 770.0, 305.5, 760.0, 338.5, 760.0, 338.5, 650.0)
+
+[node name="PewRight" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(515.22, 652.25, 518.28, 650.72, 518.28, 604.78, 510.62, 593.30, 509.86, 581.82, 534.35, 581.82, 534.35, 497.61, 615.89, 497.61, 615.89, 649.19, 618.56, 653.01, 618.18, 673.68, 614.74, 678.28, 515.22, 678.28)
+uv = PackedVector2Array(673.0, 852.0, 677.0, 850.0, 677.0, 790.0, 667.0, 775.0, 666.0, 760.0, 698.0, 760.0, 698.0, 650.0, 804.5, 650.0, 804.5, 848.0, 808.0, 853.0, 807.5, 880.0, 803.0, 886.0, 673.0, 886.0)
+
+[node name="Jar" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(395.02, 353.68, 398.09, 341.44, 428.71, 336.84, 441.72, 341.44, 437.89, 346.03, 439.43, 355.22, 433.30, 352.15, 428.71, 353.68, 429.47, 359.81, 433.30, 365.93, 435.60, 373.59, 434.07, 382.78, 429.47, 390.43, 425.65, 394.26, 413.40, 395.79, 396.56, 394.26, 388.90, 382.78, 387.37, 373.59, 389.67, 365.17, 395.02, 359.81)
+uv = PackedVector2Array(516.0, 462.0, 520.0, 446.0, 560.0, 440.0, 577.0, 446.0, 572.0, 452.0, 574.0, 464.0, 566.0, 460.0, 560.0, 462.0, 561.0, 470.0, 566.0, 478.0, 569.0, 488.0, 567.0, 500.0, 561.0, 510.0, 556.0, 515.0, 540.0, 517.0, 518.0, 515.0, 508.0, 500.0, 506.0, 488.0, 509.0, 477.0, 516.0, 470.0)
+
+[node name="Pillar" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(739.52, 428.71, 833.68, 428.71, 833.68, 509.09, 836.75, 514.45, 842.11, 520.57, 841.34, 526.70, 846.70, 530.53, 849.00, 535.89, 849.00, 577.99, 845.17, 581.05, 830.62, 584.88, 811.48, 587.18, 757.89, 587.18, 738.76, 584.11, 728.80, 581.05, 725.74, 577.22, 726.12, 533.59, 730.33, 528.23, 731.87, 525.93, 730.33, 520.57, 734.93, 514.45, 739.52, 509.09)
+uv = PackedVector2Array(966.0, 560.0, 1089.0, 560.0, 1089.0, 665.0, 1093.0, 672.0, 1100.0, 680.0, 1099.0, 688.0, 1106.0, 693.0, 1109.0, 700.0, 1109.0, 755.0, 1104.0, 759.0, 1085.0, 764.0, 1060.0, 767.0, 990.0, 767.0, 965.0, 763.0, 952.0, 759.0, 948.0, 754.0, 948.5, 697.0, 954.0, 690.0, 956.0, 687.0, 954.0, 680.0, 960.0, 672.0, 966.0, 665.0)
+
+[node name="NoonLight" type="Node2D" parent="." node_paths=PackedStringArray("last_object")]
+script = ExtResource("noon")
+last_object = NodePath("../HiddenObjects/GoldEgg")
+wait_title = "Not yet"
+wait_message = "The gold egg is always the last to be found. Find everything else first."
+
+[node name="Doves" type="Node2D" parent="."]
+script = ExtResource("doves")
+roosts = PackedVector2Array(150, 118, 200, 118, 330, 118, 382, 118, 560, 118, 610, 118, 700, 118, 860, 118, 910, 118)
+resting_texture = ExtResource("dove_resting")
+flying_texture = ExtResource("dove_flying")
+resting_height = 46.0
+flying_height = 78.0
+swarm_shade = 0.12
+exit_point = Vector2(126, 290)
+stir_title = "The doves stir..."
+stir_message = "Careful! Clicking on empty spots disturbs them. Once more and they will wake."
+wake_title = "The doves wake up!"
+wake_message = "They fly all around the chapel. Wait for them to settle before you pick anything up."
+blocked_title = "The doves are in the way!"
+blocked_message = "Wait a moment for them to settle on the beam again."
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." instance=ExtResource("keypad")]

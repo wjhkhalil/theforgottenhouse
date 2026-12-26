@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"walled_garden"
+room_name = "The Walled Garden"
+intro_message = "Mr Wren hid his Easter eggs last night, and this morning somebody has moved them all. Find the 8 hidden objects. The painted eggs count as one, and there are 5 of them in here."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 140.0
+hint_area_offset = 60.0
+chapter_title = "The Egg Hunt - Part One Complete"
+chapter_hook = "The greenhouse is already warm. Inside, somebody small has been moving the flowerpots."
+final_letter_title = "Pinned to the Garden Gate"
+final_letter_text = "To whoever is up early,
+
+Last night I hid twelve painted eggs and a gold one, and this morning not one of them is where I put it.
+
+I am not saying that it was the hens. I have spoken to the hens.
+
+The children come at noon. Please find what you can, and please do not tell anybody that I have lost thirteen eggs in my own garden."
+final_letter_signature = "- J. Wren, Head Gardener"

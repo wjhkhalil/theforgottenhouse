@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/bag_of_corn_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"bag_of_corn"
+display_name = "Bag of Corn"
+description = "A paper sack of golden corn."
+collection_message = "You found the bag of corn!"
+clue_text = "Half empty. Somebody has been paying the hens to keep quiet."
+hint_text = "Something tall is standing behind the water trough."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

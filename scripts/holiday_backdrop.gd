@@ -5,14 +5,15 @@ extends Control
 ## the text. Decoration only, it never blocks a click.
 
 ## "snow" = the Winter House, "petals" = the Valentine's rose garden,
-## "lanterns" = the night bazaar.
-@export_enum("snow", "petals", "lanterns") var look: String = "snow":
+## "lanterns" = the night bazaar, "blossom" = the Easter garden.
+@export_enum("snow", "petals", "lanterns", "blossom") var look: String = "snow":
 	set(value):
 		look = value
 		queue_redraw()
 @export var picture: Texture2D
 @export var petals_picture: Texture2D
 @export var lanterns_picture: Texture2D
+@export var blossom_picture: Texture2D
 @export var petal_count: int = 34
 @export var flake_count: int = 130
 ## How dark the bottom of the picture gets (0 = not at all).
@@ -35,6 +36,7 @@ const GARDEN_LIGHTS: Array = [[704, 585, 230], [543, 167, 70], [1205, 300, 130]]
 const LANE_LIGHTS: Array = [[488, 148, 80], [587, 165, 70], [688, 190, 80], [797, 192, 75], [913, 193, 75],
 	[1027, 187, 80], [1150, 180, 80], [1262, 150, 80], [775, 335, 170], [989, 415, 80]]
 const PETAL := Color(0.62, 0.1, 0.16)
+const BLOSSOM: Array[Color] = [Color(0.98, 0.93, 0.92), Color(0.96, 0.74, 0.79)]
 
 var _time: float = 0.0
 var _flakes: Array[Dictionary] = []
@@ -96,6 +98,8 @@ func _get_picture() -> Texture2D:
 			return petals_picture
 		"lanterns":
 			return lanterns_picture
+		"blossom":
+			return blossom_picture
 	return picture
 
 
@@ -121,6 +125,10 @@ func _draw_lights() -> void:
 			var glow := 0.24 + 0.05 * sin(_time * (3.1 + i) + i) + 0.03 * sin(_time * 9.7 + i * 2.0)
 			_draw_glow(rect.position + Vector2(GARDEN_LIGHTS[i][0], GARDEN_LIGHTS[i][1]) * fit, GARDEN_LIGHTS[i][2] * fit, AMBER, glow)
 		return
+	if look == "blossom":
+		# Morning sun from the upper left.
+		_draw_glow(rect.position, 760.0 * fit, AMBER, 0.2 + 0.03 * sin(_time * 0.6))
+		return
 	if look == "lanterns":
 		for i in range(LANE_LIGHTS.size()):
 			var shine := 0.34 + 0.07 * sin(_time * (1.3 + 0.21 * (i % 4)) + i * 1.7) + 0.02 * sin(_time * 8.3 + i)
@@ -141,7 +149,7 @@ func _draw_glow(at: Vector2, radius: float, color: Color, strength: float) -> vo
 func _draw_snow(canvas: Control) -> void:
 	var top := size.y * 0.5
 	canvas.draw_texture_rect(_fade, Rect2(0, top, size.x, size.y - top), false, Color(1, 1, 1, shade))
-	if look == "petals":
+	if look == "petals" or look == "blossom":
 		_draw_petals(canvas)
 		return
 	if look == "lanterns":
@@ -155,6 +163,7 @@ func _draw_snow(canvas: Control) -> void:
 func _draw_petals(canvas: Control) -> void:
 	for i in range(mini(petal_count, _flakes.size())):
 		var petal := _flakes[i]
+		var color := BLOSSOM[i % 2] if look == "blossom" else PETAL
 		var speed: float = petal["speed"] * 0.7
 		var y := fmod(petal["y"] * size.y + _time * speed, size.y)
 		var x := fposmod(petal["x"] * size.x + sin(_time * 0.6 + petal["phase"]) * 46.0 - _time * 12.0, size.x)
@@ -163,6 +172,6 @@ func _draw_petals(canvas: Control) -> void:
 		var thin := 0.35 + 0.65 * absf(sin(turn * 1.3))
 		var length: float = petal["size"] * 2.6
 		canvas.draw_set_transform(Vector2(x, y), turn, Vector2(length, length * 0.62 * thin))
-		canvas.draw_circle(Vector2.ZERO, 1.0, Color(PETAL.lightened(0.18 * thin), 0.85))
-		canvas.draw_circle(Vector2(-0.3, -0.2), 0.5, Color(PETAL.lightened(0.35), 0.5))
+		canvas.draw_circle(Vector2.ZERO, 1.0, Color(color.lightened(0.18 * thin), 0.85))
+		canvas.draw_circle(Vector2(-0.3, -0.2), 0.5, Color(color.lightened(0.35), 0.5))
 	canvas.draw_set_transform(Vector2.ZERO)

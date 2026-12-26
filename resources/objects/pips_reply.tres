@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/pips_reply_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"pips_reply"
+display_name = "Pip's Reply"
+description = "A small folded card in blue ink."
+collection_message = "You found Pip's reply!"
+clue_text = "'Thank you, but I am busy on Sunday.' He has gone over the word 'busy' twice."
+hint_text = "A small card is standing on the floor, beside the sack."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

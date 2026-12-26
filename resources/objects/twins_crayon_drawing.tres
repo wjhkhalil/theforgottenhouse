@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/twins_crayon_drawing_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"twins_crayon_drawing"
+display_name = "Crayon Drawing"
+description = "A cheerful picture in wax crayon."
+collection_message = "You found the crayon drawing!"
+clue_text = "The twins drew it. A boy with a stick is holding a basket, and it is piled up to his chin with eggs."
+hint_text = "Doris is sitting on it, in the second nest."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

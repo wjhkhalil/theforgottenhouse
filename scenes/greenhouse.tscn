@@ -1,0 +1,260 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/levels/greenhouse_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/egg_hunt.gd" id="hunt"]
+[ext_resource type="Script" path="res://scripts/sweeping_beam.gd" id="sun"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/greenhouse_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/greenhouse_pot_closed_v1.png" id="greenhouse_pot_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/greenhouse_pot_open_v1.png" id="greenhouse_pot_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/greenhouse_seed_drawer_closed_v1.png" id="greenhouse_seed_drawer_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/greenhouse_seed_drawer_open_v1.png" id="greenhouse_seed_drawer_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_stripes_v1.png" id="egg_stripes"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_dots_v1.png" id="egg_dots"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_flowers_v1.png" id="egg_flowers"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_zigzag_v1.png" id="egg_zigzag"]
+[ext_resource type="Resource" path="res://resources/objects/greenhouse_eggs.tres" id="greenhouse_eggs"]
+[ext_resource type="Resource" path="res://resources/objects/folding_ruler.tres" id="folding_ruler"]
+[ext_resource type="Resource" path="res://resources/objects/jam_sandwich.tres" id="jam_sandwich"]
+[ext_resource type="Resource" path="res://resources/objects/yellow_ribbon.tres" id="yellow_ribbon"]
+[ext_resource type="Resource" path="res://resources/objects/egg_hunt_photograph.tres" id="egg_hunt_photograph"]
+[ext_resource type="Resource" path="res://resources/objects/pips_reply.tres" id="pips_reply"]
+[ext_resource type="Resource" path="res://resources/objects/seed_drawer_key.tres" id="seed_drawer_key"]
+[ext_resource type="Resource" path="res://resources/objects/egg_plan.tres" id="egg_plan"]
+[ext_resource type="Resource" path="res://resources/objects/hen_house_key.tres" id="hen_house_key"]
+
+[node name="Greenhouse" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Flowerpot" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"greenhouse_pot"
+contents = NodePath("../SeedDrawerKey")
+open_title = "The pot tips over..."
+open_message = "There is a little brass key under it."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("greenhouse_pot_closed")
+open_texture = ExtResource("greenhouse_pot_open")
+position = Vector2(888.0, 356.0)
+size = Vector2(161, 164)
+floor_shadow = 0.6
+self_modulate = Color(1, 0.98, 0.95, 1)
+
+[node name="SeedDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents", "required_object") instance=ExtResource("container")]
+container_id = &"greenhouse_seed_drawer"
+contents = NodePath("../EggPlan")
+more_contents = [NodePath("../HenHouseKey")]
+open_title = "The drawer slides open..."
+open_message = "No seeds. Only a plan, and another key."
+required_object = NodePath("../SeedDrawerKey")
+locked_title = "The drawer is locked."
+locked_message = "A green seed drawer with a small brass keyhole. Mr Wren never hides a key very far away."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("greenhouse_seed_drawer_closed")
+open_texture = ExtResource("greenhouse_seed_drawer_open")
+position = Vector2(681.3, 562.7)
+size = Vector2(310, 202)
+floor_shadow = 0.6
+self_modulate = Color(0.72, 0.7, 0.68, 1)
+
+[node name="GreenhouseEggs" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("greenhouse_eggs")
+position = Vector2(640.0, 650.0)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="FoldingRuler" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("folding_ruler")
+position = Vector2(504.5, 349.1)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.92, 0.88, 1)
+
+[node name="JamSandwich" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("jam_sandwich")
+position = Vector2(248.0, 371.3)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="YellowRibbon" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("yellow_ribbon")
+position = Vector2(851.3, 492.2)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="Photograph" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("egg_hunt_photograph")
+position = Vector2(202.9, 468.5)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="PipsReply" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pips_reply")
+position = Vector2(571.1, 568.0)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="SeedDrawerKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("seed_drawer_key")
+position = Vector2(895.7, 362.9)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.92, 0.88, 1)
+
+[node name="EggPlan" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("egg_plan")
+position = Vector2(663.0, 555.0)
+rotation = -0.08
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.8, 0.77, 0.74, 1)
+
+[node name="HenHouseKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("hen_house_key")
+position = Vector2(699.7, 555.0)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.0, 0.95, 0.9, 1)
+
+[node name="EggHunt" type="Node2D" parent="." node_paths=PackedStringArray("basket")]
+script = ExtResource("hunt")
+basket = NodePath("../HiddenObjects/GreenhouseEggs")
+egg_positions = PackedVector2Array(326.1, 580.3, 930.9, 594.1, 1041.9, 584.9)
+egg_rotations = PackedFloat32Array(0.15, 0.25, -0.2)
+egg_patterns = PackedInt32Array(1, 2, 3)
+egg_hues = PackedFloat32Array(0.36, 0.92, 0.2)
+egg_textures = Array[Texture2D]([ExtResource("egg_stripes"), ExtResource("egg_dots"), ExtResource("egg_flowers"), ExtResource("egg_zigzag")])
+egg_height = 27.6
+egg_tint = Color(0.88, 0.86, 0.83, 1)
+egg_message = "Egg %d of %d in the greenhouse."
+done_title = "All three eggs!"
+done_message = "That is every painted egg in the greenhouse."
+
+[node name="Tray1" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(459.33, 341.44, 461.63, 336.84, 466.22, 335.69, 469.28, 334.16, 472.34, 336.84, 473.11, 339.14, 480.77, 339.90, 484.59, 338.37, 488.04, 339.90, 488.42, 336.84, 490.72, 335.31, 493.78, 336.08, 494.93, 339.90, 498.37, 339.14, 501.44, 341.44, 503.73, 344.50, 502.20, 346.03, 507.56, 346.03, 507.18, 359.81, 502.97, 376.65, 497.61, 396.56, 496.08, 400.38, 459.33, 400.38)
+uv = PackedVector2Array(600.0, 446.0, 603.0, 440.0, 609.0, 438.5, 613.0, 436.5, 617.0, 440.0, 618.0, 443.0, 628.0, 444.0, 633.0, 442.0, 637.5, 444.0, 638.0, 440.0, 641.0, 438.0, 645.0, 439.0, 646.5, 444.0, 651.0, 443.0, 655.0, 446.0, 658.0, 450.0, 656.0, 452.0, 663.0, 452.0, 662.5, 470.0, 657.0, 492.0, 650.0, 518.0, 648.0, 523.0, 600.0, 523.0)
+
+[node name="Tray2" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(518.28, 348.33, 522.11, 345.65, 524.40, 345.26, 523.64, 343.73, 519.81, 342.58, 522.87, 340.67, 528.23, 339.90, 530.53, 340.67, 529.00, 337.61, 532.82, 334.55, 535.89, 333.01, 540.48, 336.08, 538.18, 338.37, 545.07, 338.37, 549.67, 339.90, 547.37, 336.84, 551.20, 333.01, 555.02, 332.63, 557.32, 336.84, 558.85, 339.14, 562.68, 336.08, 569.57, 338.37, 569.57, 400.38, 507.56, 400.38, 506.41, 398.09, 506.79, 376.65, 511.39, 363.64)
+uv = PackedVector2Array(677.0, 455.0, 682.0, 451.5, 685.0, 451.0, 684.0, 449.0, 679.0, 447.5, 683.0, 445.0, 690.0, 444.0, 693.0, 445.0, 691.0, 441.0, 696.0, 437.0, 700.0, 435.0, 706.0, 439.0, 703.0, 442.0, 712.0, 442.0, 718.0, 444.0, 715.0, 440.0, 720.0, 435.0, 725.0, 434.5, 728.0, 440.0, 730.0, 443.0, 735.0, 439.0, 744.0, 442.0, 744.0, 523.0, 663.0, 523.0, 661.5, 520.0, 662.0, 492.0, 668.0, 475.0)
+
+[node name="FernPot" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(163.83, 333.78, 168.42, 332.25, 235.79, 332.25, 240.00, 334.55, 239.23, 344.50, 238.09, 346.79, 231.20, 389.67, 226.60, 392.73, 206.70, 395.02, 187.56, 394.26, 176.84, 391.20, 166.89, 347.56, 164.21, 344.50)
+uv = PackedVector2Array(214.0, 436.0, 220.0, 434.0, 308.0, 434.0, 313.5, 437.0, 312.5, 450.0, 311.0, 453.0, 302.0, 509.0, 296.0, 513.0, 270.0, 516.0, 245.0, 515.0, 231.0, 511.0, 218.0, 454.0, 214.5, 450.0)
+
+[node name="ShelfPot2" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(143.54, 458.56, 149.28, 457.03, 196.75, 457.03, 202.49, 458.56, 200.96, 472.34, 199.04, 474.64, 194.07, 519.04, 187.56, 521.72, 160.77, 521.72, 153.88, 519.04, 146.99, 474.64, 144.69, 472.34)
+uv = PackedVector2Array(187.5, 599.0, 195.0, 597.0, 257.0, 597.0, 264.5, 599.0, 262.5, 617.0, 260.0, 620.0, 253.5, 678.0, 245.0, 681.5, 210.0, 681.5, 201.0, 678.0, 192.0, 620.0, 189.0, 617.0)
+
+[node name="ShelfPot3" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(203.64, 458.56, 209.00, 457.03, 257.99, 457.03, 262.97, 458.56, 261.44, 472.34, 259.52, 474.64, 253.78, 519.04, 248.04, 521.72, 220.48, 521.72, 213.97, 519.04, 207.08, 474.64, 205.17, 472.34)
+uv = PackedVector2Array(266.0, 599.0, 273.0, 597.0, 337.0, 597.0, 343.5, 599.0, 341.5, 617.0, 339.0, 620.0, 331.5, 678.0, 324.0, 681.5, 288.0, 681.5, 279.5, 678.0, 270.5, 620.0, 268.0, 617.0)
+
+[node name="Sack" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(528.23, 450.14, 545.07, 454.74, 548.90, 462.39, 546.22, 474.64, 552.73, 488.42, 556.17, 499.14, 554.26, 508.33, 554.64, 520.57, 553.88, 551.20, 557.32, 560.38, 560.38, 574.16, 560.77, 584.11, 567.27, 591.00, 572.63, 597.13, 570.33, 599.43, 551.20, 602.49, 528.23, 604.02)
+uv = PackedVector2Array(690.0, 588.0, 712.0, 594.0, 717.0, 604.0, 713.5, 620.0, 722.0, 638.0, 726.5, 652.0, 724.0, 664.0, 724.5, 680.0, 723.5, 720.0, 728.0, 732.0, 732.0, 750.0, 732.5, 763.0, 741.0, 772.0, 748.0, 780.0, 745.0, 783.0, 720.0, 787.0, 690.0, 789.0)
+
+[node name="CanBody" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(837.51, 500.67, 843.64, 497.61, 857.42, 494.55, 872.73, 492.63, 888.04, 492.25, 907.18, 493.78, 922.49, 496.84, 927.85, 500.67, 926.32, 506.79, 926.32, 528.23, 927.85, 566.51, 927.85, 593.30, 929.38, 598.66, 924.02, 604.78, 911.00, 608.61, 888.04, 610.91, 865.07, 610.14, 845.93, 605.55, 837.51, 599.43, 838.28, 593.30, 838.66, 506.79)
+uv = PackedVector2Array(1094.0, 654.0, 1102.0, 650.0, 1120.0, 646.0, 1140.0, 643.5, 1160.0, 643.0, 1185.0, 645.0, 1205.0, 649.0, 1212.0, 654.0, 1210.0, 662.0, 1210.0, 690.0, 1212.0, 740.0, 1212.0, 775.0, 1214.0, 782.0, 1207.0, 790.0, 1190.0, 795.0, 1160.0, 798.0, 1130.0, 797.0, 1105.0, 791.0, 1094.0, 783.0, 1095.0, 775.0, 1095.5, 662.0)
+
+[node name="CanHandle" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(847.85, 501.44, 848.61, 489.95, 852.06, 476.17, 858.18, 466.22, 866.60, 458.95, 876.56, 454.35, 888.04, 452.44, 899.52, 453.21, 899.52, 457.03, 888.04, 457.03, 878.09, 459.33, 868.90, 463.92, 862.78, 470.81, 857.42, 480.77, 854.74, 489.95, 853.97, 501.44)
+uv = PackedVector2Array(1107.5, 655.0, 1108.5, 640.0, 1113.0, 622.0, 1121.0, 609.0, 1132.0, 599.5, 1145.0, 593.5, 1160.0, 591.0, 1175.0, 592.0, 1175.0, 597.0, 1160.0, 597.0, 1147.0, 600.0, 1135.0, 606.0, 1127.0, 615.0, 1120.0, 628.0, 1116.5, 640.0, 1115.5, 655.0)
+
+[node name="CanHandleBack" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(937.80, 539.71, 933.21, 562.68, 929.00, 581.82, 927.85, 579.52, 928.61, 570.33, 931.67, 547.37, 933.97, 528.23)
+uv = PackedVector2Array(1225.0, 705.0, 1219.0, 735.0, 1213.5, 760.0, 1212.0, 757.0, 1213.0, 745.0, 1217.0, 715.0, 1220.0, 690.0)
+
+[node name="TomatoPot" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(1025.84, 491.48, 1029.67, 487.66, 1041.15, 485.36, 1071.77, 483.83, 1071.77, 601.72, 1052.63, 599.43, 1045.74, 594.83, 1042.30, 581.82, 1037.32, 558.85, 1033.88, 535.89, 1031.20, 514.45, 1027.37, 511.39)
+uv = PackedVector2Array(1340.0, 642.0, 1345.0, 637.0, 1360.0, 634.0, 1400.0, 632.0, 1400.0, 786.0, 1375.0, 783.0, 1366.0, 777.0, 1361.5, 760.0, 1355.0, 730.0, 1350.5, 700.0, 1347.0, 672.0, 1342.0, 668.0)
+
+[node name="ShelfPost" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(329.19, 528.23, 353.68, 528.23, 353.68, 613.97, 329.19, 613.97)
+uv = PackedVector2Array(430.0, 690.0, 462.0, 690.0, 462.0, 802.0, 430.0, 802.0)
+
+[node name="Fern1" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(251.10, 306.22, 264.88, 306.99, 265.65, 307.75, 265.65, 311.58, 267.18, 312.34, 267.18, 313.88, 266.41, 313.88, 267.18, 315.41, 274.83, 312.34, 274.83, 310.05, 274.07, 310.05, 274.83, 306.22, 300.10, 306.22, 300.86, 306.99, 300.86, 309.28, 297.03, 308.52, 297.03, 310.05, 303.16, 312.34, 302.39, 316.17, 305.45, 317.70, 305.45, 320.77, 303.92, 320.77, 303.92, 322.30, 307.75, 323.83, 308.52, 327.66, 310.81, 329.19, 310.81, 333.01, 312.34, 333.78, 312.34, 335.31, 311.58, 335.31, 312.34, 341.44, 313.11, 341.44, 313.88, 346.79, 314.64, 346.79, 314.64, 354.45, 312.34, 354.45, 311.58, 349.86, 310.05, 348.33, 310.05, 346.03, 307.75, 344.50, 307.75, 342.97, 306.22, 341.44, 306.22, 339.14, 305.45, 338.37, 303.16, 339.14, 302.39, 338.37, 303.16, 336.08, 302.39, 335.31, 300.10, 336.08, 297.80, 333.01, 297.80, 330.72, 293.97, 329.95, 293.97, 326.12, 294.74, 326.12, 293.97, 323.83, 292.44, 323.83, 291.67, 326.12, 290.14, 326.89, 290.91, 333.01, 292.44, 333.78, 292.44, 338.37, 293.21, 338.37, 293.21, 346.79, 291.67, 347.56, 290.91, 344.50, 290.14, 344.50, 289.38, 341.44, 287.08, 339.90, 286.32, 336.84, 283.25, 336.08, 282.49, 330.72, 279.43, 330.72, 280.19, 326.12, 276.36, 326.12, 276.36, 323.83, 273.30, 323.06, 271.77, 320.77, 268.71, 320.77, 267.94, 322.30, 271.00, 323.06, 272.54, 324.59, 272.54, 326.12, 275.60, 328.42, 275.60, 329.95, 278.66, 332.25, 277.13, 333.78, 277.13, 335.31, 281.72, 339.14, 280.19, 342.97, 282.49, 343.73, 282.49, 346.03, 280.19, 346.03, 280.19, 347.56, 284.02, 349.86, 284.02, 351.39, 282.49, 352.92, 281.72, 353.68, 284.78, 355.98, 284.78, 357.51, 283.25, 358.28, 284.02, 362.11, 282.49, 363.64, 283.25, 364.40, 282.49, 370.53, 281.72, 370.53, 280.96, 374.35, 279.43, 375.12, 278.66, 374.35, 277.89, 362.11, 274.83, 360.57, 274.83, 355.98, 275.60, 355.22, 274.83, 354.45, 273.30, 354.45, 273.30, 355.22, 271.00, 354.45, 271.00, 352.92, 273.30, 349.86, 271.00, 349.09, 270.24, 347.56, 268.71, 347.56, 267.94, 349.09, 266.41, 348.33, 267.94, 344.50, 268.71, 344.50, 268.71, 342.20, 267.18, 341.44, 266.41, 342.97, 264.88, 342.97, 264.11, 342.20, 264.88, 337.61, 262.58, 336.84, 261.82, 338.37, 260.29, 338.37, 261.05, 333.01, 259.52, 332.25, 258.76, 333.78, 256.46, 333.78, 257.22, 328.42, 254.93, 327.66, 254.16, 325.36, 252.63, 325.36, 251.87, 323.83, 249.57, 323.83, 249.57, 323.06, 246.51, 323.83, 249.57, 327.66, 249.57, 330.72, 248.80, 330.72, 249.57, 335.31, 248.80, 335.31, 248.80, 336.84, 250.33, 338.37, 257.99, 339.90, 257.22, 341.44, 254.16, 341.44, 254.16, 342.97, 257.22, 343.73, 257.22, 345.26, 255.69, 345.26, 255.69, 346.79, 257.22, 347.56, 256.46, 352.92, 255.69, 352.92, 256.46, 356.75, 255.69, 356.75, 255.69, 359.81, 254.93, 359.81, 254.93, 363.64, 252.63, 363.64, 252.63, 362.11, 251.10, 361.34, 251.10, 359.81, 251.87, 359.81, 251.87, 357.51, 250.33, 355.98, 251.10, 352.92, 248.80, 351.39, 248.80, 349.86, 247.27, 350.62, 246.51, 353.68, 244.21, 352.92, 243.44, 345.26, 241.15, 342.97, 241.15, 341.44, 239.62, 340.67, 239.62, 334.55, 237.32, 334.55, 235.02, 332.25, 234.26, 329.19, 231.20, 329.95, 231.20, 326.89, 232.73, 325.36, 229.67, 323.83, 229.67, 315.41, 230.43, 315.41, 229.67, 310.05, 230.43, 309.28, 232.73, 310.05, 234.26, 313.11, 235.79, 313.11, 237.32, 310.81, 239.62, 310.81, 239.62, 311.58, 241.91, 311.58, 243.44, 314.64, 246.51, 314.64, 247.27, 313.11, 249.57, 312.34, 249.57, 308.52, 251.10, 306.99)
+uv = PackedVector2Array(328.0, 400.0, 346.0, 401.0, 347.0, 402.0, 347.0, 407.0, 349.0, 408.0, 349.0, 410.0, 348.0, 410.0, 349.0, 412.0, 359.0, 408.0, 359.0, 405.0, 358.0, 405.0, 359.0, 400.0, 392.0, 400.0, 393.0, 401.0, 393.0, 404.0, 388.0, 403.0, 388.0, 405.0, 396.0, 408.0, 395.0, 413.0, 399.0, 415.0, 399.0, 419.0, 397.0, 419.0, 397.0, 421.0, 402.0, 423.0, 403.0, 428.0, 406.0, 430.0, 406.0, 435.0, 408.0, 436.0, 408.0, 438.0, 407.0, 438.0, 408.0, 446.0, 409.0, 446.0, 410.0, 453.0, 411.0, 453.0, 411.0, 463.0, 408.0, 463.0, 407.0, 457.0, 405.0, 455.0, 405.0, 452.0, 402.0, 450.0, 402.0, 448.0, 400.0, 446.0, 400.0, 443.0, 399.0, 442.0, 396.0, 443.0, 395.0, 442.0, 396.0, 439.0, 395.0, 438.0, 392.0, 439.0, 389.0, 435.0, 389.0, 432.0, 384.0, 431.0, 384.0, 426.0, 385.0, 426.0, 384.0, 423.0, 382.0, 423.0, 381.0, 426.0, 379.0, 427.0, 380.0, 435.0, 382.0, 436.0, 382.0, 442.0, 383.0, 442.0, 383.0, 453.0, 381.0, 454.0, 380.0, 450.0, 379.0, 450.0, 378.0, 446.0, 375.0, 444.0, 374.0, 440.0, 370.0, 439.0, 369.0, 432.0, 365.0, 432.0, 366.0, 426.0, 361.0, 426.0, 361.0, 423.0, 357.0, 422.0, 355.0, 419.0, 351.0, 419.0, 350.0, 421.0, 354.0, 422.0, 356.0, 424.0, 356.0, 426.0, 360.0, 429.0, 360.0, 431.0, 364.0, 434.0, 362.0, 436.0, 362.0, 438.0, 368.0, 443.0, 366.0, 448.0, 369.0, 449.0, 369.0, 452.0, 366.0, 452.0, 366.0, 454.0, 371.0, 457.0, 371.0, 459.0, 369.0, 461.0, 368.0, 462.0, 372.0, 465.0, 372.0, 467.0, 370.0, 468.0, 371.0, 473.0, 369.0, 475.0, 370.0, 476.0, 369.0, 484.0, 368.0, 484.0, 367.0, 489.0, 365.0, 490.0, 364.0, 489.0, 363.0, 473.0, 359.0, 471.0, 359.0, 465.0, 360.0, 464.0, 359.0, 463.0, 357.0, 463.0, 357.0, 464.0, 354.0, 463.0, 354.0, 461.0, 357.0, 457.0, 354.0, 456.0, 353.0, 454.0, 351.0, 454.0, 350.0, 456.0, 348.0, 455.0, 350.0, 450.0, 351.0, 450.0, 351.0, 447.0, 349.0, 446.0, 348.0, 448.0, 346.0, 448.0, 345.0, 447.0, 346.0, 441.0, 343.0, 440.0, 342.0, 442.0, 340.0, 442.0, 341.0, 435.0, 339.0, 434.0, 338.0, 436.0, 335.0, 436.0, 336.0, 429.0, 333.0, 428.0, 332.0, 425.0, 330.0, 425.0, 329.0, 423.0, 326.0, 423.0, 326.0, 422.0, 322.0, 423.0, 326.0, 428.0, 326.0, 432.0, 325.0, 432.0, 326.0, 438.0, 325.0, 438.0, 325.0, 440.0, 327.0, 442.0, 337.0, 444.0, 336.0, 446.0, 332.0, 446.0, 332.0, 448.0, 336.0, 449.0, 336.0, 451.0, 334.0, 451.0, 334.0, 453.0, 336.0, 454.0, 335.0, 461.0, 334.0, 461.0, 335.0, 466.0, 334.0, 466.0, 334.0, 470.0, 333.0, 470.0, 333.0, 475.0, 330.0, 475.0, 330.0, 473.0, 328.0, 472.0, 328.0, 470.0, 329.0, 470.0, 329.0, 467.0, 327.0, 465.0, 328.0, 461.0, 325.0, 459.0, 325.0, 457.0, 323.0, 458.0, 322.0, 462.0, 319.0, 461.0, 318.0, 451.0, 315.0, 448.0, 315.0, 446.0, 313.0, 445.0, 313.0, 437.0, 310.0, 437.0, 307.0, 434.0, 306.0, 430.0, 302.0, 431.0, 302.0, 427.0, 304.0, 425.0, 300.0, 423.0, 300.0, 412.0, 301.0, 412.0, 300.0, 405.0, 301.0, 404.0, 304.0, 405.0, 306.0, 409.0, 308.0, 409.0, 310.0, 406.0, 313.0, 406.0, 313.0, 407.0, 316.0, 407.0, 318.0, 411.0, 322.0, 411.0, 323.0, 409.0, 326.0, 408.0, 326.0, 403.0, 328.0, 401.0)
+
+[node name="Sunlight" type="Node2D" parent="."]
+script = ExtResource("sun")
+beam_objects = [NodePath("../HiddenObjects/JamSandwich"), NodePath("../HiddenObjects/YellowRibbon"), NodePath("../HiddenObjects/Photograph"), NodePath("../HiddenObjects/PipsReply")]
+room_size = Vector2(1280, 720)
+period_seconds = 10.0
+lit_half_width = 270.0
+soft_inner = 170.0
+soft_outer = 360.0
+darkness = 0.42
+beam_color = Color(1, 0.88, 0.55, 0.13)
+dark_modulate = Color(0.4, 0.42, 0.5, 0.35)
+shade_color = Color(0.12, 0.17, 0.27, 1)
+dark_title = "The sun has gone in"
+dark_message = "There is something here, but it is too dim to make out. Wait for the sunlight to cross it."
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

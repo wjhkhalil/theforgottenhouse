@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/empty_straw_nest_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"empty_straw_nest"
+display_name = "Empty Nest"
+description = "A little nest woven out of straw."
+collection_message = "You found the empty nest!"
+clue_text = "He made it out of straw, for an egg. It is too high to reach without standing on something."
+hint_text = "Look up. Something made of straw is sitting in the apple tree."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

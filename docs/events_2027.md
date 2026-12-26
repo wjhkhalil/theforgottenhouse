@@ -9,7 +9,7 @@ Play Console **Promotional Content** card. Submit each card about **2 weeks** be
 | 1 | Dec 24 – Jan 10 | Holiday Special: The Winter House | 5 (already built) | Limited-time event |
 | 2 | Feb 1 – Feb 16 | Valentine's: The Lovers' Letters | 5 | Limited-time event |
 | 3 | Feb 25 – Mar 14 | Nights of the Crescent (Ramadan → Eid, ~Mar 9–10) | 4 (built, not released) | Limited-time event |
-| 4 | Mar 20 – Apr 11 | Easter: The Egg Hunt at Ashworth Gardens (Easter is Mar 28) | 3 | Limited-time event |
+| 4 | Mar 20 – Apr 11 | Easter: The Egg Hunt at Ashworth Gardens (Easter is Mar 28) | 4 (all built) | Limited-time event |
 | 5 | May | House Four launch | full house | Major update |
 | 6 | Jun 15 – Aug 31 | Summer: The Midsummer Fair + The Seaside Hotel (one combined event) | 4–5 | 2–3 cards (4-week limit each) |
 | 7 | Oct 1 – Nov 2 | Halloween: The Haunted Wing ⭐ | 4–5 | Limited-time event |
@@ -21,7 +21,8 @@ Play Console **Promotional Content** card. Submit each card about **2 weeks** be
   secret at Ashworth Manor, until somebody starts tearing up the letters. See `valentines_lovers_letters.md`.
 - **Nights of the Crescent**: night bazaar, rooftop at iftar. Moonlit darkness, with items
   visible only under lanterns. Starts after Valentine's ends, to avoid overlap (Ramadan begins ~Feb 8).
-- **Easter: The Egg Hunt at Ashworth Gardens**: garden, greenhouse, chapel. Eggs hidden in every room.
+- **Easter: The Egg Hunt at Ashworth Gardens**: garden, greenhouse, hen house, chapel. Eggs hidden in every room.
+  See `easter_egg_hunt.md`.
 - **House Four**: the next main house.
 - **Summer (Midsummer Fair + Seaside Hotel)**: a travelling fair sets up on the pier beside the
   Seaside Hotel. Fair grounds, fortune teller's tent, carousel (sweeping like `sweeping_beam.gd`),

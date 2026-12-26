@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/milking_stool_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"milking_stool"
+display_name = "Milking Stool"
+description = "A low wooden stool with three legs."
+collection_message = "You found the milking stool!"
+clue_text = "This is what they stood on. Two pairs of small muddy feet, side by side."
+hint_text = "Something with three legs is standing behind the wheelbarrow."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/chalk_slate_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"chalk_slate"
+display_name = "Chalk Slate"
+description = "A school slate with chalk marks on it."
+collection_message = "You found the chalk slate!"
+clue_text = "Ten done, three to go. Two for the chapel, and a gold one."
+hint_text = "It is in the blue feed bin."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

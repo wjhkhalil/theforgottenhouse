@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/two_primrose_bunches_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"two_primrose_bunches"
+display_name = "Two Bunches of Primroses"
+description = "Two little bunches of primroses, tied with string."
+collection_message = "You found the two bunches of primroses!"
+clue_text = "They are exactly the same size. He has counted, because twins do."
+hint_text = "Something yellow is standing in the stone basin."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

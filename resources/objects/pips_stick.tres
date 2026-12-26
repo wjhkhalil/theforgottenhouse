@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/pips_stick_v1.png" id="tex"]
+[ext_resource type="Texture2D" path="res://assets/objects/pips_stick_icon_v1.png" id="icon"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"pips_stick"
+display_name = "Pip's Stick"
+description = "A child's walking stick with blue tape on it."
+collection_message = "You found Pip's stick!"
+clue_text = "The rubber tip is missing. He left it here, because without the tip it taps."
+hint_text = "Something long is lying on the floor, behind the end of a pew."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("icon")

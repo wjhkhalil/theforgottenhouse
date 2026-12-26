@@ -107,9 +107,9 @@ func _ready() -> void :
 			(effect as TideWater).reach_blocked.connect(_on_reach_blocked)
 		elif effect is BatColony:
 			var bats: = effect as BatColony
-			bats.stirred.connect(_on_bats_stirred)
-			bats.swarm_started.connect(_on_bats_woke)
-			bats.click_blocked.connect(_on_bats_in_the_way)
+			bats.stirred.connect(_on_bats_stirred.bind(bats))
+			bats.swarm_started.connect(_on_bats_woke.bind(bats))
+			bats.click_blocked.connect(_on_bats_in_the_way.bind(bats))
 
 			bats.stirred.connect(_count_wrong_tap)
 			bats.swarm_started.connect(_count_wrong_tap)
@@ -431,18 +431,18 @@ func _on_container_chipped(container: OpenableContainer, hits_left: int) -> void
 	AudioManager.play_sfx("click")
 
 
-func _on_bats_stirred() -> void :
-	notification_popup.show_message("The bats stir...", "Careful! Clicking on empty spots disturbs them. Once more and they'll wake.", 3.0)
+func _on_bats_stirred(bats: BatColony) -> void :
+	notification_popup.show_message(bats.stir_title, bats.stir_message, 3.0)
 	AudioManager.play_sfx("wrong")
 
 
-func _on_bats_woke() -> void :
-	notification_popup.show_message("The bats wake up!", "They swoop all around the loft. Wait for them to settle before you pick anything up.", 3.5)
+func _on_bats_woke(bats: BatColony) -> void :
+	notification_popup.show_message(bats.wake_title, bats.wake_message, 3.5)
 	AudioManager.play_sfx("wrong")
 
 
-func _on_bats_in_the_way() -> void :
-	notification_popup.show_message("The bats are in the way!", "Wait a moment for them to settle back under the beam.", 2.0)
+func _on_bats_in_the_way(bats: BatColony) -> void :
+	notification_popup.show_message(bats.blocked_title, bats.blocked_message, 2.0)
 
 
 

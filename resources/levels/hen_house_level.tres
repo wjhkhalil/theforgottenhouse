@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"hen_house"
+room_name = "The Hen House"
+intro_message = "Four hens are sitting on things that are not eggs. When a hen clucks and stands up, take what is under her before she sits down again. Find the 9 hidden objects. The painted eggs count as one, and there are 2 of them in here."
+hint_cooldown_seconds = 35.0
+hint_area_radius = 160.0
+hint_area_offset = 70.0
+chapter_title = "The Egg Hunt - Part Three Complete"
+chapter_hook = "Across the grass, in the chapel porch, somebody who is busy on Sunday is pouring himself a cup of cocoa."
+final_letter_title = "To the Hens"
+final_letter_text = "Dear hens,
+
+Thank you for budging up. Please do not tell Mr Wren. He will ask you. He asks you everything.
+
+The twins mean it kindly, and that is the trouble. I would rather find one egg that was hard than twelve that had been put out for me.
+
+So I am making it hard. They will be furious. It is going to be the best one ever."
+final_letter_signature = "- A friend"

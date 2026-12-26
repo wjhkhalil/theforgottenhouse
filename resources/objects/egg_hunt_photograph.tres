@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/egg_hunt_photograph_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"egg_hunt_photograph"
+display_name = "Last Year's Photograph"
+description = "A black and white photograph with a bent corner."
+collection_message = "You found last year's photograph!"
+clue_text = "'Egg Hunt, 1969.' All the others are holding up an egg. The boy with the stick holds up an empty basket."
+hint_text = "Something is leaning behind the row of clay pots."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

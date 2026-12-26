@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/leather_brace_strap_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"leather_brace_strap"
+display_name = "Leather Strap"
+description = "A worn leather strap with a buckle."
+collection_message = "You found the leather strap!"
+clue_text = "It is off a leg brace. He stopped here to change it for a new one, and carried on."
+hint_text = "Joan is sitting on it, in the third nest."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

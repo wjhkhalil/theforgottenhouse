@@ -1,0 +1,243 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/levels/hen_house_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/egg_hunt.gd" id="hunt"]
+[ext_resource type="Script" path="res://scripts/bell_board.gd" id="hens"]
+[ext_resource type="Texture2D" path="res://assets/objects/hen_sitting_v1.png" id="hen_sitting"]
+[ext_resource type="Texture2D" path="res://assets/objects/hen_standing_v1.png" id="hen_standing"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/hen_house_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/hen_house_feed_bin_closed_v1.png" id="hen_house_feed_bin_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/hen_house_feed_bin_open_v1.png" id="hen_house_feed_bin_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_stripes_v1.png" id="egg_stripes"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_dots_v1.png" id="egg_dots"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_flowers_v1.png" id="egg_flowers"]
+[ext_resource type="Texture2D" path="res://assets/objects/easter_egg_zigzag_v1.png" id="egg_zigzag"]
+[ext_resource type="Resource" path="res://resources/objects/hen_house_eggs.tres" id="hen_house_eggs"]
+[ext_resource type="Resource" path="res://resources/objects/hen_book.tres" id="hen_book"]
+[ext_resource type="Resource" path="res://resources/objects/twins_crayon_drawing.tres" id="twins_crayon_drawing"]
+[ext_resource type="Resource" path="res://resources/objects/leather_brace_strap.tres" id="leather_brace_strap"]
+[ext_resource type="Resource" path="res://resources/objects/feed_bin_key.tres" id="feed_bin_key"]
+[ext_resource type="Resource" path="res://resources/objects/bag_of_corn.tres" id="bag_of_corn"]
+[ext_resource type="Resource" path="res://resources/objects/pips_basket.tres" id="pips_basket"]
+[ext_resource type="Resource" path="res://resources/objects/chalk_slate.tres" id="chalk_slate"]
+[ext_resource type="Resource" path="res://resources/objects/garden_chapel_key.tres" id="garden_chapel_key"]
+
+[node name="HenHouse" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="FeedBin" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents", "required_object") instance=ExtResource("container")]
+container_id = &"hen_house_feed_bin"
+contents = NodePath("../PipsBasket")
+more_contents = [NodePath("../ChalkSlate")]
+open_title = "The lid creaks open..."
+open_message = "There is no feed in it. Somebody has been keeping their things in here."
+required_object = NodePath("../FeedBinKey")
+locked_title = "The feed bin is locked."
+locked_message = "A blue feed bin with an iron keyhole. One of the hens looks very pleased with herself."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("hen_house_feed_bin_closed")
+open_texture = ExtResource("hen_house_feed_bin_open")
+position = Vector2(797.7, 555.8)
+size = Vector2(344, 478)
+floor_shadow = 0.6
+self_modulate = Color(0.9, 0.86, 0.8, 1)
+
+[node name="HenHouseEggs" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("hen_house_eggs")
+position = Vector2(640.0, 650.0)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="HenBook" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("hen_book")
+position = Vector2(290.9, 436.4)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.88, 0.8, 1)
+
+[node name="CrayonDrawing" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("twins_crayon_drawing")
+position = Vector2(493.8, 436.4)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.88, 0.78, 1)
+
+[node name="LeatherStrap" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("leather_brace_strap")
+position = Vector2(695.9, 437.9)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.05, 0.95, 0.85, 1)
+
+[node name="FeedBinKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("feed_bin_key")
+position = Vector2(901.8, 437.9)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.1, 1.0, 0.9, 1)
+
+[node name="BagOfCorn" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("bag_of_corn")
+position = Vector2(359.8, 543.5)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.92, 0.84, 0.76, 1)
+
+[node name="PipsBasket" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pips_basket")
+position = Vector2(777.8, 523.6)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.9, 0.84, 0.78, 1)
+
+[node name="ChalkSlate" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("chalk_slate")
+position = Vector2(821.4, 533.6)
+rotation = 0.1
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.92, 0.86, 0.8, 1)
+
+[node name="ChapelKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("garden_chapel_key")
+position = Vector2(100.3, 249.6)
+rotation = 0.0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.88, 0.78, 1)
+
+[node name="EggHunt" type="Node2D" parent="." node_paths=PackedStringArray("basket")]
+script = ExtResource("hunt")
+basket = NodePath("../HiddenObjects/HenHouseEggs")
+egg_positions = PackedVector2Array(992.2, 576.5, 552.7, 595.6)
+egg_rotations = PackedFloat32Array(-0.15, 0.2)
+egg_patterns = PackedInt32Array(0, 3)
+egg_hues = PackedFloat32Array(0.5, 0.0)
+egg_textures = Array[Texture2D]([ExtResource("egg_stripes"), ExtResource("egg_dots"), ExtResource("egg_flowers"), ExtResource("egg_zigzag")])
+egg_height = 27.6
+egg_tint = Color(0.92, 0.84, 0.74, 1)
+egg_message = "Egg %d of %d in the hen house."
+done_title = "Both eggs!"
+done_message = "That is every painted egg in the hen house."
+
+[node name="Hens" type="Node2D" parent="."]
+script = ExtResource("hens")
+bell_objects = [NodePath("../HiddenObjects/HenBook"), NodePath("../HiddenObjects/CrayonDrawing"), NodePath("../HiddenObjects/LeatherStrap"), NodePath("../HiddenObjects/FeedBinKey")]
+labels = PackedStringArray("Mabel", "Doris", "Joan", "The Duchess")
+shutter_size = Vector2(162.3, 75.0)
+hen_sitting = ExtResource("hen_sitting")
+hen_standing = ExtResource("hen_standing")
+hen_width = 162.3
+hen_offset = Vector2(0, -22.2)
+hen_tints = PackedColorArray(1, 1, 1, 1, 0.72, 0.66, 0.66, 1, 1.2, 1.12, 0.95, 1, 1.3, 1.34, 1.48, 1)
+open_title = "%s clucks and stands up!"
+open_message = "Quickly, take what is under her before she sits down again."
+shut_title = "%s will not move"
+shut_message = "She is sitting on something. Wait until she stands up."
+open_sound = "cluck"
+
+[node name="LadderRail" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(92.63, 161.53, 97.99, 156.17, 106.41, 154.64, 114.83, 158.47, 117.13, 168.42, 122.49, 195.22, 128.61, 222.01, 133.97, 248.80, 139.33, 275.60, 144.69, 306.22, 117.89, 306.22, 116.36, 294.74, 111.77, 271.77, 107.18, 244.98, 101.82, 218.18, 96.46, 191.39, 92.63, 168.42)
+uv = PackedVector2Array(121.0, 211.0, 128.0, 204.0, 139.0, 202.0, 150.0, 207.0, 153.0, 220.0, 160.0, 255.0, 168.0, 290.0, 175.0, 325.0, 182.0, 360.0, 189.0, 400.0, 154.0, 400.0, 152.0, 385.0, 146.0, 355.0, 140.0, 320.0, 133.0, 285.0, 126.0, 250.0, 121.0, 220.0)
+
+[node name="LadderRung1" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(68.90, 188.33, 107.18, 194.45, 113.30, 198.28, 115.60, 205.17, 112.54, 209.76, 103.35, 211.29, 68.90, 207.46)
+uv = PackedVector2Array(90.0, 246.0, 140.0, 254.0, 148.0, 259.0, 151.0, 268.0, 147.0, 274.0, 135.0, 276.0, 90.0, 271.0)
+
+[node name="LadderRung2" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(68.90, 271.77, 99.52, 274.83, 126.32, 276.36, 130.14, 281.72, 130.91, 287.85, 126.32, 290.91, 114.83, 291.67, 84.21, 290.91, 68.90, 290.14)
+uv = PackedVector2Array(90.0, 355.0, 130.0, 359.0, 165.0, 361.0, 170.0, 368.0, 171.0, 376.0, 165.0, 380.0, 150.0, 381.0, 110.0, 380.0, 90.0, 379.0)
+
+[node name="Trough" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(306.22, 540.86, 535.89, 540.86, 551.20, 543.54, 558.85, 547.37, 560.38, 552.73, 561.53, 558.85, 558.85, 563.44, 554.64, 566.51, 554.26, 577.99, 552.73, 589.47, 551.20, 600.96, 548.90, 616.27, 547.37, 622.39, 539.71, 626.22, 528.23, 628.52, 505.26, 630.05, 306.22, 630.05)
+uv = PackedVector2Array(400.0, 706.5, 700.0, 706.5, 720.0, 710.0, 730.0, 715.0, 732.0, 722.0, 733.5, 730.0, 730.0, 736.0, 724.5, 740.0, 724.0, 755.0, 722.0, 770.0, 720.0, 785.0, 717.0, 805.0, 715.0, 813.0, 705.0, 818.0, 690.0, 821.0, 660.0, 823.0, 400.0, 823.0)
+
+[node name="Bale" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(998.28, 528.23, 996.75, 547.37, 995.22, 566.51, 995.98, 581.82, 998.28, 597.13, 995.22, 604.78, 1018.18, 612.44, 1018.18, 528.23)
+uv = PackedVector2Array(1304.0, 690.0, 1302.0, 715.0, 1300.0, 740.0, 1301.0, 760.0, 1304.0, 780.0, 1300.0, 790.0, 1330.0, 800.0, 1330.0, 690.0)
+
+[node name="BaleStraw1" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(992.15, 558.85, 995.22, 559.62, 992.15, 572.63, 986.79, 581.82, 984.50, 581.05, 989.86, 568.04)
+uv = PackedVector2Array(1296.0, 730.0, 1300.0, 731.0, 1296.0, 748.0, 1289.0, 760.0, 1286.0, 759.0, 1293.0, 742.0)
+
+[node name="BaleStraw2" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(994.45, 574.16, 996.75, 574.93, 994.45, 584.88, 989.86, 594.07, 989.09, 592.54, 992.15, 583.35)
+uv = PackedVector2Array(1299.0, 750.0, 1302.0, 751.0, 1299.0, 764.0, 1293.0, 776.0, 1292.0, 774.0, 1296.0, 762.0)
+
+[node name="Straw1" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(205.17, 451.67, 211.29, 445.55, 217.42, 449.38, 223.54, 447.08, 229.67, 450.91, 235.79, 446.32, 241.91, 450.14, 248.04, 447.85, 254.16, 451.67, 260.29, 445.55, 266.41, 449.38, 272.54, 447.08, 278.66, 450.91, 284.78, 446.32, 290.91, 450.14, 297.03, 447.85, 303.16, 451.67, 309.28, 445.55, 315.41, 449.38, 321.53, 447.08, 327.66, 450.91, 333.78, 446.32, 339.90, 450.14, 346.03, 447.85, 352.15, 451.67, 358.28, 445.55, 364.40, 449.38, 370.53, 447.08, 376.65, 450.91, 376.65, 458.56, 205.17, 458.56)
+uv = PackedVector2Array(268.0, 590.0, 276.0, 582.0, 284.0, 587.0, 292.0, 584.0, 300.0, 589.0, 308.0, 583.0, 316.0, 588.0, 324.0, 585.0, 332.0, 590.0, 340.0, 582.0, 348.0, 587.0, 356.0, 584.0, 364.0, 589.0, 372.0, 583.0, 380.0, 588.0, 388.0, 585.0, 396.0, 590.0, 404.0, 582.0, 412.0, 587.0, 420.0, 584.0, 428.0, 589.0, 436.0, 583.0, 444.0, 588.0, 452.0, 585.0, 460.0, 590.0, 468.0, 582.0, 476.0, 587.0, 484.0, 584.0, 492.0, 589.0, 492.0, 599.0, 268.0, 599.0)
+
+[node name="Straw2" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(408.04, 447.08, 414.16, 450.91, 420.29, 446.32, 426.41, 450.14, 432.54, 447.85, 438.66, 451.67, 444.78, 445.55, 450.91, 449.38, 457.03, 447.08, 463.16, 450.91, 469.28, 446.32, 475.41, 450.14, 481.53, 447.85, 487.66, 451.67, 493.78, 445.55, 499.90, 449.38, 506.03, 447.08, 512.15, 450.91, 518.28, 446.32, 524.40, 450.14, 530.53, 447.85, 536.65, 451.67, 542.78, 445.55, 548.90, 449.38, 555.02, 447.08, 561.15, 450.91, 567.27, 446.32, 573.40, 450.14, 579.52, 447.85, 579.52, 458.56, 408.04, 458.56)
+uv = PackedVector2Array(533.0, 584.0, 541.0, 589.0, 549.0, 583.0, 557.0, 588.0, 565.0, 585.0, 573.0, 590.0, 581.0, 582.0, 589.0, 587.0, 597.0, 584.0, 605.0, 589.0, 613.0, 583.0, 621.0, 588.0, 629.0, 585.0, 637.0, 590.0, 645.0, 582.0, 653.0, 587.0, 661.0, 584.0, 669.0, 589.0, 677.0, 583.0, 685.0, 588.0, 693.0, 585.0, 701.0, 590.0, 709.0, 582.0, 717.0, 587.0, 725.0, 584.0, 733.0, 589.0, 741.0, 583.0, 749.0, 588.0, 757.0, 585.0, 757.0, 599.0, 533.0, 599.0)
+
+[node name="Straw3" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(610.14, 450.14, 616.27, 447.85, 622.39, 451.67, 628.52, 445.55, 634.64, 449.38, 640.77, 447.08, 646.89, 450.91, 653.01, 446.32, 659.14, 450.14, 665.26, 447.85, 671.39, 451.67, 677.51, 445.55, 683.64, 449.38, 689.76, 447.08, 695.89, 450.91, 702.01, 446.32, 708.13, 450.14, 714.26, 447.85, 720.38, 451.67, 726.51, 445.55, 732.63, 449.38, 738.76, 447.08, 744.88, 450.91, 751.00, 446.32, 757.13, 450.14, 763.25, 447.85, 769.38, 451.67, 775.50, 445.55, 781.63, 449.38, 781.63, 458.56, 610.14, 458.56)
+uv = PackedVector2Array(797.0, 588.0, 805.0, 585.0, 813.0, 590.0, 821.0, 582.0, 829.0, 587.0, 837.0, 584.0, 845.0, 589.0, 853.0, 583.0, 861.0, 588.0, 869.0, 585.0, 877.0, 590.0, 885.0, 582.0, 893.0, 587.0, 901.0, 584.0, 909.0, 589.0, 917.0, 583.0, 925.0, 588.0, 933.0, 585.0, 941.0, 590.0, 949.0, 582.0, 957.0, 587.0, 965.0, 584.0, 973.0, 589.0, 981.0, 583.0, 989.0, 588.0, 997.0, 585.0, 1005.0, 590.0, 1013.0, 582.0, 1021.0, 587.0, 1021.0, 599.0, 797.0, 599.0)
+
+[node name="Straw4" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(813.78, 445.55, 819.90, 449.38, 826.03, 447.08, 832.15, 450.91, 838.28, 446.32, 844.40, 450.14, 850.53, 447.85, 856.65, 451.67, 862.78, 445.55, 868.90, 449.38, 875.02, 447.08, 881.15, 450.91, 887.27, 446.32, 893.40, 450.14, 899.52, 447.85, 905.65, 451.67, 911.77, 445.55, 917.89, 449.38, 924.02, 447.08, 930.14, 450.91, 936.27, 446.32, 942.39, 450.14, 948.52, 447.85, 954.64, 451.67, 960.77, 445.55, 966.89, 449.38, 973.01, 447.08, 979.14, 450.91, 985.26, 446.32, 985.26, 458.56, 813.78, 458.56)
+uv = PackedVector2Array(1063.0, 582.0, 1071.0, 587.0, 1079.0, 584.0, 1087.0, 589.0, 1095.0, 583.0, 1103.0, 588.0, 1111.0, 585.0, 1119.0, 590.0, 1127.0, 582.0, 1135.0, 587.0, 1143.0, 584.0, 1151.0, 589.0, 1159.0, 583.0, 1167.0, 588.0, 1175.0, 585.0, 1183.0, 590.0, 1191.0, 582.0, 1199.0, 587.0, 1207.0, 584.0, 1215.0, 589.0, 1223.0, 583.0, 1231.0, 588.0, 1239.0, 585.0, 1247.0, 590.0, 1255.0, 582.0, 1263.0, 587.0, 1271.0, 584.0, 1279.0, 589.0, 1287.0, 583.0, 1287.0, 599.0, 1063.0, 599.0)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

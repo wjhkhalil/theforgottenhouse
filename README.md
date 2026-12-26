@@ -55,6 +55,8 @@ Small houses with their own menu button. They never change the normal houses. Al
 * **The Lovers' Letters** (Valentine's, Feb 1 to Feb 16): 5 rooms. Story: `docs/valentines_lovers_letters.md`.
 * **Nights of the Crescent** (Ramadan and Eid, Feb 25 to Mar 14): all 4 rooms built, not released yet. Story: `docs/crescent_nights.md`.
   Test it with `res://tests/crescent_test.tscn`.
+* **The Egg Hunt at Ashworth Gardens** (Easter, Mar 20 to Apr 11): 4 rooms, all built. Story: `docs/easter_egg_hunt.md`.
+  Test it with `res://tests/easter_test.tscn`.
 
 To try an event outside its dates, write its id in `PREVIEW_EVENT` in that file (for example
 `"lovers_letters"`) and press F5 in Godot. The exported game always follows the real dates.

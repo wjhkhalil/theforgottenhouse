@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/painted_eggs_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"garden_chapel_eggs"
+display_name = "Painted Eggs (2)"
+description = "Two hand-painted Easter eggs."
+collection_message = "You found both painted eggs!"
+clue_text = "You only see them if you sit on the floor."
+hint_text = "A painted egg is peeping out from behind something, close to the floor."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

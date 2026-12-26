@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"garden_chapel"
+room_name = "The Garden Chapel"
+intro_message = "Doves are asleep in the roof. Search gently: careless clicks wake them, and nothing can be picked up while they fly. Find the 9 hidden objects, and open Mr Wren's prize box. The painted eggs count as one, and there are 2 of them in here."
+hint_cooldown_seconds = 45.0
+hint_area_radius = 180.0
+hint_area_offset = 80.0
+victory_delay_seconds = 9.0
+chapter_title = "The Egg Hunt - Complete"
+chapter_hook = "'You put them all where I could reach,' says Pip. 'It was far too easy. So I fixed it.' The twins look at each other. 'Will you fix it next year as well?' says Mara."
+final_letter_title = "One Year Later"
+final_letter_text = "Dear friend,
+
+The twins said sorry for making it easy. I said sorry for making it impossible. Mr Wren said that he was sorry he had ever bought the paint.
+
+I never wanted the eggs to be lower. I wanted somebody to ask me to play.
+
+So this year I hid them. You would be surprised what people do not look under.
+
+They found all twelve, and the gold one, and they have gone in to tea very pleased with themselves.
+
+I have not told them about the fourteenth."
+final_letter_signature = "- Pip Marlow, Head Hider"
