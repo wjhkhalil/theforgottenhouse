@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/crescent_punch_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"crescent_punch"
+display_name = "Crescent Punch"
+description = "A steel punch that stamps a crescent."
+collection_message = "You found the crescent punch!"
+clue_text = "It fits the mark on the unlit lantern exactly. So the lanterns are his."
+hint_text = "There are two punches on the bench. The one with the crescent is behind the iron vice."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/rhyme_book_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"rhyme_book"
+display_name = "Book of Rhymes"
+description = "A home-made book in a flowered cover."
+collection_message = "You found the book of rhymes!"
+clue_text = "'Look where the bread sleeps.' She has made up riddles since she was small."
+hint_text = "The best place to hide a book is behind other books."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

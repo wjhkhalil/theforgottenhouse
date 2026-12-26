@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/walking_stick_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"walking_stick"
+display_name = "Walking Stick"
+description = "A new stick, still in its paper."
+collection_message = "You found the walking stick!"
+clue_text = "New, and still in its paper. He has not wanted anyone to see it."
+hint_text = "Something thin leans on the wall, behind the big clay water tank."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/last_letter_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"last_letter"
+display_name = "The Last Letter"
+description = "A letter, torn in four and carefully mended."
+collection_message = "The last letter is mended!"
+clue_text = "'Clara, marry me. If the answer is no, take the train. If it is yes, be in the glasshouse at dawn.'"
+hint_text = "A piece of the last letter is lying near here."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

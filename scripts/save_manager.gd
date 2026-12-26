@@ -57,7 +57,7 @@ const CHAPTERS: Array[Dictionary] = [
 
 func get_house(chapter_id: String) -> Dictionary:
 	if HolidayEvent.has_chapter(chapter_id):
-		return HolidayEvent.HOUSE
+		return HolidayEvent.get_house(chapter_id)
 	for chapter in CHAPTERS:
 		if chapter["id"] == chapter_id:
 			for house in HOUSES:
@@ -209,20 +209,22 @@ func remember_holiday_room(chapter_id: String) -> void :
 
 
 
-## The Holiday Special room to open: the one the player was last in. Without
+## The room of the current event to open: the one the player was last in. Without
 ## one: a half-played room, then the first one not finished yet, then the first
 ## room again (to replay) when they are all finished.
 func get_holiday_chapter() -> Dictionary:
-	var index: = HolidayEvent.get_index(_holiday_room)
-	if index >= 0:
-		return HolidayEvent.CHAPTERS[index]
-	for chapter in HolidayEvent.CHAPTERS:
+	var chapters: = HolidayEvent.get_chapters()
+	# The last room may belong to an earlier event: then it is not in this list.
+	for chapter: Dictionary in chapters:
+		if chapter["id"] == _holiday_room:
+			return chapter
+	for chapter: Dictionary in chapters:
 		if _room_progress.has(chapter["id"]):
 			return chapter
-	for chapter in HolidayEvent.CHAPTERS:
+	for chapter: Dictionary in chapters:
 		if not is_chapter_completed(chapter["id"]):
 			return chapter
-	return HolidayEvent.CHAPTERS[0]
+	return chapters[0] if not chapters.is_empty() else {}
 
 
 func get_next_chapter(chapter_id: String) -> Dictionary:
@@ -395,7 +397,7 @@ func load_level_data(chapter_id: String) -> LevelData:
 
 func get_journal_entries() -> Array[Dictionary]:
 	var entries: Array[Dictionary] = []
-	for chapter in CHAPTERS + HolidayEvent.CHAPTERS:
+	for chapter: Dictionary in Array(CHAPTERS) + HolidayEvent.get_all_chapters():
 		var chapter_id: String = chapter["id"]
 		var completed: = is_chapter_completed(chapter_id)
 		var clues: = get_clues(chapter_id)

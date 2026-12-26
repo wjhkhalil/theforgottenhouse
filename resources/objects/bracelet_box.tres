@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/bracelet_box_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"bracelet_box"
+display_name = "Bano's Bracelet Box"
+description = "A painted box, full of bangles."
+collection_message = "You found Bano's bracelet box!"
+clue_text = "All her bangles are in it. She takes them off when she does not want to be heard."
+hint_text = "The last oil jar on the shelf is not standing there alone."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

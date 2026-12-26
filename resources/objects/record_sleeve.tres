@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/record_sleeve_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"record_sleeve"
+display_name = "Empty Record Sleeve"
+description = "A paper sleeve with no record in it."
+collection_message = "You found an empty record sleeve!"
+clue_text = "'The Lake Song.' He left the record where she would find it."
+hint_text = "Look on the wall shelf, to the right of the doors."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/list_of_doors_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"list_of_doors"
+display_name = "List of Doors"
+description = "Eleven small doors, drawn with care."
+collection_message = "You found the list of doors!"
+clue_text = "Eleven doors are drawn here, and there is an empty place for one more. He has left out his own."
+hint_text = "It is in the trunk under the rope bed. Count the doors of the lane, then the nights."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

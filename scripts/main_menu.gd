@@ -74,11 +74,16 @@ func _unhandled_input(event: InputEvent) -> void :
 
 
 
-## While the Holiday Special is on: the snowy house, its title on the snow, the
-## big red button, and the normal buttons in one row along the bottom.
+## While an event is on: its picture and title (see holiday_event.gd), the big
+## red button, and the normal buttons in one row along the bottom.
 func _show_holiday_look() -> void :
 	$Background.hide()
 	$Overlay.hide()
+	var event: = HolidayEvent.get_current()
+	%HolidayBackdrop.look = event["look"]
+	$Center/HolidayLayout/TopRow/TextBox/Title.text = event["menu_title"]
+	$Center/HolidayLayout/TopRow/TextBox/Description.text = event["menu_text"]
+	_holiday_button.text = event["enter_text"]
 	%HolidayBackdrop.show()
 	_menu_row.hide()
 	%HolidayLayout.show()
@@ -93,9 +98,9 @@ func _show_holiday_look() -> void :
 	var room: = SaveManager.get_holiday_chapter()
 	var number: = HolidayEvent.get_index(room["id"]) + 1
 	if number > 1 or not SaveManager.get_room_progress(room["id"])["collected"].is_empty():
-		_holiday_button.text = "Return to the Winter House\nRoom %d of %d" % [number, HolidayEvent.CHAPTERS.size()]
+		_holiday_button.text = "%s\nRoom %d of %d" % [event["return_text"], number, HolidayEvent.get_chapters().size()]
 		_holiday_button.add_theme_font_size_override("font_size", 19)
-	%HolidayDates.text = "Holiday Special, until %s" % HolidayEvent.get_end_text()
+	%HolidayDates.text = "%s, until %s" % [event["label"], HolidayEvent.get_end_text()]
 
 	# The button row takes the bottom corner, so the version goes to the top one.
 	var version: Label = %VersionLabel

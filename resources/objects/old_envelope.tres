@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/old_envelope_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"old_envelope"
+display_name = "Old Envelope"
+description = "An empty envelope, soft from being held."
+collection_message = "You found the old envelope!"
+clue_text = "'Miss C. Ashworth, 1938.' It is empty. On the back: 'Father says it was nothing. What did it say?'"
+hint_text = "It is locked in her writing desk. The code is a day and a month."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

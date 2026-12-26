@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/page_of_days_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"page_of_days"
+display_name = "Page of Days"
+description = "A page covered in pencil marks."
+collection_message = "You found the page of days!"
+clue_text = "One pencil mark for each evening with no letter. She has filled the whole page."
+hint_text = "The wind keeps moving it. Watch where the loose papers land."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

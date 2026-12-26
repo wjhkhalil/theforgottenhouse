@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"henrys_room"
+room_name = "Henry's Room"
+intro_message = "Henry's father walks the corridor at night. When his lamp shines in through the door, keep still and click nothing. Find the 9 hidden objects."
+hint_cooldown_seconds = 40.0
+hint_area_radius = 170.0
+hint_area_offset = 81.0
+chapter_title = "The Lovers' Letters - Part Four Complete"
+chapter_hook = "At the end of the corridor there is candlelight under a door. Someone is sitting up late at a writing desk."
+final_letter_title = "To Clara, Not Sent"
+final_letter_text = "Clara,
+
+Seven letters, and the tin is always empty. So you are taking them, and you will not answer.
+
+I asked Constance what I should do. She was very kind. She said that some people simply stop, and that I must not make a fool of myself.
+
+She was crying when she said it. I cannot think why."
+final_letter_signature = "- H."

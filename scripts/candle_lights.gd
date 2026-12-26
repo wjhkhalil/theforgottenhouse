@@ -42,6 +42,22 @@ enum Kind{ALTAR, SCONCE, PULPIT, STAND}
 
 @export var full_messages: int = 3
 
+## How dark it stays after the room is complete (0 = fully light).
+@export_range(0.0, 1.0) var final_darkness: float = 0.0
+
+@export_group("Lanterns")
+## With a picture here, lanterns are drawn in place of candles.
+@export var lantern_texture: Texture2D
+@export var lantern_height: float = 62.0
+## Where the flame is, from the top (0) to the bottom (1) of the picture.
+@export_range(0.0, 1.0) var lantern_flame: float = 0.72
+
+@export_group("Messages")
+@export var draught_title: String = "A draught!"
+@export var draught_first: String = "A candle has blown out. Click it to light it again."
+@export var draught_again: String = "Another candle goes out."
+@export var dark_message: String = "Light a candle nearby first."
+
 const CLICK_SIZE: = Vector2(34, 56)
 const MAX_CANDLES: = 8
 const DARK_MESSAGE_SECONDS: = 2.5
@@ -129,7 +145,7 @@ func fade_out() -> void :
 	for node in _blockable_nodes():
 		node.call("set_reachable", true)
 	create_tween().tween_method( func(value: float) -> void : _material.set_shader_parameter("darkness", value), 
-		darkness, 0.0, 1.5)
+		darkness, final_darkness, 1.5)
 
 
 
@@ -213,9 +229,9 @@ func _blow_random_candle() -> void :
 	_gust_time = _time
 	_draught_count += 1
 	if _draught_count <= full_messages:
-		notice.emit("A draught!", "A candle has blown out. Click it to light it again.", false)
+		notice.emit(draught_title, draught_first, false)
 	else:
-		notice.emit("A draught!", "Another candle goes out.", false)
+		notice.emit(draught_title, draught_again, false)
 	_update_reach()
 
 
@@ -286,7 +302,7 @@ func _make_candle_area(index: int) -> Area2D:
 	area.position = _click_centre(index)
 	area.input_pickable = false
 	var shape: = RectangleShape2D.new()
-	shape.size = CLICK_SIZE
+	shape.size = CLICK_SIZE if lantern_texture == null else Vector2(lantern_height * 0.7, lantern_height)
 	var collision: = CollisionShape2D.new()
 	collision.shape = shape
 	area.add_child(collision)
@@ -390,7 +406,7 @@ func _on_dark_click(_viewport: Node, event: InputEvent, _shape_index: int) -> vo
 		if node.global_position.distance_to(world) < 55.0:
 			if _time - _last_dark_message > DARK_MESSAGE_SECONDS:
 				_last_dark_message = _time
-				notice.emit("Too dark to see", "Light a candle nearby first.", true)
+				notice.emit("Too dark to see", dark_message, true)
 			return
 
 
@@ -408,8 +424,11 @@ func _draw() -> void :
 	for i in range(candle_count()):
 
 		var shade: = lerpf(0.42, 1.0, _strength[i])
-		_draw_holder(i, shade)
-		_draw_wax(positions[i], shade)
+		if lantern_texture != null:
+			_draw_lantern(positions[i], shade)
+		else:
+			_draw_holder(i, shade)
+			_draw_wax(positions[i], shade)
 		if _lit[i]:
 			_draw_flame(i)
 		else:
@@ -421,6 +440,13 @@ func _fade_progress() -> float:
 	if not _faded:
 		return 0.0
 	return 1.0 - float(_material.get_shader_parameter("darkness")) / maxf(darkness, 0.01)
+
+
+
+func _draw_lantern(flame: Vector2, shade: float) -> void :
+	var picture: = lantern_texture.get_size() * (lantern_height / lantern_texture.get_height())
+	draw_texture_rect(lantern_texture, Rect2(flame - Vector2(picture.x / 2.0, picture.y * lantern_flame), picture), false,
+		_tone(Color(1.0, 0.9, 0.78), shade))
 
 
 

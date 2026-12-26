@@ -7,8 +7,8 @@ Play Console **Promotional Content** card. Submit each card about **2 weeks** be
 | # | Dates | Event | Rooms | Store card |
 |---|---|---|---|---|
 | 1 | Dec 24 – Jan 10 | Holiday Special: The Winter House | 5 (already built) | Limited-time event |
-| 2 | Feb 1 – Feb 16 | Valentine's: The Lovers' Letters | 3 | Limited-time event |
-| 3 | Feb 17 – Mar 14 | Nights of the Crescent (Ramadan → Eid, ~Mar 9–10) | 3–4 | Limited-time event |
+| 2 | Feb 1 – Feb 16 | Valentine's: The Lovers' Letters | 5 | Limited-time event |
+| 3 | Feb 25 – Mar 14 | Nights of the Crescent (Ramadan → Eid, ~Mar 9–10) | 4 (built, not released) | Limited-time event |
 | 4 | Mar 20 – Apr 11 | Easter: The Egg Hunt at Ashworth Gardens (Easter is Mar 28) | 3 | Limited-time event |
 | 5 | May | House Four launch | full house | Major update |
 | 6 | Jun 15 – Aug 31 | Summer: The Midsummer Fair + The Seaside Hotel (one combined event) | 4–5 | 2–3 cards (4-week limit each) |
@@ -17,8 +17,8 @@ Play Console **Promotional Content** card. Submit each card about **2 weeks** be
 
 ## Event notes
 
-- **Valentine's: The Lovers' Letters**: the Ashworth sisters' secret romance. Rose garden,
-  conservatory, writing desk. Letters torn into pieces (`torn_pieces.gd`), riddle clues.
+- **Valentine's: The Lovers' Letters**: **built, 5 rooms.** Two young people write to each other in
+  secret at Ashworth Manor, until somebody starts tearing up the letters. See `valentines_lovers_letters.md`.
 - **Nights of the Crescent**: night bazaar, rooftop at iftar. Moonlit darkness, with items
   visible only under lanterns. Starts after Valentine's ends, to avoid overlap (Ramadan begins ~Feb 8).
 - **Easter: The Egg Hunt at Ashworth Gardens**: garden, greenhouse, chapel. Eggs hidden in every room.

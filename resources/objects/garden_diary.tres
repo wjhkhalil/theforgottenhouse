@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/garden_diary_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"garden_diary"
+display_name = "Garden Diary"
+description = "The head gardener's notebook."
+collection_message = "You found the garden diary!"
+clue_text = "'20 January. My Clara goes out to the sundial every evening, and comes back with nothing.'"
+hint_text = "The gardener keeps it under his wooden bench, behind the leg."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

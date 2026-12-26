@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/thick_spectacles_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"thick_spectacles"
+display_name = "Thick Spectacles"
+description = "Spectacles with very thick lenses."
+collection_message = "You found the thick spectacles!"
+clue_text = "The third new pair since autumn. There is dust on them. They did not help."
+hint_text = "The strong pair has a dark frame. Look at the end of the shelf, past the last oil tin."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

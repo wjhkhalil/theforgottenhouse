@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/torn_corner_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"torn_corner"
+display_name = "Torn Corner"
+description = "A corner torn from a letter."
+collection_message = "You found the torn corner!"
+clue_text = "Henry's writing: '...why do you not answer me?' So he was writing too."
+hint_text = "It is on the floor, in the shadow under the long table."
+riddle_text = "Too small to say goodbye"
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

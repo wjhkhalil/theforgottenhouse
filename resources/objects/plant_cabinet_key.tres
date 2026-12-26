@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/plant_cabinet_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"plant_cabinet_key"
+display_name = "Cabinet Key"
+description = "A brass key with a green label."
+collection_message = "You found the cabinet key!"
+clue_text = "There is earth on it. Someone buried it so that a gift would stay a secret."
+hint_text = "Something was planted that will never grow. Look in the flowerpot."
+riddle_text = "Planted, but never grows"
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

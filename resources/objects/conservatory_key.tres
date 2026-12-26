@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/conservatory_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"conservatory_key"
+display_name = "Conservatory Key"
+description = "A green key shaped like a leaf."
+collection_message = "You found the conservatory key!"
+clue_text = "The label is in rhyme: 'Where summer lives when winter's here.'"
+hint_text = "It is in her suitcase. The key is hidden with something sweet."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"night_bazaar"
+room_name = "The Night Bazaar"
+intro_message = "The stalls have closed for the night, and Lantern Lane has no lantern. Zoya has lent you hers. Move it about to see, and find the 8 hidden objects."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 140.0
+hint_area_offset = 60.0
+chapter_title = "Nights of the Crescent - Part One Complete"
+chapter_hook = "At the end of the lane, the lantern maker's door is not locked. His bench is still warm."
+final_letter_title = "Pinned to the Sweet Stall"
+final_letter_text = "To the Night Neighbour,
+
+It is the 29th night and you have not come. Are you ill? Are you cross with us?
+
+Grandmother says not to worry, but she has looked out of the window six times.
+
+I am not trying to catch you. I only want to know that you are all right."
+final_letter_signature = "- Zoya, door one"

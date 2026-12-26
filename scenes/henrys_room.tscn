@@ -1,0 +1,202 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Resource" path="res://resources/levels/henrys_room_level.tres" id="level"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Script" path="res://scripts/patrol_lantern.gd" id="fx_PatrolLantern"]
+[ext_resource type="Resource" path="res://resources/objects/crumpled_drafts.tres" id="crumpled_drafts"]
+[ext_resource type="Resource" path="res://resources/objects/fathers_order.tres" id="fathers_order"]
+[ext_resource type="Resource" path="res://resources/objects/henrys_bank_book.tres" id="henrys_bank_book"]
+[ext_resource type="Resource" path="res://resources/objects/record_sleeve.tres" id="record_sleeve"]
+[ext_resource type="Resource" path="res://resources/objects/frosty_boots.tres" id="frosty_boots"]
+[ext_resource type="Resource" path="res://resources/objects/jewellers_receipt.tres" id="jewellers_receipt"]
+[ext_resource type="Resource" path="res://resources/objects/henrys_drawer_key.tres" id="henrys_drawer_key"]
+[ext_resource type="Resource" path="res://resources/objects/ashworth_siblings_photo.tres" id="ashworth_siblings_photo"]
+[ext_resource type="Resource" path="res://resources/objects/writing_room_key.tres" id="writing_room_key"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/henrys_room_background_v1.png" id="bg"]
+[ext_resource type="Texture2D" path="res://assets/objects/henrys_room_coat_closed_v1.png" id="henrys_coat_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/henrys_room_coat_open_v1.png" id="henrys_coat_o"]
+[ext_resource type="Texture2D" path="res://assets/objects/henrys_room_drawer_closed_v1.png" id="henrys_drawer_c"]
+[ext_resource type="Texture2D" path="res://assets/objects/henrys_room_drawer_open_v1.png" id="henrys_drawer_o"]
+
+[node name="HenrysRoom" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="HenrysCoat" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents") instance=ExtResource("container")]
+container_id = &"henrys_coat"
+contents = NodePath("../JewellersReceipt")
+more_contents = [NodePath("../HenrysDrawerKey")]
+open_title = "You lift the flap of the pocket..."
+open_message = "It is a tweed jacket that smells of roses and cold air."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("henrys_coat_c")
+open_texture = ExtResource("henrys_coat_o")
+position = Vector2(443, 188)
+size = Vector2(229, 325)
+floor_shadow = 0.0
+self_modulate = Color(0.62, 0.6, 0.7, 1)
+
+[node name="JewellersReceipt" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("jewellers_receipt")
+position = Vector2(458, 190)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.68, 0.7, 0.84, 1)
+
+[node name="HenrysDrawerKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("henrys_drawer_key")
+position = Vector2(467, 195)
+rotation = 1.45
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.92, 0.95, 1)
+
+[node name="HenrysDrawer" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents", "required_object") instance=ExtResource("container")]
+container_id = &"henrys_drawer"
+contents = NodePath("../AshworthSiblingsPhoto")
+more_contents = [NodePath("../WritingRoomKey")]
+open_title = "The drawer slides open..."
+open_message = "He keeps his oldest things in here."
+required_object = NodePath("../HenrysDrawerKey")
+locked_title = "The drawer is locked."
+locked_message = "The keyhole is small and dark. Henry must carry the key with him."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("henrys_drawer_c")
+open_texture = ExtResource("henrys_drawer_o")
+position = Vector2(268, 378)
+size = Vector2(250, 113)
+floor_shadow = 0.8
+self_modulate = Color(0.62, 0.62, 0.74, 1)
+
+[node name="AshworthSiblingsPhoto" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("ashworth_siblings_photo")
+position = Vector2(250, 371)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.68, 0.7, 0.84, 1)
+
+[node name="WritingRoomKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("writing_room_key")
+position = Vector2(289, 378)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.9, 0.9, 1.0, 1)
+
+[node name="CrumpledDrafts" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("crumpled_drafts")
+position = Vector2(1225, 511)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.74, 0.66, 0.58, 1)
+
+[node name="FathersOrder" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("fathers_order")
+position = Vector2(738, 499)
+rotation = 0.12
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.6, 0.6, 0.7, 1)
+
+[node name="HenrysBankBook" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("henrys_bank_book")
+position = Vector2(367, 652)
+rotation = 0.6
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.55, 0.55, 0.66, 1)
+
+[node name="RecordSleeve" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("record_sleeve")
+position = Vector2(927, 212)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.5, 0.48, 0.52, 1)
+
+[node name="FrostyBoots" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("frosty_boots")
+position = Vector2(434, 573)
+rotation = 0
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.48, 0.48, 0.58, 1)
+
+[node name="BedCorner" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(390, 480, 400, 490, 408, 520, 415, 555, 424, 588, 424, 599, 390, 612)
+uv = PackedVector2Array(509.4, 627.3, 522.5, 640.4, 532.9, 679.6, 542.1, 725.4, 553.8, 768.5, 553.8, 782.9, 509.4, 799.9)
+
+[node name="ShelfSide" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(900, 101, 906, 101, 911, 114, 911, 240, 907, 262, 900, 262)
+uv = PackedVector2Array(1175.6, 132.0, 1183.5, 132.0, 1190.0, 149.0, 1190.0, 313.7, 1184.8, 342.4, 1175.6, 342.4)
+
+[node name="DoorBottom" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(690, 440, 800, 440, 800, 496, 690, 496)
+uv = PackedVector2Array(901.3, 575.1, 1045.0, 575.1, 1045.0, 648.2, 901.3, 648.2)
+
+[node name="BlanketEdge" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(300, 600, 400, 600, 400, 613, 378, 624, 371, 641, 356, 647, 351, 663, 336, 671, 322, 690, 314, 700, 300, 690)
+uv = PackedVector2Array(391.9, 784.2, 522.5, 784.2, 522.5, 801.2, 493.8, 815.5, 484.6, 837.8, 465.0, 845.6, 458.5, 866.5, 438.9, 877.0, 420.6, 901.8, 410.2, 914.9, 391.9, 901.8)
+
+[node name="BasketFront" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(1184, 507, 1198, 513, 1212, 516, 1225, 517, 1240, 516, 1254, 512, 1265, 506, 1262, 545, 1188, 545)
+uv = PackedVector2Array(1546.6, 662.6, 1564.9, 670.5, 1583.2, 674.4, 1600.2, 675.7, 1619.8, 674.4, 1638.0, 669.2, 1652.4, 661.3, 1648.5, 712.3, 1551.8, 712.3)
+
+[node name="PatrolLantern" type="Node2D" parent="."]
+script = ExtResource("fx_PatrolLantern")
+window_rects = Array[Rect2]([Rect2(553, 104, 81, 187), Rect2(698, 104, 83, 187)])
+min_wait = 13.0
+max_wait = 18.0
+warning_title = "Footsteps in the corridor..."
+warning_message = "Henry's father is coming. Keep still when his lamp shines in!"
+look_message = "His lamp is shining in through the glass. Don't click anything until he walks on."
+gone_message = "His footsteps fade down the corridor. Carry on searching, quietly."
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

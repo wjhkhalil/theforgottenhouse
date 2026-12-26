@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/crescent_unlit_lantern_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"crescent_unlit_lantern"
+display_name = "Unlit Lantern"
+description = "A small tin lantern. Nobody has lit it."
+collection_message = "You found the unlit lantern!"
+clue_text = "The wick is cold. A tiny crescent is cut into the base, where nobody would look."
+hint_text = "Crouch down. It is dark under the sweet stall, behind the leg."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

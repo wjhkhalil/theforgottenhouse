@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/eid_bangles_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"eid_bangles"
+display_name = "Glass Bangles"
+description = "Red and gold glass bangles, tied with thread."
+collection_message = "You found glass bangles!"
+clue_text = "'Put by for Zoya, for Eid. Paid.' Bano will not say who paid."
+hint_text = "The brown and green ones are for sale. The red ones are low down, behind the little wooden rail."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

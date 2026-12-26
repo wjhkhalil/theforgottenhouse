@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/shoe_money_purse_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"shoe_money_purse"
+display_name = "Purse of Coins"
+description = "A small purse, heavy with coins."
+collection_message = "You found the purse of coins!"
+clue_text = "'For new shoes. Door four.' It is Salim the postman's writing."
+hint_text = "The spice seller's chest is not locked."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"lantern_workshop"
+room_name = "The Lantern Maker's Workshop"
+intro_message = "Karim's tools are in perfect order, and Karim is not here. Some things have a twin that is not quite right, so look twice. Find the 9 hidden objects."
+hint_cooldown_seconds = 30.0
+hint_area_radius = 150.0
+hint_area_offset = 65.0
+chapter_title = "Nights of the Crescent - Part Two Complete"
+chapter_hook = "But the lanterns did not stop. There was one every night until last night. So who left them?"
+final_letter_title = "Not Given to Amina"
+final_letter_text = "Amina,
+
+I did not take the lanterns out this year. I got as far as the third door and could not find the step.
+
+Thirty years, and I have let them stop. The children will think that they were forgotten.
+
+I should have told you. But you would have been kind about it, and I could not have borne that."
+final_letter_signature = "- Karim"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/drummers_stick_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"drummers_stick"
+display_name = "Drumstick"
+description = "A drumstick, worn smooth."
+collection_message = "You found the drumstick!"
+clue_text = "The drummer wakes the lane before dawn. He says that he has never seen the Night Neighbour. He smiles when he says it."
+hint_text = "Look in the dark under the cloth table, just behind its front leg."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

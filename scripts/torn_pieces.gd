@@ -39,6 +39,15 @@ signal notice(title: String, message: String, wrong_sound: bool)
 
 @export var assemble_seconds: float = 1.4
 
+@export_group("Messages")
+@export var piece_title: String = "A torn piece!"
+## The two %d are the number of pieces found and the total.
+@export var piece_message: String = "Piece %d of %d of the hull plan. Find the rest to put it back together."
+@export var done_title: String = "The plan is complete!"
+@export_multiline var done_message: String = "The torn pieces fit together on the workbench: the Lady Margaret's hull plan."
+## The hull plan was pinned to a wall, so its second piece has a pin hole.
+@export var pin_hole: bool = true
+
 
 const CLICK_PADDING: = 6.0
 
@@ -130,6 +139,11 @@ func get_next_piece() -> Area2D:
 func collect_piece(index: int) -> bool:
 	if index < 0 or index >= _pieces.size() or _found[index] or not _active or get_tree().paused:
 		return false
+	# In a candlelit room a piece can only be picked up inside the light.
+	for effect in get_tree().get_nodes_in_group("room_effects"):
+		if effect is CandleLights and not effect.is_in_light(_pieces[index].global_position):
+			notice.emit("Too dark to see", "Light a candle nearby first.", true)
+			return false
 	_found[index] = true
 	_pieces[index].input_pickable = false
 	_set_cursor(false)
@@ -143,9 +157,9 @@ func collect_piece(index: int) -> bool:
 	_update_hint_anchor()
 	var count: = collected_count()
 	if count < _pieces.size():
-		notice.emit("A torn piece!", "Piece %d of %d of the hull plan. Find the rest to put it back together." % [count, _pieces.size()], false)
+		notice.emit(piece_title, piece_message % [count, _pieces.size()], false)
 	else:
-		notice.emit("The plan is complete!", "The torn pieces fit together on the workbench: the Lady Margaret's hull plan.", false)
+		notice.emit(done_title, done_message, false)
 		_start_assembling()
 	return true
 
@@ -333,7 +347,7 @@ func _draw() -> void :
 				draw_rect(Rect2( - WorkshopObjects.HULL_PLAN_SIZE / 4.0, WorkshopObjects.HULL_PLAN_SIZE / 2.0), Color(0, 0, 0, 0.3))
 			_draw_piece(quarter, _pieces[i].position, _pieces[i].rotation, piece_scale)
 
-			if i == 1:
+			if i == 1 and pin_hole:
 				var half: = _piece_size(quarter) / 2.0
 				draw_set_transform(_pieces[i].position, _pieces[i].rotation)
 				draw_circle(Vector2( - half.x * 0.6, half.y * 0.5), 4.0, Color(0.2, 0.12, 0.06, 0.7))

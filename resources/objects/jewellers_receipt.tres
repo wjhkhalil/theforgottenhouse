@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/jewellers_receipt_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"jewellers_receipt"
+display_name = "Jeweller's Receipt"
+description = "A long receipt with a swallow at the top."
+collection_message = "You found the jeweller's receipt!"
+clue_text = "'One silver swallow. Paid in twelve parts.' It took him a year."
+hint_text = "Look in the pocket of the jacket on the wall."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

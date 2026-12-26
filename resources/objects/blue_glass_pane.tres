@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/blue_glass_pane_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"blue_glass_pane"
+display_name = "Blue Glass"
+description = "A pane of blue lantern glass."
+collection_message = "You found the blue glass!"
+clue_text = "He has scratched one line on the blue panes and two on the green. He could not tell them apart any more."
+hint_text = "It is in the glass rack, between the clear panes and the amber ones."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

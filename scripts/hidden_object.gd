@@ -18,6 +18,8 @@ extends Area2D
 
 
 signal collected(hidden_object: HiddenObject)
+## Clicked while it still has to wait (see held_back).
+signal held_back_clicked
 
 
 @export var data: HiddenObjectData:
@@ -49,6 +51,8 @@ signal collected(hidden_object: HiddenObject)
 
 
 var is_collected: bool = false
+## True while this object can be seen but not taken yet. Hints skip it.
+var held_back: bool = false
 
 
 var hint_anchor: Node2D = null
@@ -109,6 +113,9 @@ func collect() -> void :
 	if not is_visible_in_tree() or get_tree().paused:
 		return
 
+	if held_back:
+		held_back_clicked.emit()
+		return
 	is_collected = true
 	input_pickable = false
 	_set_hovered(false)

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/paste_pot_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"paste_pot"
+display_name = "Paste Pot"
+description = "A glass pot of white paste, with a brush."
+collection_message = "You found the paste pot!"
+clue_text = "Still wet. She was not tearing tonight. She was mending."
+hint_text = "Look on the writing table, on the right."
+is_required = true
+starts_visible = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

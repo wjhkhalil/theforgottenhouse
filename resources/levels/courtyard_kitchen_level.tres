@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"courtyard_kitchen"
+room_name = "The Courtyard Kitchen"
+intro_message = "Tomorrow may be Eid, and every pot is on the fire. Wipe the steam away to see. Find the 9 hidden objects, and find out what Amina's kitchen is hiding."
+hint_cooldown_seconds = 35.0
+hint_area_radius = 160.0
+hint_area_offset = 70.0
+chapter_title = "Nights of the Crescent - Part Three Complete"
+chapter_hook = "There is a light on the roof of door twelve. It goes out, and somebody patiently lights it again."
+final_letter_title = "Inside the Rota"
+final_letter_text = "Yusuf, Salim, Bano,
+
+He must not find out. If he knew that we knew, he would be ashamed, and he has nothing to be ashamed of.
+
+Use his old lanterns from the store. Walk softly. Do not all use the same basket.
+
+When he is ready, he will tell us himself."
+final_letter_signature = "- Amina"

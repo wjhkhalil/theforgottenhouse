@@ -32,6 +32,8 @@ enum ContainerStyle{TRUNK, JEWELLERY_BOX, HAT_BOX, CABINET, DRAWER, SAFE, BASKET
 @export var container_id: StringName = &"trunk"
 
 @export var contents: HiddenObject
+## Anything else inside, when there is more than one thing.
+@export var more_contents: Array[HiddenObject] = []
 @export var open_title: String = "The lid creaks open..."
 @export_multiline var open_message: String = ""
 
@@ -103,14 +105,23 @@ func _ready() -> void :
 	input_event.connect(_on_input_event)
 	mouse_entered.connect(_on_mouse_entered)
 	mouse_exited.connect(_on_mouse_exited)
-	if contents != null:
-		contents.hint_anchor = self
+	for item in get_all_contents():
+		item.hint_anchor = self
 
 
 func _exit_tree() -> void :
 	if _is_hovered and not Engine.is_editor_hint():
 		Input.set_default_cursor_shape(Input.CURSOR_ARROW)
 
+
+
+## Everything inside, in one list.
+func get_all_contents() -> Array[HiddenObject]:
+	var items: Array[HiddenObject] = []
+	if contents != null:
+		items.append(contents)
+	items.append_array(more_contents)
+	return items
 
 
 func is_locked() -> bool:
@@ -152,11 +163,10 @@ func open() -> void :
 	input_pickable = false
 	_set_hovered(false)
 	queue_redraw()
-	if contents != null:
-		contents.reveal()
-
-		contents.scale *= 0.3
-		create_tween().tween_property(contents, "scale", contents.scale / 0.3, 0.4).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	for item in get_all_contents():
+		item.reveal()
+		item.scale *= 0.3
+		create_tween().tween_property(item, "scale", item.scale / 0.3, 0.4).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	opened.emit(self)
 
 
@@ -175,8 +185,8 @@ func restore_opened() -> void :
 	is_open = true
 	input_pickable = false
 	queue_redraw()
-	if contents != null:
-		contents.reveal()
+	for item in get_all_contents():
+		item.reveal()
 
 
 func _on_input_event(_viewport: Node, event: InputEvent, _shape_index: int) -> void :

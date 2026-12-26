@@ -40,6 +40,12 @@ signal notice(title: String, message: String, wrong_sound: bool)
 
 @export var heartbeat_seconds: float = 0.8
 
+@export_group("Messages")
+@export var warning_title: String = "Footsteps on the gravel..."
+@export_multiline var warning_message: String = "Vane is coming past the window. Keep still when his lantern looks in!"
+@export_multiline var look_message: String = "His lantern is shining in through the window. Don't click anything until he walks on."
+@export_multiline var gone_message: String = "His footsteps fade down the garden path. Carry on searching, quietly."
+
 enum State{WAITING, WARNING, LOOKING, HIDING, CALM}
 
 const LANTERN: = Color(1.0, 0.82, 0.38)
@@ -117,7 +123,7 @@ func start_warning() -> void :
 	_end_hiding_quietly()
 	_set_state(State.WARNING)
 	_direction = 1.0 if _rng.randf() < 0.5 else -1.0
-	notice.emit("Footsteps on the gravel...", "Vane is coming past the window. Keep still when his lantern looks in!", false)
+	notice.emit(warning_title, warning_message, false)
 
 
 
@@ -126,7 +132,7 @@ func start_look() -> void :
 		return
 	_end_hiding_quietly()
 	_set_state(State.LOOKING)
-	notice.emit("Keep still!", "His lantern is shining in through the window. Don't click anything until he walks on.", false)
+	notice.emit("Keep still!", look_message, false)
 
 
 
@@ -210,7 +216,7 @@ func _process(delta: float) -> void :
 			if _state_time >= hide_seconds:
 				_end_hiding_quietly()
 				_go_back_to_waiting()
-				notice.emit("He walks on...", "His footsteps fade down the garden path. Carry on searching, quietly.", false)
+				notice.emit("He walks on...", gone_message, false)
 	if state != State.WAITING and state != State.CALM:
 		queue_redraw()
 

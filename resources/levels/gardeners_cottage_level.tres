@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"gardeners_cottage"
+room_name = "The Gardener's Cottage"
+intro_message = "Clara's suitcase is on the bed. The wind gets in through the broken window and throws her papers about: wait for them to land. Find the 9 hidden objects."
+hint_cooldown_seconds = 30.0
+hint_area_radius = 150.0
+hint_area_offset = 67.0
+chapter_title = "The Lovers' Letters - Part Two Complete"
+chapter_hook = "Across the garden, someone has lit a lamp in the conservatory."
+final_letter_title = "On the Kitchen Table"
+final_letter_text = "Father,
+
+There is soup on the stove. Please eat it, and not just the bread.
+
+I shall be gone before you are up, because if you carry my case to the station I will cry, and then you will, and we shall both miss the train.
+
+You said a rose cut in winter comes back stronger. I hope that you were not only talking about roses."
+final_letter_signature = "- Clara"

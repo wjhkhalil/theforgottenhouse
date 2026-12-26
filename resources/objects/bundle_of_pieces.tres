@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/bundle_of_pieces_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"bundle_of_pieces"
+display_name = "Bundle of Pieces"
+description = "Torn letters, tied up with a grey ribbon."
+collection_message = "You found the bundle of pieces!"
+clue_text = "Ten letters, all torn, and every scrap kept. The eleventh blew away from her in the rose garden."
+hint_text = "It is locked in her writing desk. The code is a day and a month."
+is_required = true
+starts_visible = false
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
