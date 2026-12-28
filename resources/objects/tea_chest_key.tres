@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/tea_chest_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"tea_chest_key"
+display_name = "Tea Chest Key"
+description = "A small brass key with wet tea leaves on it."
+collection_message = "You found the tea chest key!"
+clue_text = "She says that the tea leaves tell her where it is."
+hint_text = "She keeps it in the tea. Roll the crystal ball over the teapot."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

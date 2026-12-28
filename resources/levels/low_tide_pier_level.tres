@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"low_tide_pier"
+room_name = "The Pier at Low Tide"
+intro_message = "The sea is coming in under the pier, and going out again. Some things lie on the sand: you can reach them only at low water. Find the 9 hidden objects."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 140.0
+hint_area_offset = 60.0
+chapter_title = "The Sixteenth Horse - Part Two Complete"
+chapter_hook = "Across the bay, the lighthouse lamp comes on. For a moment, on the terrace, it lights up a shape under a white sheet."
+final_letter_title = "In a Lemonade Bottle"
+final_letter_text = "To the person who is following me,
+
+You are a great deal better at this than I had hoped.
+
+He is not lost. He is not hurt. Nobody has sold him, which is the point.
+
+There is a dance at the lighthouse on the last night of August. Come to it. I will tell you everything then, if I can find the words. I have had all summer to look for them."
+final_letter_signature = "- The thief"

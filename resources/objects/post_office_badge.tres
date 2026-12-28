@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/post_office_badge_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"post_office_badge"
+display_name = "Post Office Badge"
+description = "A red badge with a brass post horn."
+collection_message = "You found the Post Office badge!"
+clue_text = "'B. Tubbs.' She was the postmistress for thirty years. That is how she knows everything."
+hint_text = "Roll the crystal ball over the velvet cushion."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

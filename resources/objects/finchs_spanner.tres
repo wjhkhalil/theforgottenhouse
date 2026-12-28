@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/finchs_spanner_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"finchs_spanner"
+display_name = "Finch's Spanner"
+description = "An old spanner with blue cloth round it."
+collection_message = "You found Finch's spanner!"
+clue_text = "'R. Finch.' It fits four brass bolts."
+hint_text = "It lies on the ground near the steps. Wait for the beam of the lighthouse."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

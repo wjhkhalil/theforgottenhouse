@@ -38,6 +38,13 @@ signal notice(title: String, message: String, wrong_sound: bool)
 
 @export var notice_cooldown: float = 2.5
 
+@export_group("Another Look")
+## A round picture with a clear middle, such as a crystal ball. Without it, the X-ray screen is drawn.
+@export var ball_texture: Texture2D
+@export var ball_mist: Color = Color(0.16, 0.08, 0.26, 0.3)
+@export var sealed_title: String = "You can't see inside it"
+@export_multiline var sealed_message: String = "Something may be sealed in here. Wait for the X-ray screen to roll over it, then look again."
+
 const GLASS: = Color(0.02, 0.1, 0.08, 0.8)
 const STEEL: = Color(0.62, 0.66, 0.68)
 const STEEL_DARK: = Color(0.3, 0.33, 0.35)
@@ -210,13 +217,16 @@ func _on_sealed_spot_clicked(_viewport: Node, event: InputEvent, _shape_index: i
 	if _time - _last_notice_time < notice_cooldown:
 		return
 	_last_notice_time = _time
-	notice.emit("You can't see inside it", "Something may be sealed in here. Wait for the X-ray screen to roll over it, then look again.", true)
+	notice.emit(sealed_title, sealed_message, true)
 
 
 func _draw() -> void :
 	if _shade <= 0.001:
 		return
 	var center: = to_local(_screen_position)
+	if ball_texture != null:
+		_draw_ball(center)
+		return
 	var steel: = Color(STEEL, _shade)
 	var steel_dark: = Color(STEEL_DARK, _shade)
 
@@ -241,3 +251,14 @@ func _draw() -> void :
 	for side: float in [-1.0, 1.0]:
 		draw_rect(Rect2(center.x + side * (screen_radius + 4.0) - 5.0, center.y - 16, 10, 32), steel_dark)
 		draw_rect(Rect2(center.x + side * (screen_radius + 4.0) - 2.0, center.y - 12, 3, 24), steel)
+
+
+func _draw_ball(center: Vector2) -> void :
+	draw_circle(center, screen_radius * 0.97, Color(ball_mist, ball_mist.a * _shade))
+	# A little light drifts about inside the glass.
+	for i in range(3):
+		var drift: = Vector2.from_angle(_time * (0.3 + 0.11 * i) + i * 2.1) * screen_radius * 0.45
+		for ring in range(4):
+			draw_circle(center + drift, screen_radius * (0.42 - ring * 0.09), Color(0.8, 0.65, 1.0, 0.018 * _shade))
+	var size: = Vector2.ONE * screen_radius * 2.0
+	draw_texture_rect(ball_texture, Rect2(center - size / 2.0, size), false, Color(1, 1, 1, _shade))

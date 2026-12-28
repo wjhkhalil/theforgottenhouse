@@ -11,7 +11,7 @@ extends RefCounted
 
 ## Only used when running from Godot, for example "lovers_letters". Empty = the
 ## event of today, or the next one that is coming.
-const PREVIEW_EVENT := "easter_gardens"
+const PREVIEW_EVENT := "sixteenth_horse"
 
 ## "start" and "end" are the first and last day (year-month-day, in the player's
 ## own time zone). "chapters" are in play order: tools/split_build.py makes one
@@ -89,6 +89,27 @@ const EVENTS: Array[Dictionary] = [
 			{"id": "garden_chapel", "house": "easter_gardens", "title": "Part Four: The Garden Chapel", "scene": "res://scenes/garden_chapel.tscn"},
 		],
 	},
+	{
+		"start": "2027-06-15",
+		"end": "2027-08-31",
+		"house": {"id": "sixteenth_horse", "title": "Summer Special: The Sixteenth Horse", "finished": true},
+		"look": "seaside",
+		"menu_title": "THE SIXTEENTH HORSE",
+		"menu_text": "There were sixteen horses on the carousel last night. This morning there are fifteen.",
+		"enter_text": "Enter the Fair",
+		"return_text": "Return to the Fair",
+		"label": "Summer Special",
+		"chapters": [
+			{"id": "fairground", "house": "sixteenth_horse", "title": "Part One: The Fairground", "scene": "res://scenes/fairground.tscn"},
+			{"id": "fortune_tent", "house": "sixteenth_horse", "title": "Part One: The Fortune Teller's Tent", "scene": "res://scenes/fortune_tent.tscn"},
+			{"id": "hotel_lobby", "house": "sixteenth_horse", "title": "Part Two: The Hotel Lobby", "scene": "res://scenes/hotel_lobby.tscn",
+				"opens": "2027-07-13", "opens_text": "The hotel opens its doors on 13 July."},
+			{"id": "low_tide_pier", "house": "sixteenth_horse", "title": "Part Two: The Pier at Low Tide", "scene": "res://scenes/low_tide_pier.tscn",
+				"opens": "2027-07-13", "opens_text": "The hotel opens its doors on 13 July."},
+			{"id": "lighthouse_ball", "house": "sixteenth_horse", "title": "Part Three: The Lighthouse Ball", "scene": "res://scenes/lighthouse_ball.tscn",
+				"opens": "2027-08-10", "opens_text": "The lighthouse ball is on 10 August."},
+		],
+	},
 ]
 
 ## The automated tests set this to pretend it is another day.
@@ -98,9 +119,8 @@ static var date_override: String = ""
 ## The event that is on now, or {} when there is none.
 static func get_current() -> Dictionary:
 	# Dates written as year-month-day sort correctly as plain text.
-	var today := date_override if date_override != "" else Time.get_date_string_from_system()
-	# "editor" is only true when running from Godot, never in an exported app.
-	var previewing := date_override == "" and (OS.has_feature("editor") or OS.get_cmdline_user_args().has("--holiday"))
+	var today := _get_today()
+	var previewing := _is_previewing()
 	if previewing and PREVIEW_EVENT != "":
 		for event in EVENTS:
 			if event["house"]["id"] == PREVIEW_EVENT:
@@ -114,6 +134,25 @@ static func get_current() -> Dictionary:
 				return event
 		return EVENTS[-1]
 	return {}
+
+
+static func _get_today() -> String:
+	return date_override if date_override != "" else Time.get_date_string_from_system()
+
+
+static func _is_previewing() -> bool:
+	# "editor" is only true when running from Godot, never in an exported app.
+	return date_override == "" and (OS.has_feature("editor") or OS.get_cmdline_user_args().has("--holiday"))
+
+
+## A room can have a date of its own ("opens"). Before that day it stays shut.
+static func is_open(chapter: Dictionary) -> bool:
+	return _get_today() >= String(chapter.get("opens", "")) or _is_previewing()
+
+
+## The rooms of the current event that can be played today.
+static func get_open_chapters() -> Array:
+	return get_chapters().filter(is_open)
 
 
 static func is_active() -> bool:

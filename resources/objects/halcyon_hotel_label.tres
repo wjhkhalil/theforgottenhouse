@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/halcyon_hotel_label_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"halcyon_hotel_label"
+display_name = "Hotel Label"
+description = "A luggage label with a kingfisher on it."
+collection_message = "You found the hotel label!"
+clue_text = "'The Halcyon Hotel. Heavy. This way up.' There is a hoof mark on the corner."
+hint_text = "It is locked in the tea chest. The key is somewhere in the tea."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
+starts_visible = false

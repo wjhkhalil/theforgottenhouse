@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"fortune_tent"
+room_name = "The Fortune Teller's Tent"
+intro_message = "Madame Zephyrine has gone to lunch, and she has left her crystal ball. Point, and it rolls there and shows what is hidden inside things. Find the 9 hidden objects."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 140.0
+hint_area_offset = 60.0
+chapter_title = "The Sixteenth Horse - Part One Complete"
+chapter_hook = "At the Halcyon Hotel, a new guest has signed the register. Mr A. Horse, Room 16. He would like it known that he does not want breakfast."
+final_letter_title = "The Fortune"
+final_letter_text = "Dear seeker,
+
+I told the mayor that there was a horse under my table, and he laughed. I told the vicar, and he laughed. I told a gentleman in a bowler hat, and he said, 'How very interesting,' and drank his tea.
+
+He is not here now. I had to have my table back. I shall tell you one thing more, and it is free: it is never a stranger who wipes the bolts."
+final_letter_signature = "- Madame Zephyrine (B. Tubbs, Post Office, retired)"

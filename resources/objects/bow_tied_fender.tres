@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/bow_tied_fender_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"bow_tied_fender"
+display_name = "Rope Fender"
+description = "A round rope fender with a blue bow."
+collection_message = "You found the rope fender!"
+clue_text = "Tied with a bow. Nobody at the harbour ties a bow."
+hint_text = "It lies on the sand in front of the big posts. Wait for low water."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

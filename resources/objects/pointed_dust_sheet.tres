@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/pointed_dust_sheet_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"pointed_dust_sheet"
+display_name = "Dust Sheet"
+description = "A folded white sheet with two points in it."
+collection_message = "You found the dust sheet!"
+clue_text = "There is a point at one end, where the ears went."
+hint_text = "It is under the bench across the lobby. Tilt the great mirror down."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

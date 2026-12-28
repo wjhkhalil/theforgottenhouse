@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" path="res://assets/backgrounds/rose_garden_background_v1.png" id="rg"]
 [ext_resource type="Texture2D" path="res://assets/backgrounds/night_bazaar_background_v1.png" id="nb"]
 [ext_resource type="Texture2D" path="res://assets/backgrounds/walled_garden_background_v1.png" id="wg"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/fairground_background_v1.png" id="fair"]
 
 [node name="Splash" type="Control" unique_id=1076759650]
 layout_mode = 3
@@ -56,6 +57,7 @@ picture = ExtResource("hp")
 petals_picture = ExtResource("rg")
 lanterns_picture = ExtResource("nb")
 blossom_picture = ExtResource("wg")
+seaside_picture = ExtResource("fair")
 
 [node name="Title" type="TextureRect" parent="." unique_id=2097566306]
 unique_name_in_owner = true

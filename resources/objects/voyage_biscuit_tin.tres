@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/voyage_biscuit_tin_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"voyage_biscuit_tin"
+display_name = "Voyage Tin"
+description = "A blue tin with a sailing boat on it."
+collection_message = "You found the voyage tin!"
+clue_text = "'For the voyage.' Six sugar lumps, in a row."
+hint_text = "It is on the stone ledge, behind the lobster pots."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

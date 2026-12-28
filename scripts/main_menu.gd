@@ -83,6 +83,9 @@ func _show_holiday_look() -> void :
 	%HolidayBackdrop.look = event["look"]
 	$Center/HolidayLayout/TopRow/TextBox/Title.text = event["menu_title"]
 	$Center/HolidayLayout/TopRow/TextBox/Description.text = event["menu_text"]
+	var waiting: = SaveManager.get_holiday_waiting_text()
+	if waiting != "":
+		$Center/HolidayLayout/TopRow/TextBox/Description.text = waiting
 	_holiday_button.text = event["enter_text"]
 	%HolidayBackdrop.show()
 	_menu_row.hide()

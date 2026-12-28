@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/fortune_tent_token_v1.png" id="tex"]
+[ext_resource type="Texture2D" path="res://assets/objects/fortune_tent_token_icon_v1.png" id="icon"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"fortune_tent_token"
+display_name = "Tent Token"
+description = "A brass token with an eye on it."
+collection_message = "You found the tent token!"
+clue_text = "'Madame Zephyrine sees all.' On the back, in pencil: 'Mind your knees.'"
+hint_text = "The ticket booth has a drawer. Look in there."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("icon")
+starts_visible = false

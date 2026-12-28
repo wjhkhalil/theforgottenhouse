@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/boat_hire_slip_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"boat_hire_slip"
+display_name = "Boat Hire Slip"
+description = "A paper with a rowing boat on it."
+collection_message = "You found the boat hire slip!"
+clue_text = "'One rowing boat, one evening. One lady, one horse.'"
+hint_text = "It is locked in the crate on the sand. The key is on the sand too."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
+starts_visible = false

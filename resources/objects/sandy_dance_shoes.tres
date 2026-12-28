@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/sandy_dance_shoes_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"sandy_dance_shoes"
+display_name = "Dance Shoes"
+description = "A pair of silver shoes, full of sand."
+collection_message = "You found the dance shoes!"
+clue_text = "There is sand in them. She has rowed here."
+hint_text = "They are on the ground, near the big tub of flowers. Wait for the beam."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

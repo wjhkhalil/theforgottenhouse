@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/rosas_unsent_letter_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"rosas_unsent_letter"
+display_name = "Unsent Letter"
+description = "A sealed envelope with a red stamp."
+collection_message = "You found the unsent letter!"
+clue_text = "'Dear Sirs, I have changed my mind.' It is dated the first of May. She was too proud to post it."
+hint_text = "It is locked in the paintbox on the table."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
+starts_visible = false

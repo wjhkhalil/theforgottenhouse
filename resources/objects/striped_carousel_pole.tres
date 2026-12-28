@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/striped_carousel_pole_v1.png" id="tex"]
+[ext_resource type="Texture2D" path="res://assets/objects/striped_carousel_pole_icon_v1.png" id="icon"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"striped_carousel_pole"
+display_name = "Carousel Pole"
+description = "A long pole with red and gold stripes."
+collection_message = "You found the carousel pole!"
+clue_text = "Striped like a stick of rock. He was easier to lift without it."
+hint_text = "It lies on the sand on the left. You can reach it when the sea goes out."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("icon")

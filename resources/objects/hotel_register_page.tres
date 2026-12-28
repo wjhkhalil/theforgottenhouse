@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/hotel_register_page_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"hotel_register_page"
+display_name = "Register Page"
+description = "A page from the hotel register."
+collection_message = "You found the register page!"
+clue_text = "'Mr A. Horse.' The 'H' has a loop in it. So has the 'H' on a poster that says 'Horses'."
+hint_text = "It is locked in the leather trunk. The key is somewhere in the mirror."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
+starts_visible = false

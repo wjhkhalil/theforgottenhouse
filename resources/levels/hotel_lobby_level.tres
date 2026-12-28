@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"hotel_lobby"
+room_name = "The Hotel Lobby"
+intro_message = "Mr A. Horse checked in last night, and nobody has seen him since. Some things can be seen only in the great mirror: tilt it to look round. Find the 9 hidden objects, and open the hotel safe."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 140.0
+hint_area_offset = 60.0
+chapter_title = "The Sixteenth Horse - The Hotel Complete"
+chapter_hook = "Room 16 is empty. The trolley is at the end of the pier, and the tide is going out."
+final_letter_title = "From the Notebook of Dot Pell"
+final_letter_text = "Things I know about Room 16.
+
+One. He is a horse. Two. Grandpa says that he paid in advance, so it is none of our business. Three. Every night somebody comes to say good night to him. I heard her through the door. She said that she was sorry, and that it was only until the end of August.
+
+I did not look. I am a professional."
+final_letter_signature = "- Dot Pell, Bells and Luggage"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/gold_horseshoe_nail_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"gold_horseshoe_nail"
+display_name = "Horseshoe Nail"
+description = "A big nail, shining like gold."
+collection_message = "You found the horseshoe nail!"
+clue_text = "It has been painted gold. It is much too clean to be from a real horse."
+hint_text = "Something is sewn into the bottom of the tablecloth. Try the crystal ball there."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

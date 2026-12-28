@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/hotel_room_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"hotel_room_key"
+display_name = "Room 16 Key"
+description = "A brass key on a green wooden tag."
+collection_message = "You found the key of Room 16!"
+clue_text = "It has never been used. He sleeps standing up."
+hint_text = "It hangs on the wall across the lobby. You can see that wall only in the great mirror."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

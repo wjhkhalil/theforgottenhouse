@@ -213,7 +213,7 @@ func remember_holiday_room(chapter_id: String) -> void :
 ## one: a half-played room, then the first one not finished yet, then the first
 ## room again (to replay) when they are all finished.
 func get_holiday_chapter() -> Dictionary:
-	var chapters: = HolidayEvent.get_chapters()
+	var chapters: = HolidayEvent.get_open_chapters()
 	# The last room may belong to an earlier event: then it is not in this list.
 	for chapter: Dictionary in chapters:
 		if chapter["id"] == _holiday_room:
@@ -227,9 +227,22 @@ func get_holiday_chapter() -> Dictionary:
 	return chapters[0] if not chapters.is_empty() else {}
 
 
+## When the player has finished every open room of the event, and another one opens
+## later: the line that says when. "" at any other time.
+func get_holiday_waiting_text() -> String:
+	for chapter: Dictionary in HolidayEvent.get_chapters():
+		if not HolidayEvent.is_open(chapter):
+			return chapter.get("opens_text", "")
+		if not is_chapter_completed(chapter["id"]):
+			return ""
+	return ""
+
+
 func get_next_chapter(chapter_id: String) -> Dictionary:
 	if HolidayEvent.has_chapter(chapter_id):
-		return HolidayEvent.get_next_chapter(chapter_id)
+		# A room that opens later is not the next one yet.
+		var next: = HolidayEvent.get_next_chapter(chapter_id)
+		return next if HolidayEvent.is_open(next) else {}
 	var index: = get_chapter_index(chapter_id)
 	if index < 0 or index + 1 >= CHAPTERS.size():
 		return {}

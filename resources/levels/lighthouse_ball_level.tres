@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" path="res://scripts/level_data.gd" id="1_level"]
+
+[resource]
+script = ExtResource("1_level")
+chapter_id = &"lighthouse_ball"
+room_name = "The Lighthouse Ball"
+intro_message = "It is the last night of summer, and the sale is at midnight. Some things are too dark to make out: take them while the beam is on them. Find the 10 hidden objects."
+hint_cooldown_seconds = 25.0
+hint_area_radius = 140.0
+hint_area_offset = 60.0
+victory_delay_seconds = 9.0
+chapter_title = "The Sixteenth Horse Complete"
+chapter_hook = "'I stole him,' says Rosa. 'I could have said no. I stole my own horse instead.' Mr Crisp looks at his watch. 'One minute past midnight,' he says. 'Fifteen horses counted. No sale, I am afraid.' He does not look afraid at all."
+final_letter_title = "One Year Later"
+final_letter_text = "Dear friend,
+
+The carousel is turning again, with sixteen horses. Miss Finch has painted a new sign. It says 'Not For Sale', in very large letters, and she reads it out to anybody who will stand still.
+
+I have left my old firm. I take the tickets now, and I count the horses every evening. It is a pleasure to get the right answer.
+
+You will wonder whether I ever suspected. On 15 June, I sat down in a tent to have my fortune told, and my knee met a hoof. I knew him at once. I was six when I rode him, in 1922, and he has not changed.
+
+I have never told a lie in a report. But nobody asked me where the sixteenth one was."
+final_letter_signature = "- Edwin Crisp, Tickets"

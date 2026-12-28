@@ -1,0 +1,173 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/levels/low_tide_pier_level.tres" id="level"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/low_tide_pier_background_v1.png" id="bg"]
+[ext_resource type="Script" path="res://scripts/tide_shore.gd" id="tide"]
+[ext_resource type="Texture2D" path="res://assets/objects/low_tide_crate_closed_v1.png" id="crate_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/low_tide_crate_open_v1.png" id="crate_open"]
+[ext_resource type="Resource" path="res://resources/objects/striped_carousel_pole.tres" id="striped_carousel_pole"]
+[ext_resource type="Resource" path="res://resources/objects/bow_tied_fender.tres" id="bow_tied_fender"]
+[ext_resource type="Resource" path="res://resources/objects/grey_paint_glove.tres" id="grey_paint_glove"]
+[ext_resource type="Resource" path="res://resources/objects/floating_crate_key.tres" id="floating_crate_key"]
+[ext_resource type="Resource" path="res://resources/objects/deckchair_ticket.tres" id="deckchair_ticket"]
+[ext_resource type="Resource" path="res://resources/objects/gullhaven_rock.tres" id="gullhaven_rock"]
+[ext_resource type="Resource" path="res://resources/objects/voyage_biscuit_tin.tres" id="voyage_biscuit_tin"]
+[ext_resource type="Resource" path="res://resources/objects/boat_hire_slip.tres" id="boat_hire_slip"]
+[ext_resource type="Resource" path="res://resources/objects/rosa_and_admiral_photo.tres" id="rosa_and_admiral_photo"]
+
+[node name="LowTidePier" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Crate" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents", "required_object") instance=ExtResource("container")]
+container_id = &"low_tide_crate"
+contents = NodePath("../HireSlip")
+more_contents = [NodePath("../TornPhoto")]
+required_object = NodePath("../CrateKey")
+open_title = "The crate opens..."
+open_message = "It is lined with deckchair canvas, and it is quite dry. There is a paper, and an old photograph."
+locked_title = "The crate is locked."
+locked_message = "Somebody has left it here on purpose. The key cannot have floated far."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("crate_closed")
+open_texture = ExtResource("crate_open")
+position = Vector2(708.1, 600.6)
+size = Vector2(383, 335)
+floor_shadow = 0.4
+
+[node name="CarouselPole" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("striped_carousel_pole")
+position = Vector2(252.6, 593.3)
+rotation = -0.0698
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.86, 0.8, 1)
+
+[node name="RopeFender" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("bow_tied_fender")
+position = Vector2(468.5, 568.0)
+rotation = 0.2094
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.86, 0.8, 1)
+
+[node name="OddGlove" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("grey_paint_glove")
+position = Vector2(903.3, 552.7)
+rotation = 0.1396
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.86, 0.8, 1)
+
+[node name="CrateKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("floating_crate_key")
+position = Vector2(1087.1, 639.2)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.86, 0.8, 1)
+
+[node name="DeckchairTicket" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("deckchair_ticket")
+position = Vector2(133.2, 234.3)
+rotation = 0.0873
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.86, 0.8, 1)
+
+[node name="StickOfRock" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("gullhaven_rock")
+position = Vector2(323.1, 336.8)
+rotation = 0.3665
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.86, 0.8, 1)
+
+[node name="VoyageTin" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("voyage_biscuit_tin")
+position = Vector2(858.9, 382.8)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.86, 0.8, 1)
+
+[node name="HireSlip" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("boat_hire_slip")
+position = Vector2(677.5, 570.3)
+rotation = -0.1222
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="TornPhoto" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("rosa_and_admiral_photo")
+position = Vector2(738.8, 571.9)
+rotation = 0.1047
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="DeckchairCanvas" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(91.10, 241.91, 94.93, 239.62, 107.94, 246.51, 154.64, 249.57, 156.17, 244.98, 162.30, 245.74, 167.66, 264.11, 179.90, 294.74, 195.22, 325.36, 169.95, 336.84, 150.05, 310.05, 126.32, 280.19, 107.18, 258.76)
+uv = PackedVector2Array(119.0, 316.0, 124.0, 313.0, 141.0, 322.0, 202.0, 326.0, 204.0, 320.0, 212.0, 321.0, 219.0, 345.0, 235.0, 385.0, 255.0, 425.0, 222.0, 440.0, 196.0, 405.0, 165.0, 366.0, 140.0, 338.0)
+
+[node name="BigPost" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(328.42, 229.67, 327.66, 279.43, 326.89, 306.22, 325.36, 329.19, 323.06, 359.81, 321.53, 369.00, 322.30, 378.95, 324.59, 398.09, 382.78, 398.09, 382.78, 229.67)
+uv = PackedVector2Array(429.0, 300.0, 428.0, 365.0, 427.0, 400.0, 425.0, 430.0, 422.0, 470.0, 420.0, 482.0, 421.0, 495.0, 424.0, 520.0, 500.0, 520.0, 500.0, 300.0)
+
+[node name="LobsterPot" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(868.13, 371.29, 871.20, 359.81, 878.85, 348.33, 888.04, 344.50, 918.66, 344.50, 918.66, 406.51, 903.35, 407.27, 863.54, 400.38, 863.54, 394.26, 867.37, 392.73)
+uv = PackedVector2Array(1134.0, 485.0, 1138.0, 470.0, 1148.0, 455.0, 1160.0, 450.0, 1200.0, 450.0, 1200.0, 531.0, 1180.0, 532.0, 1128.0, 523.0, 1128.0, 515.0, 1133.0, 513.0)
+
+[node name="Tide" type="Node2D" parent="."]
+script = ExtResource("tide")
+background = ExtResource("bg")
+shore = PackedVector2Array(0.0, 511.4, 264.1, 511.4, 304.7, 501.4, 309.3, 497.6, 382.8, 500.7, 441.0, 497.6, 445.6, 437.9, 471.6, 437.9, 476.2, 497.6, 535.9, 501.4, 606.3, 497.6, 617.0, 437.9, 813.0, 437.9, 817.6, 459.3, 829.9, 459.3, 834.4, 478.5, 848.2, 483.8, 1293.8, 482.3)
+things = Array[NodePath]([NodePath("../HiddenObjects/CarouselPole"), NodePath("../HiddenObjects/RopeFender"), NodePath("../HiddenObjects/OddGlove"), NodePath("../HiddenObjects/CrateKey")])
+standing = NodePath("../HiddenObjects/Crate")
+standing_size = Vector2(153.1, 133.9)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

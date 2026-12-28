@@ -42,14 +42,21 @@ func is_open() -> bool:
 
 
 func show_victory(title: String, hook: String, found_count: int, total_count: int, next_chapter_title: String = "", 
-		more_coming: bool = false, result: Dictionary = {}) -> void :
+		more_coming: bool = false, result: Dictionary = {}, waiting_text: String = "") -> void :
 	_title_label.text = title
 	_show_result(result)
 	_continue_button.visible = next_chapter_title != ""
-	_continue_button.text = "Continue: " + next_chapter_title.get_slice(":", 0)
+	# "Chapter Two: The Attic" is short as "Chapter Two". But two rooms can both be
+	# "Part One", so there the button says the name of the room.
+	var short_title: = next_chapter_title.get_slice(":", 0)
+	if short_title.begins_with("Part "):
+		short_title = next_chapter_title.get_slice(":", 1).strip_edges()
+	_continue_button.text = "Continue: " + short_title
 	_continue_button.tooltip_text = next_chapter_title
 	if next_chapter_title != "":
 		_continued_label.text = "To be continued..."
+	elif waiting_text != "":
+		_continued_label.text = "To be continued... " + waiting_text
 	elif more_coming:
 		_continued_label.text = "To be continued... more chapters coming soon."
 	else:

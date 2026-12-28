@@ -1,0 +1,193 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/levels/hotel_lobby_level.tres" id="level"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/hotel_lobby_background_v1.png" id="bg"]
+[ext_resource type="Script" path="res://scripts/wall_mirror.gd" id="mirror"]
+[ext_resource type="Texture2D" path="res://assets/objects/hotel_mirror_views_v1.png" id="views"]
+[ext_resource type="PackedScene" path="res://scenes/ui/keypad_lock.tscn" id="keypad"]
+[ext_resource type="Texture2D" path="res://assets/objects/hotel_lobby_trunk_closed_v1.png" id="trunk_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/hotel_lobby_trunk_open_v1.png" id="trunk_open"]
+[ext_resource type="Texture2D" path="res://assets/objects/hotel_lobby_safe_closed_v1.png" id="safe_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/hotel_lobby_safe_open_v1.png" id="safe_open"]
+[ext_resource type="Resource" path="res://resources/objects/hotel_room_key.tres" id="hotel_room_key"]
+[ext_resource type="Resource" path="res://resources/objects/dots_notebook.tres" id="dots_notebook"]
+[ext_resource type="Resource" path="res://resources/objects/pointed_dust_sheet.tres" id="pointed_dust_sheet"]
+[ext_resource type="Resource" path="res://resources/objects/halcyon_trunk_key.tres" id="halcyon_trunk_key"]
+[ext_resource type="Resource" path="res://resources/objects/trolley_oil_can.tres" id="trolley_oil_can"]
+[ext_resource type="Resource" path="res://resources/objects/carrot_breakfast_tray.tres" id="carrot_breakfast_tray"]
+[ext_resource type="Resource" path="res://resources/objects/admirals_blue_bridle.tres" id="admirals_blue_bridle"]
+[ext_resource type="Resource" path="res://resources/objects/hotel_register_page.tres" id="hotel_register_page"]
+[ext_resource type="Resource" path="res://resources/objects/carousel_contract.tres" id="carousel_contract"]
+
+[node name="HotelLobby" type="Node2D" node_paths=PackedStringArray("keypad_lock")]
+script = ExtResource("room")
+level_data = ExtResource("level")
+keypad_lock = NodePath("KeypadLock")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Trunk" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents", "required_object") instance=ExtResource("container")]
+container_id = &"hotel_lobby_trunk"
+contents = NodePath("../BlueBridle")
+more_contents = [NodePath("../RegisterPage")]
+required_object = NodePath("../TrunkKey")
+open_title = "The trunk opens..."
+open_message = "Mr A. Horse packs very lightly: one bridle, and a page from the hotel register."
+locked_title = "The trunk is locked."
+locked_message = "The luggage of Room 16. Its key is not on any hook that you can see from here."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("trunk_closed")
+open_texture = ExtResource("trunk_open")
+position = Vector2(306.2, 601.0)
+size = Vector2(478, 236)
+floor_shadow = 0.5
+
+[node name="Safe" parent="HiddenObjects" node_paths=PackedStringArray("contents") instance=ExtResource("container")]
+container_id = &"hotel_lobby_safe"
+contents = NodePath("../Contract")
+open_title = "The safe swings open..."
+open_message = "One folded paper, with a pink ribbon and a red seal."
+required_code = "1908"
+code_title = "The Hotel Safe"
+code_prompt = "The year on the plate. Finch & Daughter know it."
+code_hint_first = "The carousel plate has the year on it. It is in your Journal, under The Fairground."
+code_hint_second = "Finch and Daughter built the carousel in 1908."
+style = 5
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("safe_closed")
+open_texture = ExtResource("safe_open")
+position = Vector2(941.6, 604.8)
+size = Vector2(337, 326)
+floor_shadow = 0.5
+
+[node name="RoomKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("hotel_room_key")
+position = Vector2(359.8, 239.6)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="Notebook" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("dots_notebook")
+position = Vector2(284.8, 336.8)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.94, 0.92, 0.92, 1)
+
+[node name="DustSheet" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("pointed_dust_sheet")
+position = Vector2(314.6, 223.5)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.9, 0.9, 0.88, 1)
+
+[node name="TrunkKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("halcyon_trunk_key")
+position = Vector2(371.3, 372.1)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="OilCan" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("trolley_oil_can")
+position = Vector2(186.8, 481.5)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.9, 0.86, 0.84, 1)
+
+[node name="BreakfastTray" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("carrot_breakfast_tray")
+position = Vector2(1132.2, 493.8)
+rotation = 0.1745
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.92, 0.86, 0.8, 1)
+
+[node name="BlueBridle" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("admirals_blue_bridle")
+position = Vector2(264.1, 587.9)
+rotation = 0.1396
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="RegisterPage" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("hotel_register_page")
+position = Vector2(346.0, 594.1)
+rotation = -0.0873
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="Contract" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("carousel_contract")
+position = Vector2(958.5, 634.6)
+rotation = -0.0524
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.9, 0.88, 0.85, 1)
+
+[node name="Door" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(140.86, 382.78, 196.75, 382.78, 196.75, 507.56, 190.62, 509.86, 183.73, 507.56, 140.86, 496.08)
+uv = PackedVector2Array(184.0, 500.0, 257.0, 500.0, 257.0, 663.0, 249.0, 666.0, 240.0, 663.0, 184.0, 648.0)
+
+[node name="StairPost" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(1080.19, 428.71, 1129.19, 428.71, 1129.19, 462.39, 1134.55, 470.05, 1135.31, 474.64, 1135.31, 525.17, 1084.78, 525.17, 1071.77, 519.81, 1071.77, 468.52, 1078.66, 459.33)
+uv = PackedVector2Array(1411.0, 560.0, 1475.0, 560.0, 1475.0, 604.0, 1482.0, 614.0, 1483.0, 620.0, 1483.0, 686.0, 1417.0, 686.0, 1400.0, 679.0, 1400.0, 612.0, 1409.0, 600.0)
+
+[node name="GreatMirror" type="Node2D" parent="."]
+script = ExtResource("mirror")
+reflection_texture = ExtResource("views")
+glass_rect = Rect2(237.3, 112.9, 155.4, 300.1)
+glass_tint = Color(0.1, 0.16, 0.17, 0.1)
+mirror_objects = Array[NodePath]([NodePath("../HiddenObjects/RoomKey"), NodePath("../HiddenObjects/Notebook"), NodePath("../HiddenObjects/DustSheet"), NodePath("../HiddenObjects/TrunkKey")])
+object_views = PackedInt32Array(1, 2, 2, 0)
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true
+
+[node name="KeypadLock" parent="." instance=ExtResource("keypad")]

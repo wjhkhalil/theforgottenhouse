@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/luggage_trolley_wheel_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"luggage_trolley_wheel"
+display_name = "Trolley Wheel"
+description = "A small wheel with a rubber tyre."
+collection_message = "You found the trolley wheel!"
+clue_text = "Small, with a rubber tyre. The hotel has a luggage trolley that squeaks."
+hint_text = "Something round is in the grass, behind the ticket booth."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

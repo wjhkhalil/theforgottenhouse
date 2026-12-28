@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/the_admiral_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"the_admiral"
+display_name = "The Admiral"
+description = "A dapple grey horse with a blue plume and a kind face."
+collection_message = "You found the Admiral!"
+clue_text = "Sixteen."
+hint_text = "Something tall is standing under the white sheet. Wait for midnight."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/deckchair_ticket_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"deckchair_ticket"
+display_name = "Deckchair Ticket"
+description = "A blue ticket with a deckchair on it."
+collection_message = "You found the deckchair ticket!"
+clue_text = "'E. Crisp, all evening.' It faces the boats. He must have seen everything."
+hint_text = "It is tucked behind the striped canvas of the deckchair."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

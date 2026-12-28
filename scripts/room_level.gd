@@ -524,9 +524,11 @@ func _show_victory_screen() -> void :
 	if not next_chapter.is_empty() and next_chapter["house"] != house.get("id", ""):
 
 		next_title = SaveManager.get_house(next_chapter["id"]).get("title", next_title)
+	# The next room of an event may open on a later day.
+	var waiting: String = HolidayEvent.get_next_chapter(_chapter_id()).get("opens_text", "") if next_chapter.is_empty() else ""
 	var more_coming: bool = next_chapter.is_empty() and not house.get("finished", true)
 	victory_screen.show_victory(level_data.chapter_title, level_data.chapter_hook, 
-		game_manager.get_found_count(), game_manager.get_total_count(), next_title, more_coming, _result)
+		game_manager.get_found_count(), game_manager.get_total_count(), next_title, more_coming, _result, waiting)
 	get_tree().create_timer(LETTER_DELAY_SECONDS).timeout.connect(_reveal_final_letter)
 
 

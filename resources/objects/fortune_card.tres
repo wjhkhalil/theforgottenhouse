@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/fortune_card_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"fortune_card"
+display_name = "Fortune Card"
+description = "A card with a nose and a table on it."
+collection_message = "You found the fortune card!"
+clue_text = "'What you seek is under your nose.' Everybody laughed. It was under the table."
+hint_text = "A card is tucked behind the lampshade."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/sugar_lump_bag_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"sugar_lump_bag"
+display_name = "Bag of Sugar Lumps"
+description = "A striped paper bag full of sugar."
+collection_message = "You found the bag of sugar lumps!"
+clue_text = "One is missing. Who gives sugar to a wooden horse?"
+hint_text = "Something pink and white is on the floor of the carousel, behind a gold pole."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

@@ -5,8 +5,8 @@ extends Control
 ## the text. Decoration only, it never blocks a click.
 
 ## "snow" = the Winter House, "petals" = the Valentine's rose garden,
-## "lanterns" = the night bazaar, "blossom" = the Easter garden.
-@export_enum("snow", "petals", "lanterns", "blossom") var look: String = "snow":
+## "lanterns" = the night bazaar, "blossom" = the Easter garden, "seaside" = the summer fair.
+@export_enum("snow", "petals", "lanterns", "blossom", "seaside") var look: String = "snow":
 	set(value):
 		look = value
 		queue_redraw()
@@ -14,6 +14,7 @@ extends Control
 @export var petals_picture: Texture2D
 @export var lanterns_picture: Texture2D
 @export var blossom_picture: Texture2D
+@export var seaside_picture: Texture2D
 @export var petal_count: int = 34
 @export var flake_count: int = 130
 ## How dark the bottom of the picture gets (0 = not at all).
@@ -100,6 +101,8 @@ func _get_picture() -> Texture2D:
 			return lanterns_picture
 		"blossom":
 			return blossom_picture
+		"seaside":
+			return seaside_picture
 	return picture
 
 
@@ -129,6 +132,14 @@ func _draw_lights() -> void:
 		# Morning sun from the upper left.
 		_draw_glow(rect.position, 760.0 * fit, AMBER, 0.2 + 0.03 * sin(_time * 0.6))
 		return
+	if look == "seaside":
+		# Summer sun from the upper left, and sunlight twinkling on the sea.
+		_draw_glow(rect.position, 820.0 * fit, AMBER, 0.2 + 0.03 * sin(_time * 0.6))
+		for i in range(26):
+			var twinkle := maxf(sin(_time * (0.9 + 0.13 * (i % 5)) + i * 2.3), 0.0)
+			var sea := Vector2(1388 + fmod(i * 97.0, 270.0), 470 + fmod(i * 41.0, 34.0))
+			_draw_glow(rect.position + sea * fit, (5.0 + i % 3 * 2.0) * fit, Color.WHITE, twinkle * twinkle * 0.8)
+		return
 	if look == "lanterns":
 		for i in range(LANE_LIGHTS.size()):
 			var shine := 0.34 + 0.07 * sin(_time * (1.3 + 0.21 * (i % 4)) + i * 1.7) + 0.02 * sin(_time * 8.3 + i)
@@ -152,7 +163,7 @@ func _draw_snow(canvas: Control) -> void:
 	if look == "petals" or look == "blossom":
 		_draw_petals(canvas)
 		return
-	if look == "lanterns":
+	if look == "lanterns" or look == "seaside":
 		return
 	for flake in _flakes:
 		var y := fmod(flake["y"] * size.y + _time * flake["speed"], size.y)

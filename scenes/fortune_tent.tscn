@@ -1,0 +1,178 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/room_level.gd" id="room"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="manager"]
+[ext_resource type="Script" path="res://scripts/room_art.gd" id="art"]
+[ext_resource type="PackedScene" path="res://scenes/objects/hidden_object.tscn" id="object"]
+[ext_resource type="PackedScene" path="res://scenes/objects/openable_container.tscn" id="container"]
+[ext_resource type="Script" path="res://scripts/hint_highlight.gd" id="hint"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/notification.tscn" id="note"]
+[ext_resource type="PackedScene" path="res://scenes/victory_screen.tscn" id="victory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="pause"]
+[ext_resource type="PackedScene" path="res://scenes/ui/letter_popup.tscn" id="letter"]
+[ext_resource type="Resource" path="res://resources/levels/fortune_tent_level.tres" id="level"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/fortune_tent_background_v1.png" id="bg"]
+[ext_resource type="Script" path="res://scripts/xray_screen.gd" id="ball"]
+[ext_resource type="Texture2D" path="res://assets/objects/fortune_crystal_ball_v1.png" id="ball_picture"]
+[ext_resource type="Texture2D" path="res://assets/objects/fortune_tent_tea_chest_closed_v1.png" id="box_closed"]
+[ext_resource type="Texture2D" path="res://assets/objects/fortune_tent_tea_chest_open_v1.png" id="box_open"]
+[ext_resource type="Resource" path="res://resources/objects/post_office_badge.tres" id="post_office_badge"]
+[ext_resource type="Resource" path="res://resources/objects/gold_horseshoe_nail.tres" id="gold_horseshoe_nail"]
+[ext_resource type="Resource" path="res://resources/objects/sawdust_sock.tres" id="sawdust_sock"]
+[ext_resource type="Resource" path="res://resources/objects/tea_chest_key.tres" id="tea_chest_key"]
+[ext_resource type="Resource" path="res://resources/objects/fortune_card.tres" id="fortune_card"]
+[ext_resource type="Resource" path="res://resources/objects/crisps_bowler_hat.tres" id="crisps_bowler_hat"]
+[ext_resource type="Resource" path="res://resources/objects/dapple_grey_paint.tres" id="dapple_grey_paint"]
+[ext_resource type="Resource" path="res://resources/objects/tent_appointment_list.tres" id="tent_appointment_list"]
+[ext_resource type="Resource" path="res://resources/objects/halcyon_hotel_label.tres" id="halcyon_hotel_label"]
+
+[node name="FortuneTent" type="Node2D"]
+script = ExtResource("room")
+level_data = ExtResource("level")
+
+[node name="GameManager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("manager")
+
+[node name="RoomBackground" type="Node2D" parent="."]
+script = ExtResource("art")
+replacement_texture = ExtResource("bg")
+
+[node name="HiddenObjects" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="TeaChest" parent="HiddenObjects" node_paths=PackedStringArray("contents", "more_contents", "required_object") instance=ExtResource("container")]
+container_id = &"fortune_tent_tea_chest"
+contents = NodePath("../AppointmentList")
+more_contents = [NodePath("../HotelLabel")]
+required_object = NodePath("../TeaChestKey")
+open_title = "The tea chest opens..."
+open_message = "There is no tea in it. There is a list of names, and a label from a hotel."
+locked_title = "The tea chest is locked."
+locked_message = "It has a small brass keyhole. Madame Zephyrine drinks a great deal of tea."
+scale = Vector2(0.4, 0.4)
+closed_texture = ExtResource("box_closed")
+open_texture = ExtResource("box_open")
+position = Vector2(987.6, 608.6)
+size = Vector2(402, 372)
+floor_shadow = 0.5
+
+[node name="PostOfficeBadge" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("post_office_badge")
+position = Vector2(264.1, 367.5)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="HorseshoeNail" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("gold_horseshoe_nail")
+position = Vector2(746.4, 604.8)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="SawdustSock" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("sawdust_sock")
+position = Vector2(281.7, 591.0)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="TeaChestKey" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("tea_chest_key")
+position = Vector2(511.4, 329.2)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1, 1, 1, 1)
+
+[node name="FortuneCard" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("fortune_card")
+position = Vector2(218.9, 156.9)
+rotation = 0.0698
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.88, 0.8, 1)
+
+[node name="BowlerHat" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("crisps_bowler_hat")
+position = Vector2(362.9, 333.8)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(1.25, 1.15, 1.1, 1)
+
+[node name="GreyPaint" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("dapple_grey_paint")
+position = Vector2(1112.3, 523.6)
+rotation = 0.0000
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.82, 0.76, 0.76, 1)
+
+[node name="AppointmentList" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("tent_appointment_list")
+position = Vector2(958.5, 575.7)
+rotation = -0.1047
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.9, 0.85, 1)
+
+[node name="HotelLabel" parent="HiddenObjects" instance=ExtResource("object")]
+data = ExtResource("halcyon_hotel_label")
+position = Vector2(1022.0, 584.9)
+rotation = -0.1745
+click_padding = 6.0
+texture_scale = Vector2(0.4, 0.4)
+modulate = Color(0.95, 0.9, 0.85, 1)
+
+[node name="Lampshade" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(164.59, 105.65, 186.79, 107.18, 193.68, 114.83, 200.57, 122.49, 208.23, 130.14, 213.59, 137.80, 216.65, 145.45, 218.18, 153.11, 218.95, 178.37, 210.53, 182.20, 200.57, 186.03, 183.73, 186.03, 177.61, 188.33, 164.59, 189.09)
+uv = PackedVector2Array(215.0, 138.0, 244.0, 140.0, 253.0, 150.0, 262.0, 160.0, 272.0, 170.0, 279.0, 180.0, 283.0, 190.0, 285.0, 200.0, 286.0, 233.0, 275.0, 238.0, 262.0, 243.0, 240.0, 243.0, 232.0, 246.0, 215.0, 247.0)
+
+[node name="ArmChair" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(306.22, 215.12, 329.19, 208.23, 344.50, 212.06, 355.98, 222.01, 362.87, 237.32, 366.70, 252.63, 364.40, 267.94, 359.81, 287.08, 354.45, 298.56, 350.62, 306.22, 347.56, 321.53, 346.79, 336.84, 349.09, 354.45, 375.12, 354.45, 394.26, 357.51, 405.74, 363.64, 413.40, 372.82, 415.69, 382.78, 413.40, 391.96, 398.09, 398.09, 329.19, 398.09, 321.53, 352.15, 306.22, 306.22)
+uv = PackedVector2Array(400.0, 281.0, 430.0, 272.0, 450.0, 277.0, 465.0, 290.0, 474.0, 310.0, 479.0, 330.0, 476.0, 350.0, 470.0, 375.0, 463.0, 390.0, 458.0, 400.0, 454.0, 420.0, 453.0, 440.0, 456.0, 463.0, 490.0, 463.0, 515.0, 467.0, 530.0, 475.0, 540.0, 487.0, 543.0, 500.0, 540.0, 512.0, 520.0, 520.0, 430.0, 520.0, 420.0, 460.0, 400.0, 400.0)
+
+[node name="Curtain" type="Polygon2D" parent="."]
+texture = ExtResource("bg")
+polygon = PackedVector2Array(1124.59, 367.46, 1123.06, 459.33, 1122.30, 489.95, 1120.00, 535.89, 1118.47, 558.09, 1125.36, 561.91, 1139.14, 563.44, 1142.97, 564.98, 1152.15, 572.63, 1163.64, 573.40, 1163.64, 367.46)
+uv = PackedVector2Array(1469.0, 480.0, 1467.0, 600.0, 1466.0, 640.0, 1463.0, 700.0, 1461.0, 729.0, 1470.0, 734.0, 1488.0, 736.0, 1493.0, 738.0, 1505.0, 748.0, 1520.0, 749.0, 1520.0, 480.0)
+
+[node name="CrystalBall" type="Node2D" parent="."]
+script = ExtResource("ball")
+xray_objects = Array[NodePath]([NodePath("../HiddenObjects/PostOfficeBadge"), NodePath("../HiddenObjects/HorseshoeNail"), NodePath("../HiddenObjects/SawdustSock"), NodePath("../HiddenObjects/TeaChestKey")])
+screen_radius = 92.0
+soft_edge = 34.0
+roll_speed = 420.0
+start_position = Vector2(653, 196)
+glow_color = Color(1, 0.94, 1, 1)
+ball_texture = ExtResource("ball_picture")
+sealed_title = "Something is inside"
+sealed_message = "You can feel it, but you can't see it. Wait for the crystal ball to roll here, then look again."
+
+[node name="HintHighlight" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("hint")
+
+[node name="HUD" parent="." instance=ExtResource("hud")]
+unique_name_in_owner = true
+
+[node name="Notification" parent="." instance=ExtResource("note")]
+unique_name_in_owner = true
+
+[node name="VictoryScreen" parent="." instance=ExtResource("victory")]
+unique_name_in_owner = true
+
+[node name="PauseMenu" parent="." instance=ExtResource("pause")]
+unique_name_in_owner = true
+
+[node name="LetterPopup" parent="." instance=ExtResource("letter")]
+unique_name_in_owner = true

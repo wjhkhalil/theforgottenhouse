@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/fathers_paintbrush_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"fathers_paintbrush"
+display_name = "Father's Brush"
+description = "An old brush with a red handle."
+collection_message = "You found her father's brush!"
+clue_text = "'For Rosa. Paint one of them any way you like.'"
+hint_text = "It is locked in the paintbox on the table."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
+starts_visible = false

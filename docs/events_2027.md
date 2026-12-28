@@ -11,7 +11,7 @@ Play Console **Promotional Content** card. Submit each card about **2 weeks** be
 | 3 | Feb 25 – Mar 14 | Nights of the Crescent (Ramadan → Eid, ~Mar 9–10) | 4 (built, not released) | Limited-time event |
 | 4 | Mar 20 – Apr 11 | Easter: The Egg Hunt at Ashworth Gardens (Easter is Mar 28) | 4 (all built) | Limited-time event |
 | 5 | May | House Four launch | full house | Major update |
-| 6 | Jun 15 – Aug 31 | Summer: The Midsummer Fair + The Seaside Hotel (one combined event) | 4–5 | 2–3 cards (4-week limit each) |
+| 6 | Jun 15 – Aug 31 | Summer: The Sixteenth Horse (the fair and the seaside hotel; opens Jun 15, Jul 13 and Aug 10) | 5 (all built) | 3 cards (4-week limit each) |
 | 7 | Oct 1 – Nov 2 | Halloween: The Haunted Wing ⭐ | 4–5 | Limited-time event |
 | → | Dec 24 | Winter House returns | +1 new room | Limited-time event |
 
@@ -24,9 +24,8 @@ Play Console **Promotional Content** card. Submit each card about **2 weeks** be
 - **Easter: The Egg Hunt at Ashworth Gardens**: garden, greenhouse, hen house, chapel. Eggs hidden in every room.
   See `easter_egg_hunt.md`.
 - **House Four**: the next main house.
-- **Summer (Midsummer Fair + Seaside Hotel)**: a travelling fair sets up on the pier beside the
-  Seaside Hotel. Fair grounds, fortune teller's tent, carousel (sweeping like `sweeping_beam.gd`),
-  hotel lobby, pier at low tide (`tide_water.gd`).
+- **Summer: The Sixteenth Horse**: somebody has stolen the best horse from the carousel on Gullhaven pier. Fairground, fortune
+  teller's tent, hotel lobby, pier at low tide, lighthouse ball. Opens in three parts. See `summer_missing_horse.md`.
 - **Halloween: The Haunted Wing**: the manor's sealed east wing, crypt, séance room. Ghost patrol
   (`patrol_lantern.gd`), bats (`bat_colony.gd`), candles blown out (`candle_lights.gd`).
   The most important event of the year.

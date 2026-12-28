@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/trolley_oil_can_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"trolley_oil_can"
+display_name = "Squeaky Oil Can"
+description = "A small copper oil can."
+collection_message = "You found the oil can!"
+clue_text = "Somebody has oiled the luggage trolley. It has squeaked since 1951."
+hint_text = "Look on the floor, behind the open front door."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

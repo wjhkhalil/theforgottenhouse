@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/paintbox_neck_key_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"paintbox_neck_key"
+display_name = "Paintbox Key"
+description = "A small brass key on a blue ribbon."
+collection_message = "You found the paintbox key!"
+clue_text = "She has worn it round her neck since she was fourteen."
+hint_text = "It hangs from the music stand. Wait for the beam of the lighthouse."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")

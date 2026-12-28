@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HiddenObjectData" format=3]
+
+[ext_resource type="Script" path="res://scripts/hidden_object_data.gd" id="1_data"]
+[ext_resource type="Texture2D" path="res://assets/objects/gullhaven_rock_v1.png" id="tex"]
+
+[resource]
+script = ExtResource("1_data")
+object_id = &"gullhaven_rock"
+display_name = "Stick of Rock"
+description = "A pink stick of seaside rock."
+collection_message = "You found the stick of rock!"
+clue_text = "It says 'Gullhaven' all the way through. One end has been offered to somebody with wooden teeth."
+hint_text = "Something pink is standing behind the first big post."
+is_required = true
+texture = ExtResource("tex")
+icon_texture = ExtResource("tex")
